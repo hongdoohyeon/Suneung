@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-11-09",
+    "updatedAt": "2026-12-07",
     "description": "릴리스에 존재하지만 exams.json 연결이 누락됐거나 잘못 연결된 시험 자료의 검증된 보강 목록"
   },
   "records": [
@@ -3778,6 +3778,94 @@
       "set": {
         "solutionUrl": null,
         "solutionDownload": null
+      }
+    },
+    {
+      "id": 5346,
+      "replaceExisting": true,
+      "set": {
+        "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_5346_q.pdf?name=2006%EB%85%84%2010%EC%9B%94%20%ED%95%99%EB%A0%A5%ED%8F%89%EA%B0%80%20%EA%B3%A03%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC/%EC%88%98%EC%82%B0%ED%95%B4%EC%9A%B4%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf",
+        "questionDownload": "2006년 10월 학력평가 고3 직업탐구/수산해운정보처리 문제지.pdf"
+      }
+    },
+    {
+      "id": 5398,
+      "replaceExisting": true,
+      "set": {
+        "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_5398_q.pdf?name=2007%EB%85%84%2010%EC%9B%94%20%ED%95%99%EB%A0%A5%ED%8F%89%EA%B0%80%20%EA%B3%A03%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC/%EC%88%98%EC%82%B0%ED%95%B4%EC%9A%B4%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf",
+        "questionDownload": "2007년 10월 학력평가 고3 직업탐구/수산해운정보처리 문제지.pdf"
+      }
+    },
+    {
+      "id": 5613,
+      "replaceExisting": true,
+      "set": {
+        "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_5613_q.pdf?name=2009%EB%85%84%2010%EC%9B%94%20%ED%95%99%EB%A0%A5%ED%8F%89%EA%B0%80%20%EA%B3%A03%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC/%EC%88%98%EC%82%B0%ED%95%B4%EC%9A%B4%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf",
+        "questionDownload": "2009년 10월 학력평가 고3 직업탐구/수산해운정보처리 문제지.pdf"
+      }
+    },
+    {
+      "id": 13562,
+      "replaceExisting": true,
+      "set": {
+        "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_13562_q.pdf?name=2006%EB%85%84%2011%EC%9B%94%20%ED%95%99%EB%A0%A5%ED%8F%89%EA%B0%80%20%EA%B3%A02%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC/%EC%83%81%EC%97%85%EA%B2%BD%EC%A0%9C%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf",
+        "questionDownload": "2006년 11월 학력평가 고2 직업탐구/상업경제 문제지.pdf"
+      }
+    },
+    {
+      "id": 13596,
+      "replaceExisting": true,
+      "set": {
+        "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_13596_q.pdf?name=2007%EB%85%84%2011%EC%9B%94%20%ED%95%99%EB%A0%A5%ED%8F%89%EA%B0%80%20%EA%B3%A02%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC/%EC%83%81%EC%97%85%EA%B2%BD%EC%A0%9C%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf",
+        "questionDownload": "2007년 11월 학력평가 고2 직업탐구/상업경제 문제지.pdf"
+      }
+    },
+    {
+      "id": 13627,
+      "replaceExisting": true,
+      "set": {
+        "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_13627_q.pdf?name=2008%EB%85%84%2011%EC%9B%94%20%ED%95%99%EB%A0%A5%ED%8F%89%EA%B0%80%20%EA%B3%A02%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC/%EC%83%81%EC%97%85%EA%B2%BD%EC%A0%9C%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf",
+        "questionDownload": "2008년 11월 학력평가 고2 직업탐구/상업경제 문제지.pdf"
+      }
+    },
+    {
+      "id": 13690,
+      "replaceExisting": true,
+      "set": {
+        "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_13690_q.pdf?name=2010%EB%85%84%2011%EC%9B%94%20%ED%95%99%EB%A0%A5%ED%8F%89%EA%B0%80%20%EA%B3%A02%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC/%EC%83%81%EC%97%85%EA%B2%BD%EC%A0%9C%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf",
+        "questionDownload": "2010년 11월 학력평가 고2 직업탐구/상업경제 문제지.pdf"
+      }
+    },
+    {
+      "id": 13110,
+      "replaceExisting": true,
+      "set": {
+        "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_13110_q.pdf?name=2015%ED%95%99%EB%85%84%EB%8F%84%20%EC%88%98%EB%8A%A5%20%EA%B3%BC%ED%95%99%ED%83%90%EA%B5%AC%28%EC%83%9D%EB%AA%85%EA%B3%BC%ED%95%99%E2%85%A0%29%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf",
+        "questionDownload": "2015학년도 수능 과학탐구(생명과학Ⅰ) 문제지.pdf"
+      }
+    },
+    {
+      "id": 13111,
+      "replaceExisting": true,
+      "set": {
+        "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_13111_q.pdf?name=2015%ED%95%99%EB%85%84%EB%8F%84%20%EC%88%98%EB%8A%A5%20%EA%B3%BC%ED%95%99%ED%83%90%EA%B5%AC%28%EC%83%9D%EB%AA%85%EA%B3%BC%ED%95%99%E2%85%A1%29%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf",
+        "questionDownload": "2015학년도 수능 과학탐구(생명과학Ⅱ) 문제지.pdf"
+      }
+    },
+    {
+      "id": 5059,
+      "replaceExisting": true,
+      "set": {
+        "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_5059_q.pdf?name=2007%EB%85%84%2011%EC%9B%94%20%ED%95%99%EB%A0%A5%ED%8F%89%EA%B0%80%20%EA%B3%A02%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC/%EC%88%98%EC%82%B0%ED%95%B4%EC%9A%B4%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf",
+        "questionDownload": "2007년 11월 학력평가 고2 직업탐구/수산해운정보처리 문제지.pdf"
+      }
+    },
+    {
+      "id": 3632,
+      "replaceExisting": true,
+      "set": {
+        "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_3632_q.pdf?name=2015%ED%95%99%EB%85%84%EB%8F%84%20%EC%88%98%EB%8A%A5%20%EC%82%AC%ED%9A%8C%ED%83%90%EA%B5%AC%28%ED%95%9C%EA%B5%AD%EC%82%AC%29%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf",
+        "questionDownload": "2015학년도 수능 사회탐구(한국사) 문제지.pdf"
       }
     }
   ]
