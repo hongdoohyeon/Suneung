@@ -63208,6 +63208,11 @@
 "sha": "fd62f85ec8111f71",
 "sha256": "ebdaf269f91dffc99bb017093337c3264b340f6c5b11a8faabe86c2871e0effc"
 },
+"https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_6386_q.pdf": {
+"pages": 8,
+"sha": "e355e48a4057e26c",
+"sha256": "bf05152a524e662eb92cbe8c4d4c4e568283f23de6b9fd2943e8dbd0a66caa4e"
+},
 "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_6400_q.pdf": {
 "pages": 4,
 "sha": "547f642947b586d4",
