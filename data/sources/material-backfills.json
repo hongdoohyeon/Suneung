@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-08",
     "description": "릴리스에 존재하지만 exams.json 연결이 누락됐거나 잘못 연결된 시험 자료의 검증된 보강 목록"
   },
   "records": [
@@ -3720,7 +3720,9 @@
       "replaceExisting": true,
       "set": {
         "solutionUrl": null,
-        "solutionDownload": null
+        "solutionDownload": null,
+        "answerUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_13108_a.pdf?name=2014%ED%95%99%EB%85%84%EB%8F%84%206%EB%AA%A8%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC%28%EC%88%98%EC%82%B0%C2%B7%ED%95%B4%EC%9A%B4%29%20%EC%A0%95%EB%8B%B5.pdf",
+        "answerDownload": "2014학년도 6모 직업탐구(수산·해운) 정답.pdf"
       },
       "_note": "다른 학년도 해설이 연결돼 있던 것 제거 (2026-11-09 전수검사)"
     },
@@ -3866,6 +3868,126 @@
       "set": {
         "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_3632_q.pdf?name=2015%ED%95%99%EB%85%84%EB%8F%84%20%EC%88%98%EB%8A%A5%20%EC%82%AC%ED%9A%8C%ED%83%90%EA%B5%AC%28%ED%95%9C%EA%B5%AD%EC%82%AC%29%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf",
         "questionDownload": "2015학년도 수능 사회탐구(한국사) 문제지.pdf"
+      }
+    },
+    {
+      "id": 3425,
+      "replaceExisting": true,
+      "set": {
+        "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_3425_q.pdf?name=2016%ED%95%99%EB%85%84%EB%8F%84%209%EB%AA%A8%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC%28%EA%B0%80%EC%82%AC%C2%B7%EC%8B%A4%EC%97%85%29%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf",
+        "questionDownload": "2016학년도 9모 직업탐구(가사·실업) 문제지.pdf"
+      }
+    },
+    {
+      "id": 3426,
+      "replaceExisting": true,
+      "set": {
+        "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_3426_q.pdf?name=2016%ED%95%99%EB%85%84%EB%8F%84%209%EB%AA%A8%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC%28%EA%B3%B5%EC%97%85%29%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf",
+        "questionDownload": "2016학년도 9모 직업탐구(공업) 문제지.pdf"
+      }
+    },
+    {
+      "id": 3427,
+      "replaceExisting": true,
+      "set": {
+        "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_3427_q.pdf?name=2016%ED%95%99%EB%85%84%EB%8F%84%209%EB%AA%A8%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC%28%EB%86%8D%EC%83%9D%EB%AA%85%20%EC%82%B0%EC%97%85%29%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf",
+        "questionDownload": "2016학년도 9모 직업탐구(농생명 산업) 문제지.pdf"
+      }
+    },
+    {
+      "id": 3428,
+      "replaceExisting": true,
+      "set": {
+        "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_3428_q.pdf?name=2016%ED%95%99%EB%85%84%EB%8F%84%209%EB%AA%A8%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC%28%EC%83%81%EC%97%85%20%EC%A0%95%EB%B3%B4%29%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf",
+        "questionDownload": "2016학년도 9모 직업탐구(상업 정보) 문제지.pdf"
+      }
+    },
+    {
+      "id": 3429,
+      "replaceExisting": true,
+      "set": {
+        "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_3429_q.pdf?name=2016%ED%95%99%EB%85%84%EB%8F%84%209%EB%AA%A8%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC%28%EC%88%98%EC%82%B0%C2%B7%ED%95%B4%EC%9A%B4%29%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf",
+        "questionDownload": "2016학년도 9모 직업탐구(수산·해운) 문제지.pdf"
+      }
+    },
+    {
+      "id": 3842,
+      "replaceExisting": true,
+      "set": {
+        "answerUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_3842_a.pdf?name=2015%ED%95%99%EB%85%84%EB%8F%84%206%EB%AA%A8%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC%28%EA%B3%B5%EC%97%85%29%20%EC%A0%95%EB%8B%B5.pdf",
+        "answerDownload": "2015학년도 6모 직업탐구(공업) 정답.pdf"
+      }
+    },
+    {
+      "id": 3843,
+      "replaceExisting": true,
+      "set": {
+        "answerUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_3843_a.pdf?name=2015%ED%95%99%EB%85%84%EB%8F%84%206%EB%AA%A8%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC%28%EB%86%8D%EC%83%9D%EB%AA%85%20%EC%82%B0%EC%97%85%29%20%EC%A0%95%EB%8B%B5.pdf",
+        "answerDownload": "2015학년도 6모 직업탐구(농생명 산업) 정답.pdf"
+      }
+    },
+    {
+      "id": 3844,
+      "replaceExisting": true,
+      "set": {
+        "answerUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_3844_a.pdf?name=2015%ED%95%99%EB%85%84%EB%8F%84%206%EB%AA%A8%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC%28%EC%83%81%EC%97%85%20%EC%A0%95%EB%B3%B4%29%20%EC%A0%95%EB%8B%B5.pdf",
+        "answerDownload": "2015학년도 6모 직업탐구(상업 정보) 정답.pdf"
+      }
+    },
+    {
+      "id": 13115,
+      "replaceExisting": true,
+      "set": {
+        "answerUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_13115_a.pdf?name=2015%ED%95%99%EB%85%84%EB%8F%84%206%EB%AA%A8%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC%28%EC%88%98%EC%82%B0%C2%B7%ED%95%B4%EC%9A%B4%29%20%EC%A0%95%EB%8B%B5.pdf",
+        "answerDownload": "2015학년도 6모 직업탐구(수산·해운) 정답.pdf"
+      }
+    },
+    {
+      "id": 4112,
+      "replaceExisting": true,
+      "set": {
+        "answerUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_4112_a.pdf?name=2014%EC%98%88%EB%B9%84%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC%28%EA%B0%80%EC%82%AC%C2%B7%EC%8B%A4%EC%97%85%29%20%EC%A0%95%EB%8B%B5.pdf",
+        "answerDownload": "2014예비 직업탐구(가사·실업) 정답.pdf"
+      }
+    },
+    {
+      "id": 4113,
+      "replaceExisting": true,
+      "set": {
+        "answerUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_4113_a.pdf?name=2014%EC%98%88%EB%B9%84%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC%28%EA%B3%B5%EC%97%85%29%20%EC%A0%95%EB%8B%B5.pdf",
+        "answerDownload": "2014예비 직업탐구(공업) 정답.pdf"
+      }
+    },
+    {
+      "id": 4114,
+      "replaceExisting": true,
+      "set": {
+        "answerUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_4114_a.pdf?name=2014%EC%98%88%EB%B9%84%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC%28%EB%86%8D%EC%83%9D%EB%AA%85%20%EC%82%B0%EC%97%85%29%20%EC%A0%95%EB%8B%B5.pdf",
+        "answerDownload": "2014예비 직업탐구(농생명 산업) 정답.pdf"
+      }
+    },
+    {
+      "id": 4115,
+      "replaceExisting": true,
+      "set": {
+        "answerUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_4115_a.pdf?name=2014%EC%98%88%EB%B9%84%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC%28%EC%83%81%EC%97%85%20%EC%A0%95%EB%B3%B4%29%20%EC%A0%95%EB%8B%B5.pdf",
+        "answerDownload": "2014예비 직업탐구(상업 정보) 정답.pdf"
+      }
+    },
+    {
+      "id": 4116,
+      "replaceExisting": true,
+      "set": {
+        "answerUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_4116_a.pdf?name=2014%EC%98%88%EB%B9%84%20%EC%A7%81%EC%97%85%ED%83%90%EA%B5%AC%28%EC%88%98%EC%82%B0%C2%B7%ED%95%B4%EC%9A%B4%29%20%EC%A0%95%EB%8B%B5.pdf",
+        "answerDownload": "2014예비 직업탐구(수산·해운) 정답.pdf"
+      }
+    },
+    {
+      "id": 6465,
+      "replaceExisting": true,
+      "set": {
+        "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_6465_q.pdf?name=2004%EB%85%84%203%EC%9B%94%20%EA%B3%A03%20%EB%AA%A8%EC%9D%98%EA%B3%A0%EC%82%AC%20%EB%AC%BC%EB%A6%AC2%20%EB%AC%B8%EC%A0%9C.pdf",
+        "questionDownload": "2004년 3월 고3 모의고사 물리2 문제.pdf"
       }
     }
   ]
