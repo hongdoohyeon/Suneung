@@ -149,7 +149,7 @@ export const CURRICULUM_CONFIG = {
     availableTypeGroups: ['suneung', 'education'],
     subjects: {
       '국어':       { icon: '📖', bg: '#fff0e8', color: '#c44b00', subs: ['듣기대본'] },
-      '수학':       { icon: '📐', bg: '#eef2ff', color: '#1a4fd6', subs: ['가형','나형'] },
+      '수학':       { icon: '📐', bg: '#eef2ff', color: '#1a4fd6', subs: ['가형','나형','인문계','자연계','예체능계'] },
       '영어':       { icon: '🌍', bg: '#e6f5fb', color: '#0077a8', subs: ['듣기대본'] },
       '사회탐구':   { icon: '🌏', bg: '#ecf5e8', color: '#2a7a2a',
                      subs: ['윤리','국사','한국사','한국지리','세계지리','경제지리','한국근현대사','세계사','법과사회','정치','경제','사회·문화'] },
@@ -162,7 +162,7 @@ export const CURRICULUM_CONFIG = {
       '제2외국어':  { icon: '🗣️', bg: '#f3e8ff', color: '#5a2ea8',
                      subs: ['독일어','러시아어','스페인어','아랍어','일본어','중국어','프랑스어','한문'] },
       '한국사':    { icon: '🏛️', bg: '#fdf3e7', color: '#8f5610', subs: [] },
-      '통합탐구':  { icon: '🔬', bg: '#f0e8ff', color: '#6b2fbe', subs: [] },
+      '통합탐구':  { icon: '🔬', bg: '#f0e8ff', color: '#6b2fbe', subs: ['인문계','자연계','예체능계'] },
     },
     subjectsByTypeGroup: {},
   },
