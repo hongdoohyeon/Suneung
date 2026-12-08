@@ -2,8 +2,8 @@
 import {
   CURRICULUM_CONFIG, EXAM_TYPE_CONFIG, TAB_CONFIG,
   getTypeConf, getTabConf, prettySub, searchAliasOf, ALIAS_KEYS_DESC,
-} from './config.js?v=041b221941ff78ba6f3b';
-import { schoolOf } from './lib/search-vocab.js?v=041b221941ff78ba6f3b';
+} from './config.js?v=eccae2f9f094242f319f';
+import { schoolOf } from './lib/search-vocab.js?v=eccae2f9f094242f319f';
 
 // ── 검색 정규화 ─────────────────────────────────────────────
 // 로마자 숫자(Ⅰ/Ⅱ/Ⅲ) → 아라비아, 한자(一/二/三) → 아라비아, 소문자, 공백 제거.
