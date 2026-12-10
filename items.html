@@ -90,7 +90,7 @@
     </form>
   </div>
 
-  <!-- 시험 종류 — kicegg 기출검색과 같은 탭. 평가원·LEET 가 있고 나머지는 자료를 넣으면 연다 -->
+  <!-- 시험 종류 — 기출검색과 같은 탭(순서·구분선·밑줄·수록 수). 평가원·LEET 가 있고 나머지는 자료를 넣으면 연다 -->
   <nav class="curriculum-nav qs-src" id="srcTabs" aria-label="시험 종류">
     <div class="curriculum-nav__inner hscroll">
       <div class="nav-group">
@@ -99,24 +99,34 @@
             <span class="nav-tab__title">평가원</span>
             <span class="nav-tab__sub">수능·모의평가</span>
           </button>
+          <button type="button" class="nav-tab" data-src="mp" disabled title="아직 자료가 없어요">
+            <span class="nav-tab__title">사관·경찰</span>
+            <span class="nav-tab__sub">준비 중</span>
+          </button>
           <button type="button" class="nav-tab" data-src="leet">
             <span class="nav-tab__title">LEET</span>
             <span class="nav-tab__sub">언어이해·추리논증</span>
           </button>
+        </div>
+      </div>
+
+      <div class="nav-sep" aria-hidden="true"></div>
+
+      <div class="nav-group">
+        <div class="nav-group__tabs">
           <button type="button" class="nav-tab" data-src="senior" disabled title="아직 자료가 없어요">
             <span class="nav-tab__title">교육청</span>
-            <span class="nav-tab__sub">고3 학력평가 · 아직 없음</span>
+            <span class="nav-tab__sub">준비 중</span>
           </button>
           <button type="button" class="nav-tab" data-src="junior" disabled title="아직 자료가 없어요">
             <span class="nav-tab__title">고1·2</span>
-            <span class="nav-tab__sub">학력평가 · 아직 없음</span>
-          </button>
-          <button type="button" class="nav-tab" data-src="mp" disabled title="아직 자료가 없어요">
-            <span class="nav-tab__title">사관·경찰</span>
-            <span class="nav-tab__sub">1차 시험 · 아직 없음</span>
+            <span class="nav-tab__sub">준비 중</span>
           </button>
         </div>
       </div>
+    </div>
+    <div class="page-header__meta">
+      <span><strong id="qsTotal"></strong>문항 수록</span>
     </div>
   </nav>
 
