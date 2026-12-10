@@ -1541,5 +1541,9 @@
 "https://suneung-files.hdh061224.workers.dev/kice-orig94-v1/kofc_4851_q.pdf": "원본 스캔이 7쪽을 왼·오른 단 두 장으로 나눠 24쪽→25장 — 인쇄 쪽번호·문항 31~34 연속 확인(누락 없음)",
 "https://suneung-files.hdh061224.workers.dev/kice-orig94-v1/kofc_14659_q.pdf": "공통 1~70번 15쪽 + 선택 71~80번 5과목×2쪽 — 문항 연속 확인(원본이 홀수 쪽)",
 "https://suneung-files.hdh061224.workers.dev/kice-orig94-v1/kofc_14660_q.pdf": "공통 1~80번 21쪽 + 선택 65~80번 3과목×4쪽 — 문항 연속 확인(원본이 홀수 쪽)",
-"https://suneung-files.hdh061224.workers.dev/kice-orig94-v1/kofc_14661_q.pdf": "1~80번 17쪽 — 문항 연속 확인(원본이 홀수 쪽)"
+"https://suneung-files.hdh061224.workers.dev/kice-orig94-v1/kofc_14661_q.pdf": "1~80번 17쪽 — 문항 연속 확인(원본이 홀수 쪽)",
+"https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_14707_q.pdf": "인쇄 쪽번호 1~9 연속 확인(원본이 홀수 쪽 — 9쪽은 끝 안내문 한 줄)",
+"https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_14708_q.pdf": "인쇄 쪽번호 1~9 연속 확인(원본이 홀수 쪽 — 9쪽은 끝 안내문 한 줄)",
+"https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_14710_q.pdf": "인쇄 쪽번호 1~9 연속 확인(원본이 홀수 쪽 — 9쪽은 끝 안내문 한 줄)",
+"https://suneung-files.hdh061224.workers.dev/kice-fix-v10/fix_14715_q.pdf": "인쇄 쪽번호 1~25 연속 확인(원본이 홀수 쪽 — 25쪽에 79·80번)"
 }
