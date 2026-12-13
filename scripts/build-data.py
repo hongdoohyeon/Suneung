@@ -1648,6 +1648,64 @@ def crux_detail_html(cut: dict) -> str:
                   '크럭스컨설팅 Crux Table</a></p>')
 
 
+# ── 내 점수 계산기 (scripts/crux/build_calc.py → data/crux-calc/, lib/score-calc.js) ──
+# 원점수(국어·수학 선택과목 시험은 공통·선택 원점수)를 넣으면 Crux Table 기준 표준점수·백분위·등급을 보여준다.
+# 칸은 정적으로 그려 두고(레이아웃 흔들림 없음), 시험 계산표는 첫 입력 때 lib/score-calc.js 가 받는다.
+_CRUX_CALC: dict = {}
+
+
+def _crux_calc(name: str) -> dict:
+    if name not in _CRUX_CALC:
+        try:
+            _CRUX_CALC[name] = json.loads((ROOT / 'data' / 'crux-calc' / f'{name}.json').read_text(encoding='utf-8'))
+        except Exception:
+            _CRUX_CALC[name] = {}
+    return _CRUX_CALC[name]
+
+
+def score_calc_html(cut: dict | None) -> str:
+    if not cut or cut.get('source') != 'crux-table':
+        return ''
+    ent = _crux_calc('index').get(str(cut.get('id')))
+    if not ent:
+        return ''
+    key, subj, elective = ent
+    t = (_crux_calc(key).get('subjects') or {}).get(subj)
+    if not t:
+        return ''
+    esc = lambda s: html_escape(str(s), quote=True)
+
+    def field(name: str, label: str, mx, step=1) -> str:
+        return (f'<label class="score-calc__field"><span>{label}</span>'
+                f'<input type="number" name="{name}" inputmode="{"decimal" if step != 1 else "numeric"}" '
+                f'min="0" max="{mx}" step="{step}" placeholder="0~{mx}" autocomplete="off"></label>')
+
+    if t['kind'] == 'split':
+        names = list(t['coef'])
+        if elective:
+            pick = (f'<input type="hidden" name="elective" value="{esc(elective)}">')
+        else:
+            pick = ('<label class="score-calc__field score-calc__field--pick"><span>선택과목</span><select name="elective">'
+                    + ''.join(f'<option value="{esc(n)}">{esc(n)}</option>' for n in names) + '</select></label>')
+        inputs = (pick + field('common', '공통 원점수', t['commonMax'])
+                  + field('elective_raw', (esc(elective) + ' 원점수') if elective else '선택 원점수', t['electiveMax']))
+        attrs = f' data-common-max="{t["commonMax"]}" data-elective-max="{t["electiveMax"]}"'
+    else:
+        mx = t['max']
+        inputs = field('raw', '원점수', mx, t['step'])
+        attrs = f' data-max="{mx}" data-step="{t["step"]}"'
+    return (f'<div class="score-calc" data-score-calc data-crux-exam="{esc(key)}" data-crux-subject="{esc(subj)}" data-kind="{t["kind"]}"{attrs}>'
+            '<p class="score-calc__title">내 점수 계산</p>'
+            f'<form class="score-calc__form" autocomplete="off">{inputs}</form>'
+            '<dl class="score-calc__out" aria-live="polite">'
+            '<div><dt>표준점수</dt><dd data-out="std">—</dd></div>'
+            '<div><dt>백분위</dt><dd data-out="pct">—</dd></div>'
+            '<div><dt>등급</dt><dd data-out="grade">—</dd></div></dl>'
+            '<p class="score-calc__msg" data-out="msg" hidden></p>'
+            '<p class="score-calc__src">크럭스컨설팅의 crux table 기준 계산 · 출처: '
+            '<a href="https://suneungcalc.com/" rel="noopener" target="_blank">크럭스컨설팅 Crux Table</a></p></div>')
+
+
 _COMPARE_METRICS = (('raw', '1등급컷', '원점수'), ('top', '표점 최고', '표준점수'), ('std', '1등급 표점', '표준점수'))
 _RATIO_METRICS = (('ratio', '1등급 비율', '%'),)
 
@@ -2931,7 +2989,7 @@ def build_static_exam_pages(items: list[dict], template_path: Path, out_root: Pa
                                 '<div id="gradeDistStats">' + score_stats_html(sc) + '</div>', 1)
             html = html.replace('<div class="exam-card__body" id="gradeDistBody"></div>',
                                 '<div class="exam-card__body" id="gradeDistBody">'
-                                + grade_table_html(_cut, sc['abs'], sc.get('ratios')) + '</div>', 1)
+                                + grade_table_html(_cut, sc['abs'], sc.get('ratios')) + score_calc_html(_cut) + '</div>', 1)
 
         # 이의신청 기록 (평가원 수능·모평)
         # 2차 탭: 자료 · 등급컷 | 듣기(영어) | 이의신청 및 보도(평가원)
