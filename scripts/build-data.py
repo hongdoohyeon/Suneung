@@ -1482,6 +1482,7 @@ def _basis_kind(sc: dict) -> str:
     """원점수컷이 공식값이 아니면 화면 표기('역산값'·'추정 경계'·'추정'), 공식값이면 빈 문자열."""
     basis = sc.get('basis')
     return ('역산값' if basis == 'academy_reverse_calculated' else '추정 경계' if basis == 'academy_integerized_threshold'
+            else 'Crux Table' if basis == 'crux_table'
             else '추정' if basis in ('academy_consensus_estimate', 'ebsi_estimate', 'public_dist_verified', 'academy_consensus') else '')
 
 
@@ -1541,6 +1542,11 @@ def exam_cut_answer(it: dict, head: str, sc: dict | None) -> str:
             body += '입니다.'
         # 표점 최고점은 출처 필드가 없어(EBSi 경유 값 다수) 공식값이라고 단정하지 않는다
         src = '원점수 1등급컷은 공식 발표값이 아니라 EBSi·입시기관 값입니다. '
+        cut = sc.get('cut') or {}
+        if cut.get('source') == 'crux-table':
+            # 크럭스컨설팅 사용 허락 조건 — 페이지 소개에 '크럭스컨설팅의 crux table' 명시
+            src = ('이 시험의 등급컷은 크럭스컨설팅의 crux table 자료입니다. ' if 'rawCuts' in (cut.get('cruxFields') or [])
+                   else '표준점수·백분위는 크럭스컨설팅의 crux table 자료이고, 원점수 1등급컷은 EBSi·입시기관 값입니다. ')
     return (f'<p class="exam__answer"><strong>{e}</strong> {body}</p>'
             f'<p class="exam__answer-src">{src}등급별 값은 <a href="#gradeDist">등급컷 표</a>, '
             f'출처 구분은 <a href="data-policy.html">데이터 원칙</a>에 있습니다.</p>')
@@ -1584,7 +1590,11 @@ def grade_table_html(cut: dict, absolute: bool, ratios: list | None = None) -> s
         tds = ''.join(cells)
         rows.append(f'<tr><td>{i + 1}</td>{tds}</tr>')
     basis = cut.get('rawCutBasis')
-    note = ('입시기관 역산값' if basis == 'academy_reverse_calculated' else
+    crux = cut.get('source') == 'crux-table'
+    crux_raw = crux and 'rawCuts' in (cut.get('cruxFields') or [])
+    note = ('크럭스컨설팅 Crux Table' + (' · 원점수는 선택과목 점수에 따라 다르며 그 등급이 나올 수 있는 가장 낮은 총점'
+                                      if crux_raw and crux_elective_table(cut) else '') if crux_raw else
+            '입시기관 역산값' if basis == 'academy_reverse_calculated' else
             '입시기관 추정 정수 경계' if basis == 'academy_integerized_threshold' else
             '공식 표준점수 컷 기준 입시기관 추정 종합' if basis == 'academy_consensus_estimate' else
             '공식 표준점수 컷 기준 EBSi 원점수 추정' if basis == 'ebsi_estimate' else
@@ -1592,12 +1602,50 @@ def grade_table_html(cut: dict, absolute: bool, ratios: list | None = None) -> s
             academy_consensus_note(cut) if basis == 'academy_consensus' else
             # 상대평가 원점수컷은 평가원·교육청이 내지 않는다 — 출처 표시가 없어도 EBSi·입시기관 값
             '원점수는 EBSi·입시기관 값(비공식)' if not absolute and any(v is not None for v in cut.get('rawCuts') or []) else '')
+    if crux and not crux_raw:
+        note = ' · '.join(x for x in (note, '표준점수·백분위는 크럭스컨설팅 Crux Table') if x)
+    if crux and not absolute and any(v is not None for v in clean_cut_series(cut.get('cumulativePercent'), 0, 100) or []):
+        note += ' · 누적 비율은 Crux 자료가 아님'
     legend = ' · '.join(x for x in ('등급별 컷', '절대평가' if absolute else '', note,
                                     f'만점 {cut.get("fullScore")}점' if cut.get('fullScore') else '') if x)
     head = ''.join(f'<th scope="col">{lbl}</th>' for lbl, _, _ in cols)
     return ('<table class="grade-table"><thead><tr><th scope="col">등급</th>' + head + '</tr></thead>'
             '<tbody' + ('' if absolute else ' class="spoil-val"') + '>' + ''.join(rows) + '</tbody></table>'
-            f'<p class="grade-table__legend">{legend}</p>')
+            f'<p class="grade-table__legend">{legend}</p>' + (crux_detail_html(cut) if crux else ''))
+
+
+# ── 크럭스컨설팅 Crux Table (scripts/crux/apply_crux.py) ─────────────────
+# 사용 허락 조건(2026-12-13 크럭스컨설팅 회신): 페이지 소개에 '크럭스컨설팅의 crux table', 표 아래 출처 표시.
+_CRUX_ELECTIVE: dict | None = None
+
+
+def crux_elective_table(cut: dict) -> dict | None:
+    global _CRUX_ELECTIVE
+    if _CRUX_ELECTIVE is None:
+        try:
+            _CRUX_ELECTIVE = json.loads((ROOT / 'data' / 'crux-elective-rawcuts.json').read_text(encoding='utf-8'))
+        except Exception:
+            _CRUX_ELECTIVE = {}
+    return _CRUX_ELECTIVE.get(str(cut.get('id')))
+
+
+def crux_detail_html(cut: dict) -> str:
+    """Crux 행 표 아래 — 선택과목 점수별 원점수 등급컷(펼침) + 출처 줄."""
+    out = ''
+    t = crux_elective_table(cut)
+    if t:
+        cols = t['electiveScores']
+        head = ''.join(f'<th scope="col">{e}</th>' for e in cols)
+        body = ''.join('<tr><td>' + str(g + 1) + '</td>' + ''.join(f'<td>{"—" if v is None else v}</td>' for v in row) + '</tr>'
+                       for g, row in enumerate(t['cuts']))
+        sub = html_escape(pretty_sub(cut.get('subSubject')) or t['elective'], quote=False)
+        out += ('<details class="grade-table__more"><summary>선택과목 점수별 원점수 등급컷</summary>'
+                f'<p class="grade-table__legend">가로는 {sub} 원점수(만점 {t["electiveMax"]}점), 칸은 그 점수일 때 해당 등급의 총 원점수 컷입니다. '
+                '— 는 그 선택과목 점수로는 해당 등급이 나오지 않거나 더 높은 등급만 가능한 경우입니다.</p>'
+                '<div class="grade-table__scroll"><table class="grade-table grade-table--wide"><thead><tr><th scope="col">등급</th>'
+                + head + '</tr></thead><tbody class="spoil-val">' + body + '</tbody></table></div></details>')
+    return out + ('<p class="grade-table__src">출처: <a href="https://suneungcalc.com/" rel="noopener" target="_blank">'
+                  '크럭스컨설팅 Crux Table</a></p>')
 
 
 _COMPARE_METRICS = (('raw', '1등급컷', '원점수'), ('top', '표점 최고', '표준점수'), ('std', '1등급 표점', '표준점수'))

@@ -357,7 +357,8 @@ async function validateGradecuts() {
       }
       // EBSi 실채점 표의 0.5점 단위 컷(고1·2 통합사회·통합과학)은 공식값이라 허용
       if (r.some(v => Number.isFinite(v) && !Number.isInteger(v))
-          && !(String(c.source || '').includes('ebsi-grdcut') && r.every(v => v == null || Number.isInteger(v * 2)))) {
+          && !((String(c.source || '').includes('ebsi-grdcut') || c.source === 'crux-table')
+            && r.every(v => v == null || Number.isInteger(v * 2)))) {
         fractionalRaw++;
       }
     }
@@ -416,6 +417,14 @@ async function validateGradecuts() {
           || !Array.isArray(c.rawCutSources) || c.rawCutSources.length === 0
           || !Array.isArray(c.rawCuts) || c.rawCuts.length !== 8
           || c.rawCuts.some(v => typeof v !== 'number'))) {
+      invalidReverseCalculated++;
+    }
+    // 크럭스컨설팅 Crux Table (scripts/crux/apply_crux.py) — 출처 표시 조건(소개 문구·표 아래 출처)이 붙는 행
+    if (c.source === 'crux-table'
+        && (!/^20\d\d\d{1,2}(sat|1st|2nd|3rd)$/.test(String(c.cruxExamKey || ''))
+          || !Array.isArray(c.cruxFields) || !c.cruxFields.includes('standardCuts')
+          || !Array.isArray(c.standardCuts) || c.standardCuts.length !== 8
+          || (c.rawCutBasis === 'crux_table') !== c.cruxFields.includes('rawCuts'))) {
       invalidReverseCalculated++;
     }
     if (c.rawCutBasis === 'academy_integerized_threshold'

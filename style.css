@@ -1897,3 +1897,12 @@ html:not(.is-ready-motion) .switch__knob, html:not(.is-ready-motion) .switch__kn
   .topbar-wrap { padding-top: 16px; }
 }
 
+
+/* 크럭스컨설팅 Crux Table 출처·선택과목 점수별 원점수 등급컷 (build-data.py crux_detail_html) */
+.grade-table__src { margin-top: 4px; font-size: 12px; color: var(--ink-4); }
+.grade-table__src a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.grade-table__more { margin-top: 12px; }
+.grade-table__more > summary { cursor: pointer; font-size: 13px; font-weight: var(--ui-weight); color: var(--ink-2); }
+.grade-table__scroll { overflow-x: auto; overscroll-behavior-x: contain; margin-top: 6px; }
+.grade-table--wide { width: auto; min-width: 100%; font-size: 12.5px; }
+.grade-table--wide th, .grade-table--wide td { padding-left: 10px; white-space: nowrap; }

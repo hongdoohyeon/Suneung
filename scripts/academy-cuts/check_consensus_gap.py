@@ -18,7 +18,7 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-PROTECT = {"public_dist_verified", "academy_reverse_calculated"}
+PROTECT = {"public_dist_verified", "academy_reverse_calculated", "crux_table"}
 PROVISIONAL = "academy_consensus_estimate"
 STALE_DAYS = 45
 
