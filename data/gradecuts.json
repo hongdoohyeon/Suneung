@@ -239003,5 +239003,2272 @@
       1,
       1
     ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "영어",
+    "subSubject": null,
+    "rawCuts": [
+      90,
+      80,
+      70,
+      60,
+      50,
+      40,
+      30,
+      20
+    ],
+    "absolute": true,
+    "source": "absolute-standard+kice-official-20261210",
+    "fullScore": 100,
+    "cumulativePercent": [
+      9.76,
+      30.36,
+      57.87,
+      77.57,
+      86.63,
+      92.05,
+      96.13,
+      99.12
+    ],
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "id": 5701
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "한국사",
+    "subSubject": null,
+    "rawCuts": [
+      40,
+      35,
+      30,
+      25,
+      20,
+      15,
+      10,
+      5
+    ],
+    "absolute": true,
+    "source": "absolute-standard+kice-official-20261210",
+    "fullScore": 50,
+    "cumulativePercent": [
+      19.74,
+      34.22,
+      49.11,
+      63.13,
+      75.67,
+      88.09,
+      96.13,
+      99.27
+    ],
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "id": 5702
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "과학탐구",
+    "subSubject": "물리학Ⅰ",
+    "standardCuts": [
+      65,
+      63,
+      60,
+      54,
+      46,
+      40,
+      38,
+      35
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      6.98,
+      13.64,
+      23.95,
+      41.07,
+      60.56,
+      79.63,
+      89.08,
+      96.02
+    ],
+    "source": "kice-official-20261210+daesung-est+ebsi-est+etoos-est+jongro-est+megastudy-est+academy-consensus",
+    "highestStandardScore": 69,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3",
+      "https://www.megastudy.net/Entinfo/total_rankCut/main.asp",
+      "https://www.etoos.com/report/exam/20261119/sub14.asp?Grd=3",
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5703,
+    "rawCuts": [
+      45,
+      42,
+      38,
+      31,
+      21,
+      13,
+      10,
+      7
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi",
+      "megastudy",
+      "etoos",
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      5,
+      5,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "과학탐구",
+    "subSubject": "물리학Ⅱ",
+    "standardCuts": [
+      66,
+      64,
+      60,
+      54,
+      44,
+      41,
+      38,
+      36
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      6.13,
+      12.53,
+      25.02,
+      40.52,
+      64.63,
+      78.2,
+      92.45,
+      96.69
+    ],
+    "source": "kice-official-20261210+daesung-est+ebsi-est+etoos-est+jongro-est+megastudy-est+academy-consensus",
+    "highestStandardScore": 70,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3",
+      "https://www.megastudy.net/Entinfo/total_rankCut/main.asp",
+      "https://www.etoos.com/report/exam/20261119/sub14.asp?Grd=3",
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5704,
+    "rawCuts": [
+      45,
+      42,
+      37,
+      29,
+      16,
+      12,
+      8,
+      6
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi",
+      "megastudy",
+      "etoos",
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "과학탐구",
+    "subSubject": "생명과학Ⅰ",
+    "standardCuts": [
+      67,
+      63,
+      59,
+      54,
+      46,
+      41,
+      37,
+      34
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      5.36,
+      11.09,
+      23.22,
+      40.96,
+      62.28,
+      77.02,
+      91.73,
+      96.43
+    ],
+    "source": "kice-official-20261210+daesung-est+ebsi-est+etoos-est+jongro-est+megastudy-est+academy-consensus",
+    "highestStandardScore": 70,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3",
+      "https://www.megastudy.net/Entinfo/total_rankCut/main.asp",
+      "https://www.etoos.com/report/exam/20261119/sub14.asp?Grd=3",
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5705,
+    "rawCuts": [
+      47,
+      43,
+      38,
+      32,
+      23,
+      18,
+      13,
+      10
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi",
+      "megastudy",
+      "etoos",
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "과학탐구",
+    "subSubject": "생명과학Ⅱ",
+    "standardCuts": [
+      66,
+      63,
+      60,
+      54,
+      44,
+      41,
+      38,
+      36
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      4.88,
+      11.44,
+      25.74,
+      41.31,
+      62.31,
+      78.21,
+      92.3,
+      96.3
+    ],
+    "source": "kice-official-20261210+daesung-est+ebsi-est+etoos-est+jongro-est+megastudy-est+academy-consensus",
+    "highestStandardScore": 68,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3",
+      "https://www.megastudy.net/Entinfo/total_rankCut/main.asp",
+      "https://www.etoos.com/report/exam/20261119/sub14.asp?Grd=3",
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5706,
+    "rawCuts": [
+      47,
+      43,
+      38,
+      30,
+      17,
+      12,
+      8,
+      6
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi",
+      "megastudy",
+      "etoos",
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "과학탐구",
+    "subSubject": "지구과학Ⅰ",
+    "standardCuts": [
+      66,
+      62,
+      59,
+      54,
+      47,
+      40,
+      36,
+      34
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      4.22,
+      15.16,
+      24.14,
+      40.78,
+      61.23,
+      78.7,
+      90.81,
+      97.37
+    ],
+    "source": "kice-official-20261210+daesung-est+ebsi-est+etoos-est+jongro-est+megastudy-est+academy-consensus",
+    "highestStandardScore": 69,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3",
+      "https://www.megastudy.net/Entinfo/total_rankCut/main.asp",
+      "https://www.etoos.com/report/exam/20261119/sub14.asp?Grd=3",
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5707,
+    "rawCuts": [
+      46,
+      41,
+      38,
+      32,
+      23,
+      15,
+      10,
+      7
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi",
+      "megastudy",
+      "etoos",
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "과학탐구",
+    "subSubject": "지구과학Ⅱ",
+    "standardCuts": [
+      67,
+      65,
+      61,
+      52,
+      44,
+      41,
+      38,
+      37
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      4.36,
+      11.19,
+      24.39,
+      40.98,
+      63.25,
+      77.52,
+      95.69,
+      96.91
+    ],
+    "source": "kice-official-20261210+daesung-est+ebsi-est+etoos-est+jongro-est+megastudy-est+academy-consensus",
+    "highestStandardScore": 67,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3",
+      "https://www.megastudy.net/Entinfo/total_rankCut/main.asp",
+      "https://www.etoos.com/report/exam/20261119/sub14.asp?Grd=3",
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5708,
+    "rawCuts": [
+      50,
+      46,
+      40,
+      27,
+      16,
+      12,
+      7,
+      6
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi",
+      "megastudy",
+      "etoos",
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "과학탐구",
+    "subSubject": "화학Ⅰ",
+    "standardCuts": [
+      67,
+      64,
+      59,
+      53,
+      45,
+      41,
+      38,
+      36
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      5.79,
+      11.9,
+      24.65,
+      40.26,
+      63.61,
+      79.83,
+      90.45,
+      96.75
+    ],
+    "source": "kice-official-20261210+daesung-est+ebsi-est+etoos-est+jongro-est+megastudy-est+academy-consensus",
+    "highestStandardScore": 70,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3",
+      "https://www.megastudy.net/Entinfo/total_rankCut/main.asp",
+      "https://www.etoos.com/report/exam/20261119/sub14.asp?Grd=3",
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5709,
+    "rawCuts": [
+      47,
+      43,
+      37,
+      29,
+      19,
+      14,
+      11,
+      8
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi",
+      "megastudy",
+      "etoos",
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "과학탐구",
+    "subSubject": "화학Ⅱ",
+    "standardCuts": [
+      69,
+      64,
+      59,
+      52,
+      46,
+      41,
+      38,
+      36
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      4.53,
+      11.58,
+      23.27,
+      40.36,
+      61.32,
+      80.31,
+      92.59,
+      97.04
+    ],
+    "source": "kice-official-20261210+daesung-est+ebsi-est+etoos-est+jongro-est+megastudy-est+academy-consensus",
+    "highestStandardScore": 75,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3",
+      "https://www.megastudy.net/Entinfo/total_rankCut/main.asp",
+      "https://www.etoos.com/report/exam/20261119/sub14.asp?Grd=3",
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5710,
+    "rawCuts": [
+      43,
+      38,
+      32,
+      25,
+      18,
+      13,
+      9,
+      7
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi",
+      "megastudy",
+      "etoos",
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "국어",
+    "subSubject": "언어와매체",
+    "standardCuts": [
+      130,
+      125,
+      118,
+      108,
+      95,
+      83,
+      72,
+      63
+    ],
+    "fullScore": 100,
+    "cumulativePercent": [
+      4.75,
+      11.63,
+      23.07,
+      40.83,
+      61.31,
+      77.73,
+      89.74,
+      96.66
+    ],
+    "source": "kice-official-20261210+daesung-est+jongro-est+academy-consensus",
+    "highestStandardScore": 139,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5711,
+    "rawCuts": [
+      89,
+      84,
+      77,
+      66,
+      53,
+      40,
+      28,
+      18
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      1
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "국어",
+    "subSubject": "화법과작문",
+    "standardCuts": [
+      130,
+      125,
+      118,
+      108,
+      95,
+      83,
+      72,
+      63
+    ],
+    "fullScore": 100,
+    "cumulativePercent": [
+      4.75,
+      11.63,
+      23.07,
+      40.83,
+      61.31,
+      77.73,
+      89.74,
+      96.66
+    ],
+    "source": "kice-official-20261210+daesung-est+jongro-est+academy-consensus",
+    "highestStandardScore": 139,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5712,
+    "rawCuts": [
+      93,
+      87,
+      80,
+      69,
+      56,
+      44,
+      32,
+      22
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "사회탐구",
+    "subSubject": "경제",
+    "standardCuts": [
+      66,
+      63,
+      60,
+      54,
+      46,
+      40,
+      37,
+      35
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      5.44,
+      13.5,
+      24.2,
+      40.24,
+      61.21,
+      79.47,
+      92.61,
+      97.35
+    ],
+    "source": "kice-official-20261210+daesung-est+ebsi-est+etoos-est+jongro-est+megastudy-est+academy-consensus",
+    "highestStandardScore": 68,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3",
+      "https://www.megastudy.net/Entinfo/total_rankCut/main.asp",
+      "https://www.etoos.com/report/exam/20261119/sub14.asp?Grd=3",
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5713,
+    "rawCuts": [
+      47,
+      43,
+      39,
+      32,
+      21,
+      14,
+      10,
+      7
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi",
+      "megastudy",
+      "etoos",
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "사회탐구",
+    "subSubject": "동아시아사",
+    "standardCuts": [
+      66,
+      62,
+      59,
+      55,
+      47,
+      41,
+      37,
+      33
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      4.4,
+      12.62,
+      26.19,
+      40.41,
+      60.81,
+      77.22,
+      89.86,
+      98.2
+    ],
+    "source": "kice-official-20261210+daesung-est+ebsi-est+etoos-est+jongro-est+megastudy-est+academy-consensus",
+    "highestStandardScore": 69,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3",
+      "https://www.megastudy.net/Entinfo/total_rankCut/main.asp",
+      "https://www.etoos.com/report/exam/20261119/sub14.asp?Grd=3",
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5714,
+    "rawCuts": [
+      46,
+      42,
+      38,
+      33,
+      24,
+      17,
+      12,
+      7
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi",
+      "megastudy",
+      "etoos",
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "사회탐구",
+    "subSubject": "사회·문화",
+    "standardCuts": [
+      64,
+      62,
+      58,
+      55,
+      49,
+      40,
+      35,
+      32
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      5.31,
+      11.52,
+      30.09,
+      41.24,
+      60.95,
+      80.25,
+      90.15,
+      96.7
+    ],
+    "source": "kice-official-20261210+daesung-est+ebsi-est+etoos-est+jongro-est+megastudy-est+academy-consensus",
+    "highestStandardScore": 67,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3",
+      "https://www.megastudy.net/Entinfo/total_rankCut/main.asp",
+      "https://www.etoos.com/report/exam/20261119/sub14.asp?Grd=3",
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5715,
+    "rawCuts": [
+      46,
+      44,
+      39,
+      36,
+      29,
+      18,
+      13,
+      9
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi",
+      "megastudy",
+      "etoos",
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "사회탐구",
+    "subSubject": "생활과윤리",
+    "standardCuts": [
+      63,
+      62,
+      59,
+      55,
+      47,
+      41,
+      36,
+      32
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      10.66,
+      11.34,
+      27.75,
+      42.81,
+      63.34,
+      77.27,
+      89.56,
+      97.92
+    ],
+    "source": "kice-official-20261210+daesung-est+ebsi-est+etoos-est+jongro-est+megastudy-est+academy-consensus",
+    "highestStandardScore": 65,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3",
+      "https://www.megastudy.net/Entinfo/total_rankCut/main.asp",
+      "https://www.etoos.com/report/exam/20261119/sub14.asp?Grd=3",
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5716,
+    "rawCuts": [
+      47,
+      46,
+      42,
+      37,
+      27,
+      20,
+      13,
+      8
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi",
+      "megastudy",
+      "etoos",
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "사회탐구",
+    "subSubject": "세계사",
+    "standardCuts": [
+      67,
+      64,
+      59,
+      53,
+      45,
+      41,
+      38,
+      35
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      6.41,
+      11.66,
+      23.69,
+      41.47,
+      62.36,
+      78.4,
+      90.69,
+      96.34
+    ],
+    "source": "kice-official-20261210+daesung-est+ebsi-est+etoos-est+jongro-est+megastudy-est+academy-consensus",
+    "highestStandardScore": 72,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3",
+      "https://www.megastudy.net/Entinfo/total_rankCut/main.asp",
+      "https://www.etoos.com/report/exam/20261119/sub14.asp?Grd=3",
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5717,
+    "rawCuts": [
+      44,
+      41,
+      35,
+      27,
+      18,
+      13,
+      9,
+      6
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi",
+      "megastudy",
+      "etoos",
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "사회탐구",
+    "subSubject": "세계지리",
+    "standardCuts": [
+      66,
+      63,
+      60,
+      54,
+      45,
+      40,
+      37,
+      35
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      5.22,
+      14.65,
+      24.75,
+      42.08,
+      63.64,
+      79.11,
+      91.17,
+      97.27
+    ],
+    "source": "kice-official-20261210+daesung-est+ebsi-est+etoos-est+jongro-est+megastudy-est+academy-consensus",
+    "highestStandardScore": 67,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3",
+      "https://www.megastudy.net/Entinfo/total_rankCut/main.asp",
+      "https://www.etoos.com/report/exam/20261119/sub14.asp?Grd=3",
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5718,
+    "rawCuts": [
+      48,
+      44,
+      40,
+      32,
+      20,
+      14,
+      10,
+      7
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi",
+      "megastudy",
+      "etoos",
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "사회탐구",
+    "subSubject": "윤리와사상",
+    "standardCuts": [
+      66,
+      63,
+      60,
+      54,
+      45,
+      40,
+      37,
+      36
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      4.08,
+      13.07,
+      26.31,
+      40.4,
+      61.38,
+      83.23,
+      95.52,
+      96.85
+    ],
+    "source": "kice-official-20261210+daesung-est+ebsi-est+etoos-est+jongro-est+megastudy-est+academy-consensus",
+    "highestStandardScore": 67,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3",
+      "https://www.megastudy.net/Entinfo/total_rankCut/main.asp",
+      "https://www.etoos.com/report/exam/20261119/sub14.asp?Grd=3",
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5719,
+    "rawCuts": [
+      48,
+      44,
+      39,
+      31,
+      18,
+      11,
+      7,
+      6
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi",
+      "megastudy",
+      "etoos",
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "사회탐구",
+    "subSubject": "정치와법",
+    "standardCuts": [
+      68,
+      63,
+      58,
+      52,
+      46,
+      41,
+      38,
+      35
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      4.17,
+      13.07,
+      25.63,
+      41.96,
+      63.0,
+      79.65,
+      90.33,
+      97.05
+    ],
+    "source": "kice-official-20261210+daesung-est+ebsi-est+etoos-est+jongro-est+megastudy-est+academy-consensus",
+    "highestStandardScore": 77,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3",
+      "https://www.megastudy.net/Entinfo/total_rankCut/main.asp",
+      "https://www.etoos.com/report/exam/20261119/sub14.asp?Grd=3",
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5720,
+    "rawCuts": [
+      41,
+      36,
+      31,
+      25,
+      18,
+      13,
+      10,
+      7
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi",
+      "megastudy",
+      "etoos",
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "사회탐구",
+    "subSubject": "한국지리",
+    "standardCuts": [
+      66,
+      63,
+      60,
+      54,
+      46,
+      40,
+      38,
+      35
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      4.89,
+      13.88,
+      24.38,
+      42.02,
+      60.18,
+      79.44,
+      89.59,
+      97.23
+    ],
+    "source": "kice-official-20261210+daesung-est+ebsi-est+etoos-est+jongro-est+megastudy-est+academy-consensus",
+    "highestStandardScore": 67,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3",
+      "https://www.megastudy.net/Entinfo/total_rankCut/main.asp",
+      "https://www.etoos.com/report/exam/20261119/sub14.asp?Grd=3",
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5721,
+    "rawCuts": [
+      48,
+      44,
+      40,
+      32,
+      22,
+      14,
+      11,
+      7
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi",
+      "megastudy",
+      "etoos",
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "수학",
+    "subSubject": "기하",
+    "standardCuts": [
+      127,
+      123,
+      118,
+      112,
+      96,
+      78,
+      72,
+      67
+    ],
+    "fullScore": 100,
+    "cumulativePercent": [
+      5.49,
+      11.8,
+      24.81,
+      40.48,
+      60.52,
+      77.71,
+      89.61,
+      96.86
+    ],
+    "source": "kice-official-20261210+daesung-est+jongro-est+academy-consensus",
+    "highestStandardScore": 139,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5722,
+    "rawCuts": [
+      85,
+      79,
+      73,
+      66,
+      46,
+      23,
+      15,
+      10
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "수학",
+    "subSubject": "미적분",
+    "standardCuts": [
+      127,
+      123,
+      118,
+      112,
+      96,
+      78,
+      72,
+      67
+    ],
+    "fullScore": 100,
+    "cumulativePercent": [
+      5.49,
+      11.8,
+      24.81,
+      40.48,
+      60.52,
+      77.71,
+      89.61,
+      96.86
+    ],
+    "source": "kice-official-20261210+daesung-est+jongro-est+academy-consensus",
+    "highestStandardScore": 139,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5723,
+    "rawCuts": [
+      84,
+      79,
+      73,
+      65,
+      44,
+      20,
+      12,
+      10
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "수학",
+    "subSubject": "확률과통계",
+    "standardCuts": [
+      127,
+      123,
+      118,
+      112,
+      96,
+      78,
+      72,
+      67
+    ],
+    "fullScore": 100,
+    "cumulativePercent": [
+      5.49,
+      11.8,
+      24.81,
+      40.48,
+      60.52,
+      77.71,
+      89.61,
+      96.86
+    ],
+    "source": "kice-official-20261210+daesung-est+jongro-est+academy-consensus",
+    "highestStandardScore": 139,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.jongro.co.kr/service/examResult/ex20261119/go3_resultCut.asp",
+      "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamPointCut.ds?groupNo=452"
+    ],
+    "id": 5724,
+    "rawCuts": [
+      86,
+      80,
+      74,
+      66,
+      46,
+      24,
+      16,
+      10
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "jongro",
+      "daesung"
+    ],
+    "rawCutAgreement": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "직업탐구",
+    "subSubject": "공업 일반",
+    "standardCuts": [
+      64,
+      62,
+      60,
+      55,
+      46,
+      40,
+      37,
+      34
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      9.49,
+      20.84,
+      28.77,
+      42.08,
+      60.77,
+      81.02,
+      91.1,
+      96.09
+    ],
+    "source": "kice-official-20261210+ebsi-est+academy-consensus",
+    "highestStandardScore": 64,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3"
+    ],
+    "id": 5725,
+    "rawCuts": [
+      50,
+      47,
+      44,
+      37,
+      25,
+      16,
+      12,
+      8
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi"
+    ],
+    "rawCutAgreement": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "직업탐구",
+    "subSubject": "농업 기초 기술",
+    "standardCuts": [
+      69,
+      66,
+      58,
+      51,
+      46,
+      42,
+      38,
+      35
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      5.8,
+      11.6,
+      24.64,
+      40.1,
+      60.87,
+      78.74,
+      90.33,
+      99.03
+    ],
+    "source": "kice-official-20261210+ebsi-est+academy-consensus",
+    "highestStandardScore": 71,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3"
+    ],
+    "id": 5726,
+    "rawCuts": [
+      48,
+      44,
+      34,
+      25,
+      19,
+      14,
+      9,
+      5
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi"
+    ],
+    "rawCutAgreement": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "직업탐구",
+    "subSubject": "상업 경제",
+    "standardCuts": [
+      67,
+      65,
+      60,
+      52,
+      45,
+      42,
+      38,
+      36
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      8.05,
+      13.8,
+      23.76,
+      41.0,
+      61.31,
+      77.02,
+      91.83,
+      97.45
+    ],
+    "source": "kice-official-20261210+ebsi-est+academy-consensus",
+    "highestStandardScore": 69,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3"
+    ],
+    "id": 5727,
+    "rawCuts": [
+      47,
+      45,
+      38,
+      27,
+      18,
+      14,
+      9,
+      6
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi"
+    ],
+    "rawCutAgreement": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "직업탐구",
+    "subSubject": "성공적인 직업생활",
+    "standardCuts": [
+      69,
+      64,
+      58,
+      51,
+      46,
+      42,
+      39,
+      36
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      5.47,
+      12.0,
+      24.01,
+      41.13,
+      61.28,
+      78.11,
+      90.47,
+      97.81
+    ],
+    "source": "kice-official-20261210+ebsi-est+academy-consensus",
+    "highestStandardScore": 80,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3"
+    ],
+    "id": 5728,
+    "rawCuts": [
+      39,
+      34,
+      28,
+      20,
+      15,
+      11,
+      8,
+      5
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi"
+    ],
+    "rawCutAgreement": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "직업탐구",
+    "subSubject": "수산·해운 산업 기초",
+    "standardCuts": [
+      65,
+      61,
+      59,
+      55,
+      50,
+      40,
+      36,
+      30
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      4.17,
+      16.67,
+      25.0,
+      41.67,
+      62.5,
+      79.17,
+      91.67,
+      100.0
+    ],
+    "source": "kice-official-20261210+ebsi-est+academy-consensus",
+    "highestStandardScore": 65,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3"
+    ],
+    "id": 5729,
+    "rawCuts": [
+      50,
+      44,
+      41,
+      36,
+      28,
+      14,
+      8,
+      0
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi"
+    ],
+    "rawCutAgreement": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "직업탐구",
+    "subSubject": "인간 발달",
+    "standardCuts": [
+      65,
+      64,
+      60,
+      53,
+      46,
+      41,
+      38,
+      34
+    ],
+    "fullScore": 50,
+    "cumulativePercent": [
+      6.6,
+      11.72,
+      26.56,
+      40.36,
+      60.93,
+      80.81,
+      89.23,
+      97.13
+    ],
+    "source": "kice-official-20261210+ebsi-est+academy-consensus",
+    "highestStandardScore": 66,
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "rawCutSourceUrls": [
+      "https://www.ebsi.co.kr/ebs/xip/xipa/retrieveSCVMainInfo.ebs?irecord=202611193&targetCd=D300&cookieGradeVal=high3"
+    ],
+    "id": 5730,
+    "rawCuts": [
+      48,
+      47,
+      42,
+      33,
+      24,
+      17,
+      13,
+      8
+    ],
+    "rawCutBasis": "academy_consensus",
+    "rawCutSources": [
+      "ebsi"
+    ],
+    "rawCutAgreement": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "제2외국어",
+    "subSubject": "독일어",
+    "rawCuts": [
+      45,
+      40,
+      35,
+      30,
+      25,
+      20,
+      15,
+      10
+    ],
+    "absolute": true,
+    "source": "absolute-standard+kice-official-20261210",
+    "fullScore": 50,
+    "cumulativePercent": [
+      5.03,
+      13.03,
+      19.74,
+      24.58,
+      30.96,
+      43.29,
+      64.42,
+      89.81
+    ],
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "id": 5731
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "제2외국어",
+    "subSubject": "프랑스어",
+    "rawCuts": [
+      45,
+      40,
+      35,
+      30,
+      25,
+      20,
+      15,
+      10
+    ],
+    "absolute": true,
+    "source": "absolute-standard+kice-official-20261210",
+    "fullScore": 50,
+    "cumulativePercent": [
+      9.23,
+      16.82,
+      22.95,
+      30.0,
+      37.35,
+      51.44,
+      76.64,
+      93.95
+    ],
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "id": 5732
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "제2외국어",
+    "subSubject": "스페인어",
+    "rawCuts": [
+      45,
+      40,
+      35,
+      30,
+      25,
+      20,
+      15,
+      10
+    ],
+    "absolute": true,
+    "source": "absolute-standard+kice-official-20261210",
+    "fullScore": 50,
+    "cumulativePercent": [
+      5.05,
+      10.11,
+      15.26,
+      20.76,
+      28.22,
+      40.67,
+      62.45,
+      87.22
+    ],
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "id": 5733
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "제2외국어",
+    "subSubject": "중국어",
+    "rawCuts": [
+      45,
+      40,
+      35,
+      30,
+      25,
+      20,
+      15,
+      10
+    ],
+    "absolute": true,
+    "source": "absolute-standard+kice-official-20261210",
+    "fullScore": 50,
+    "cumulativePercent": [
+      7.03,
+      26.18,
+      35.77,
+      44.37,
+      54.48,
+      69.5,
+      86.74,
+      97.57
+    ],
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "id": 5734
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "제2외국어",
+    "subSubject": "일본어",
+    "rawCuts": [
+      45,
+      40,
+      35,
+      30,
+      25,
+      20,
+      15,
+      10
+    ],
+    "absolute": true,
+    "source": "absolute-standard+kice-official-20261210",
+    "fullScore": 50,
+    "cumulativePercent": [
+      7.96,
+      14.54,
+      20.47,
+      25.72,
+      31.47,
+      40.55,
+      57.59,
+      87.9
+    ],
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "id": 5735
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "제2외국어",
+    "subSubject": "러시아어",
+    "rawCuts": [
+      45,
+      40,
+      35,
+      30,
+      25,
+      20,
+      15,
+      10
+    ],
+    "absolute": true,
+    "source": "absolute-standard+kice-official-20261210",
+    "fullScore": 50,
+    "cumulativePercent": [
+      6.44,
+      11.46,
+      14.63,
+      16.7,
+      20.52,
+      25.76,
+      37.33,
+      74.67
+    ],
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "id": 5736
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "제2외국어",
+    "subSubject": "아랍어",
+    "rawCuts": [
+      45,
+      40,
+      35,
+      30,
+      25,
+      20,
+      15,
+      10
+    ],
+    "absolute": true,
+    "source": "absolute-standard+kice-official-20261210",
+    "fullScore": 50,
+    "cumulativePercent": [
+      0.69,
+      1.06,
+      1.6,
+      3.43,
+      14.06,
+      43.53,
+      76.06,
+      94.44
+    ],
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "id": 5737
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "제2외국어",
+    "subSubject": "베트남어",
+    "rawCuts": [
+      45,
+      40,
+      35,
+      30,
+      25,
+      20,
+      15,
+      10
+    ],
+    "absolute": true,
+    "source": "absolute-standard+kice-official-20261210",
+    "fullScore": 50,
+    "cumulativePercent": [
+      10.02,
+      14.06,
+      18.45,
+      22.84,
+      35.14,
+      54.3,
+      77.5,
+      95.78
+    ],
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "id": 5738
+  },
+  {
+    "curriculum": "2015",
+    "gradeYear": 2027,
+    "examYear": 2026,
+    "month": 11,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "제2외국어",
+    "subSubject": "한문",
+    "rawCuts": [
+      45,
+      40,
+      35,
+      30,
+      25,
+      20,
+      15,
+      10
+    ],
+    "absolute": true,
+    "source": "absolute-standard+kice-official-20261210",
+    "fullScore": 50,
+    "cumulativePercent": [
+      6.05,
+      16.44,
+      32.63,
+      52.24,
+      70.96,
+      85.95,
+      94.66,
+      99.02
+    ],
+    "officialGradeBoundarySource": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=108059&lev=0&searchType=null&statusYN=W&page=1&s=moe&m=020402&opType=N",
+    "id": 5739
   }
 ]
