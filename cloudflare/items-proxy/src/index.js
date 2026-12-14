@@ -4,7 +4,14 @@ const json = (o, status = 200, extra = {}) => new Response(JSON.stringify(o), { 
 const down = () => json({ error: '문항 검색 점검 중', maintenance: true }, 503);
 // 맥은 켜져 있는데 오래 걸리거나(시간 초과) 바쁠 때 — '점검 중' 화면이 아니라 결과 칸에 '다시 시도'만 뜨게 maintenance 없이 보냄
 const SLOW = { timeout: true }, BUSY = { busy: true };
-const slow = o => json({ error: o === SLOW ? '검색이 오래 걸리고 있어요. 다시 시도하면 대개 바로 나와요' : '사람이 많아 잠시 밀렸어요. 다시 시도해 주세요', slow: true }, o === SLOW ? 504 : 503);
+// 맥 서버가 임베딩 모델을 올리거나(loading) API 장애로 로컬 모델로 돌리는 중(local)이면 그 까닭을 알림
+const EMB_MSG = '임베딩 모델 실행 중이에요. 잠시 후에 다시 시도해 주세요';
+const slow = (o, emb) => json({ error: emb === 'loading' || emb === 'local' ? EMB_MSG : o === SLOW ? '검색이 오래 걸리고 있어요. 다시 시도하면 대개 바로 나와요' : '사람이 많아 잠시 밀렸어요. 다시 시도해 주세요', slow: true, ...(emb ? { emb } : {}) }, o === SLOW ? 504 : 503);
+async function embState(env) {   // 시간 초과 뒤 맥 서버에 임베딩 상태만 짧게 물음(health 는 계산 자리를 안 잡아 바로 답함)
+  const r = await origin(env, '/api/health', 2500);
+  if (!r || r === SLOW || r.busy || !r.ok) return '';
+  const j = await r.json().catch(() => null); return (j && j.emb) || '';
+}
 
 async function origin(env, path, timeout, ip = '', extra = {}) {
   const base = await env.CFG.get('origin', { cacheTtl: 60 });
@@ -15,7 +22,7 @@ async function origin(env, path, timeout, ip = '', extra = {}) {
     if (r.status === 429) return r;
     if (r.status === 503) {   // 맥 서버가 바빠서(동시 계산 자리 없음) 돌려보낸 503 은 꺼짐이 아님
       const j = await r.clone().json().catch(() => null);
-      if (j && j.busy) return BUSY;
+      if (j && j.busy) return { ...BUSY, emb: j.emb || '' };
     }
     return r.status >= 500 || r.status === 403 || r.status === 530 ? null : r;   // 530·502 = 터널 끊김·맥 꺼짐
   } catch (e) { return e && e.name === 'TimeoutError' ? SLOW : null }   // 시간 초과 = 맥은 계산 중(결과는 맥 캐시에 남아 다시 시도하면 빠름)
@@ -34,7 +41,7 @@ export default {
       const cache = caches.default, key = new Request(url.origin + url.pathname + '?v=' + (url.searchParams.get('v') || ''));   // v를 올리면 크롭을 고친 이미지를 새로 받는다
       const hit = await cache.match(key); if (hit) return hit;
       const r = await origin(env, `/img/${im[1]}.webp?v=${encodeURIComponent(url.searchParams.get('v') || '2')}`, 20000);   // 원본 요청도 v별로(중간 캐시에 옛 크롭이 남지 않게)
-      if (!r || r === SLOW || r === BUSY || !r.ok) return new Response('', { status: r && r.status ? r.status : 503 });
+      if (!r || r === SLOW || r.busy || !r.ok) return new Response('', { status: r && r.status ? r.status : 503 });
       const res = new Response(r.body, { headers: { 'content-type': 'image/webp', 'cache-control': 'public, max-age=2592000, immutable' } });
       ctx.waitUntil(cache.put(key, res.clone())); return res;
     }
@@ -64,7 +71,7 @@ export default {
     if (ttl) { const hit = await cache.match(key); if (hit) return hit }
     const r = await origin(env, `/api/${name}${url.search}`, name === 'search' ? 15000 : 10000, req.headers.get('cf-connecting-ip') || '', extra);
     if (!r) return name === 'event' ? new Response(null, { status: 204 }) : down();
-    if (r === SLOW || r === BUSY) return name === 'event' ? new Response(null, { status: 204 }) : slow(r);
+    if (r === SLOW || r.busy) return name === 'event' ? new Response(null, { status: 204 }) : slow(r === SLOW ? SLOW : BUSY, r === SLOW ? await embState(env) : r.emb);
     const res = new Response(r.body, { status: r.status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': ttl && r.ok ? `public, max-age=${ttl}` : 'no-store' } });
     if (ttl && r.ok) ctx.waitUntil(cache.put(key, res.clone()));
     return res;
