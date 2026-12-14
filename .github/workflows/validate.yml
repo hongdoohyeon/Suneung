@@ -69,6 +69,12 @@ jobs:
           command -v pdfinfo >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
           python3 scripts/validate-pdf-pages.py --update
 
+      # 시험 상세 '내 점수 계산' 표(data/crux-calc)가 Crux 원본·gradecuts.json 과 맞는지, 계산 결과가 Crux 컷과 같은지
+      - name: Score calculator tables
+        run: |
+          python3 scripts/crux/build_calc.py --check
+          node scripts/crux/check_calc.mjs
+
       - name: Search regression tests
         run: node --test scripts/test-search.mjs
 

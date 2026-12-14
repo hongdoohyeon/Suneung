@@ -944,6 +944,8 @@ def render_gradecut_splits(items: list[dict]) -> None:
     by_key_grade: dict[tuple, dict] = {}
     by_key_none: dict[tuple, dict] = {}
     for c in cuts:
+        if c.get('hidden'):   # 숨긴 행은 data/gradecut 분할에서도 뺀다
+            continue
         k = cut_key(c)
         by_key.setdefault(k, []).append(c)
         if c.get('studentGrade') is None:

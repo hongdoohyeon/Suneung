@@ -1897,3 +1897,30 @@ html:not(.is-ready-motion) .switch__knob, html:not(.is-ready-motion) .switch__kn
   .topbar-wrap { padding-top: 16px; }
 }
 
+
+/* 크럭스컨설팅 Crux Table 출처·선택과목 점수별 원점수 등급컷 (build-data.py crux_detail_html) */
+.grade-table__src { margin-top: 4px; font-size: 12px; color: var(--ink-4); }
+.grade-table__src a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.grade-table__more { margin-top: 12px; }
+.grade-table__more > summary { cursor: pointer; font-size: 13px; font-weight: var(--ui-weight); color: var(--ink-2); }
+.grade-table__scroll { overflow-x: auto; overscroll-behavior-x: contain; margin-top: 6px; }
+.grade-table--wide { width: auto; min-width: 100%; font-size: 12.5px; }
+.grade-table--wide th, .grade-table--wide td { padding-left: 10px; white-space: nowrap; }
+
+/* 내 점수 계산 — 시험 상세 등급컷 표 아래 (build-data.py score_calc_html, lib/score-calc.js) */
+.score-calc { margin-top: 16px; padding: 14px 16px; border-radius: var(--r-md, 12px); background: var(--sunken); border: 1px solid var(--line-soft); max-width: 760px; }
+.score-calc__title { margin: 0 0 10px; font-size: 14px; font-weight: var(--h2-weight); letter-spacing: var(--h2-track); color: var(--ink); }
+.score-calc__form { display: flex; flex-wrap: wrap; gap: 8px 10px; }
+.score-calc__field { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--ink-4); flex: 1 1 110px; min-width: 0; }
+.score-calc__field--pick { flex-basis: 140px; }
+.score-calc__field input, .score-calc__field select { font: inherit; font-family: var(--mono); font-size: 16px; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-sm, 8px); min-height: 40px; padding: 0 10px; width: 100%; }
+.score-calc__field select { font-family: inherit; font-size: 14px; }
+.score-calc__field input:focus-visible, .score-calc__field select:focus-visible { outline: 2px solid var(--ink-3); outline-offset: 1px; }
+.score-calc__out { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0 0; }
+.score-calc__out > div { padding: 8px 10px; border-radius: var(--r-sm, 8px); background: var(--fill); }
+.score-calc__out dt { font-size: 11.5px; color: var(--ink-4); }
+.score-calc__out dd { margin: 2px 0 0; font-family: var(--mono); font-size: 18px; font-weight: 600; color: var(--ink-4); }
+.score-calc.is-filled .score-calc__out dd { color: var(--ink); }
+.score-calc__msg { margin: 8px 0 0; font-size: 12.5px; color: var(--t5); }
+.score-calc__src { margin: 8px 0 0; font-size: 12px; color: var(--ink-4); }
+.score-calc__src a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
