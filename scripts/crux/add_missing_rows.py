@@ -14,7 +14,10 @@
 - 그 페이지에 이미 Crux 행이 붙어 있으면 건드리지 않는다. 다른 출처 행이 붙어 있으면(2023년 4월 고3 탐구)
   옛 행은 그대로 두고 학년 있는 Crux 행을 더해 Crux 값이 보이게 한다(12-14 교체와 같은 방침).
 - 값 계산은 apply_crux.py 와 같다(표준점수컷·백분위·최고점, 원점수표가 있는 과목은 원점수컷).
-- 시험지 페이지가 없는 표는 넣지 않는다(화면에 나올 곳이 없음). --list 로 목록을 본다.
+- 시험지 페이지가 없는 표(직탐 학평 농업 기초 기술·상업 경제·인간 발달 17개)도 DB 에 넣어 둔다(2026-12-15 사용자 요청,
+  나중에 그 시험 자료를 넣을 예정). 같은 시험 키의 다른 시험지 항목에서 교육과정·학년도·시행연도·월·종류·학년을 따오고
+  과목명은 Crux 이름을 쓴다. cruxNoExamPage=true 로 표시. 붙을 페이지가 없어 화면엔 안 나오고, 나중에 같은 조인 키로
+  시험지 항목을 넣으면 그대로 붙는다. --list 로 목록을 본다.
 - 다시 돌려도 결과가 같다: 같은 조인 키의 Crux 행이 있으면 값만 다시 쓴다.
 usage: python3 scripts/crux/add_missing_rows.py [--dry-run] [--list]
 """
@@ -97,10 +100,13 @@ def main() -> int:
     match = matcher(rows)
     by_join = {tuple(c.get(f) for f in JOIN): c for c in rows if c.get("source") == "crux-table"}
     pages = defaultdict(list)          # (crux key, subject) -> exam items
-    for it in items:
+    by_exam = {}                       # crux key -> 같은 시험의 아무 시험지 항목(페이지 없는 표의 틀)
+    for it in sorted(items, key=lambda x: x["id"]):
         k = item_key(it)
         if not k or k not in exams:
             continue
+        if it.get("subject") == "직업탐구":
+            by_exam.setdefault(k, it)
         cs = crux_subject(it, k, cuts)
         if cs and (k, cs) in cuts:
             pages[(k, cs)].append(it)
@@ -113,11 +119,17 @@ def main() -> int:
                     if c.get("cruxAddedBy") == "add_missing_rows"} - set(todo))
     for (k, cs) in todo:
         its = pages.get((k, cs), [])
+        no_page_row = False
         if not its:
-            no_page.append((k, cs)); continue
+            no_page.append((k, cs))
+            tpl = by_exam.get(k)
+            if not tpl:
+                continue
+            its = [{**tpl, "id": None, "subject": "직업탐구", "subSubject": cs}]
+            no_page_row = True
         g = cuts[(k, cs)]
         seen = set()
-        for it in sorted(its, key=lambda x: x["id"]):
+        for it in sorted(its, key=lambda x: x["id"] or 0):
             j = tuple(it.get(f) for f in JOIN)
             if j in seen:
                 continue
@@ -160,8 +172,12 @@ def main() -> int:
             row["cruxFields"] = fields
             row["cruxSourceUrl"] = SOURCE_URL
             row["cruxAddedBy"] = "add_missing_rows"
+            if no_page_row:
+                row["cruxNoExamPage"] = True
+            else:
+                row.pop("cruxNoExamPage", None)
 
-    print(f"새 행 {len(added)} · 다시 쓴 행 {len(updated)} · 시험지 페이지 없는 표 {len(no_page)}")
+    print(f"새 행 {len(added)} · 다시 쓴 행 {len(updated)} · 시험지 페이지 없는 표 {len(no_page)}(DB 에는 넣음)")
     print(f"  그중 다른 출처 컷을 대신하는 행 {sum(1 for a in added if a[4])}")
     if listing:
         for a in added:
