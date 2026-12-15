@@ -953,24 +953,14 @@ def build_exam_meta(it: dict, has_cut: bool = True) -> dict:
             f'{seo_kw}, 응시·접수·채점 현황 데이터.'
         )
     elif is_english and has_listen:
-        desc = (
-            f'{full_phrase} {assets_phrase} 자료를 '
-            f'한 페이지에서 확인하고 무료로 내려받으세요.'
-        )
+        desc = f'{full_phrase} {assets_phrase} 무료 다운로드.'
     elif tg == 'ged':
         if it.get('answerUrl'):
-            desc = (
-                f'{full_phrase} 기출 문제지와 정답(확정안)을 한 곳에서 확인하고 무료로 내려받으세요.'
-            )
+            desc = f'{full_phrase} 기출 문제지와 정답(확정안) 무료 다운로드.'
         else:
-            desc = (
-                f'{full_phrase} 기출 문제지를 한 곳에서 확인하고 무료로 내려받으세요.'
-            )
+            desc = f'{full_phrase} 기출 문제지 무료 다운로드.'
     else:
-        desc = (
-            f'{full_phrase} 기출 {assets_phrase} 자료' + ('와 등급컷을' if has_cut else '를')
-            + ' 한 곳에서 확인하고 무료로 내려받으세요.'
-        )
+        desc = f'{full_phrase} 기출 {assets_phrase} 무료 다운로드' + (', 등급컷과 난이도.' if has_cut else '.')
 
     # description 160자 권장 (SERP/OG 절단 회피) — 단어 경계 보존하며 잘라냄
     if len(desc) > 160:
@@ -1000,12 +990,10 @@ def build_exam_meta(it: dict, has_cut: bool = True) -> dict:
         if it.get('scriptUrl'):    assets.append('듣기 대본 PDF')
         names = [a.replace(' PDF', '') for a in assets]
         if names:
-            obj = '·'.join(names) + ('을' if _has_batchim(names[-1]) else '를')
-            intro = f'{full_phrase} 기출 {obj} 제공합니다.'
+            obj = '·'.join(names)
+            intro = f'{full_phrase} 기출 {obj} ' + ('파일을' if 'MP3' in obj else 'PDF를') + ' 받을 수 있습니다.'
         else:
             intro = f'{full_phrase} 기출 자료입니다.'
-        if tg not in ('ged', 'essay', 'reference'):
-            intro += ' 공개된 등급컷이 있으면 등급별 점수와 역대 회차 대비 난이도도 함께 볼 수 있습니다.'
 
     # JSON-LD keywords 배열 — 핵심어만(스터핑 방지): 제목·과목·대표 별칭 3개 + 자료유형 키워드
     kw = list(dict.fromkeys(
@@ -1501,7 +1489,8 @@ def score_stats_html(sc: dict) -> str:
         else:
             cells.append(('평가 방식', '절대평가', False))
     else:
-        cells.append((f'1등급컷 ({kind or "비공식"})', f'{esc(sc["raw"])}<small>원점수</small>', True))
+        cells.append(('1등급컷' if sc.get('basis') == 'crux_table' else f'1등급컷 ({kind or "비공식"})',
+                      f'{esc(sc["raw"])}<small>원점수</small>', True))
         if sc.get('top') is not None:
             cells.append(('표준점수 최고점 (만점 기준)', esc(sc['top']), True))
         elif sc.get('std') is not None:
@@ -1532,26 +1521,28 @@ def exam_cut_answer(it: dict, head: str, sc: dict | None) -> str:
         body = f'1등급 기준은 원점수 {sv(f"{raw:g}점 이상")}(절대평가)'
         if ratio is not None:
             body += f'이고, 1등급 비율은 {sv(f"{ratio:g}%")}입니다.'
-            src = '1등급 비율은 평가원·시도교육청 발표값입니다. ' if official else ''
+            src = '1등급 비율은 평가원·시도교육청 발표값입니다' if official else ''
         else:
             body += '입니다.'
             src = ''
     else:
-        body = f'1등급컷은 원점수 {sv(f"{raw:g}점")}({_basis_kind(sc) or "비공식"})'
+        _crux = sc.get('basis') == 'crux_table'
+        body = f'1등급컷은 원점수 {sv(f"{raw:g}점")}' + ('' if _crux else f'({_basis_kind(sc) or "비공식"})')
         if top is not None:
             body += f', 표준점수 최고점은 {sv(f"{top:g}점")}입니다.'
         else:
             body += '입니다.'
         # 표점 최고점은 출처 필드가 없어(EBSi 경유 값 다수) 공식값이라고 단정하지 않는다
-        src = '원점수 1등급컷은 공식 발표값이 아니라 EBSi·입시기관 값입니다. '
+        src = '원점수 1등급컷은 EBSi·입시기관이 낸 값입니다'
         cut = sc.get('cut') or {}
         if cut.get('source') == 'crux-table':
             # 크럭스컨설팅 사용 허락 조건 — 페이지 소개에 '크럭스컨설팅의 crux table' 명시
-            src = ('이 시험의 등급컷은 크럭스컨설팅의 crux table 자료입니다. ' if 'rawCuts' in (cut.get('cruxFields') or [])
-                   else '표준점수·백분위는 크럭스컨설팅의 crux table 자료이고, 원점수 1등급컷은 EBSi·입시기관 값입니다. ')
+            src = ('등급컷은 크럭스컨설팅의 crux table 값입니다' if 'rawCuts' in (cut.get('cruxFields') or [])
+                   else '표준점수·백분위는 크럭스컨설팅의 crux table 값이고, 원점수 1등급컷은 EBSi·입시기관이 낸 값입니다')
+    if src:
+        src = src.rstrip('. ') + '. <a href="data-policy.html">출처 기준</a>'
     return (f'<p class="exam__answer"><strong>{e}</strong> {body}</p>'
-            f'<p class="exam__answer-src">{src}등급별 값은 <a href="#gradeDist">등급컷 표</a>, '
-            f'출처 구분은 <a href="data-policy.html">데이터 원칙</a>에 있습니다.</p>')
+            + (f'<p class="exam__answer-src">{src}</p>' if src else ''))
 
 
 ACADEMY_NAMES = {'ebsi': 'EBSi', 'megastudy': '메가스터디', 'etoos': '이투스', 'jongro': '종로학원', 'daesung': '대성마이맥'}
@@ -1594,8 +1585,8 @@ def grade_table_html(cut: dict, absolute: bool, ratios: list | None = None) -> s
     basis = cut.get('rawCutBasis')
     crux = cut.get('source') == 'crux-table'
     crux_raw = crux and 'rawCuts' in (cut.get('cruxFields') or [])
-    note = ('크럭스컨설팅 Crux Table' + (' · 원점수는 선택과목 점수에 따라 다르며 그 등급이 나올 수 있는 가장 낮은 총점'
-                                      if crux_raw and crux_elective_table(cut) else '') if crux_raw else
+    note = (('원점수는 선택과목 점수에 따라 달라서, 그 등급이 나올 수 있는 가장 낮은 총점을 적었습니다.'
+             if crux_elective_table(cut) else '') if crux_raw else
             '입시기관 역산값' if basis == 'academy_reverse_calculated' else
             '입시기관 추정 정수 경계' if basis == 'academy_integerized_threshold' else
             '공식 표준점수 컷 기준 입시기관 추정 종합' if basis == 'academy_consensus_estimate' else
@@ -1605,11 +1596,12 @@ def grade_table_html(cut: dict, absolute: bool, ratios: list | None = None) -> s
             # 상대평가 원점수컷은 평가원·교육청이 내지 않는다 — 출처 표시가 없어도 EBSi·입시기관 값
             '원점수는 EBSi·입시기관 값(비공식)' if not absolute and any(v is not None for v in cut.get('rawCuts') or []) else '')
     if crux and not crux_raw:
-        note = ' · '.join(x for x in (note, '표준점수·백분위는 크럭스컨설팅 Crux Table') if x)
+        note = ' · '.join(x for x in (note, '표준점수·백분위는 크럭스컨설팅의 crux table') if x)
     if crux and not absolute and any(v is not None for v in clean_cut_series(cut.get('cumulativePercent'), 0, 100) or []):
-        note += ' · 누적 비율은 Crux 자료가 아님'
-    legend = ' · '.join(x for x in ('등급별 컷', '절대평가' if absolute else '', note,
-                                    f'만점 {cut.get("fullScore")}점' if cut.get('fullScore') else '') if x)
+        note = (note + ' ' if note else '') + '누적 비율만 크럭스 자료가 아닙니다.'
+    lead = ' · '.join(x for x in (f'만점 {cut.get("fullScore")}점' if cut.get('fullScore') else '',
+                                  '절대평가' if absolute else '') if x)
+    legend = (lead + ('. ' if crux_raw else ' · ') + note) if lead and note else (lead or note)
     head = ''.join(f'<th scope="col">{lbl}</th>' for lbl, _, _ in cols)
     return ('<table class="grade-table"><thead><tr><th scope="col">등급</th>' + head + '</tr></thead>'
             '<tbody' + ('' if absolute else ' class="spoil-val"') + '>' + ''.join(rows) + '</tbody></table>'
@@ -1642,12 +1634,11 @@ def crux_detail_html(cut: dict) -> str:
                        for g, row in enumerate(t['cuts']))
         sub = html_escape(pretty_sub(cut.get('subSubject')) or t['elective'], quote=False)
         out += ('<details class="grade-table__more"><summary>선택과목 점수별 원점수 등급컷</summary>'
-                f'<p class="grade-table__legend">가로는 {sub} 원점수(만점 {t["electiveMax"]}점), 칸은 그 점수일 때 해당 등급의 총 원점수 컷입니다. '
-                '— 는 그 선택과목 점수로는 해당 등급이 나오지 않거나 더 높은 등급만 가능한 경우입니다.</p>'
+                f'<p class="grade-table__legend">가로는 {sub} 원점수(만점 {t["electiveMax"]}점)이고, 칸은 그 점수일 때 받을 수 있는 등급의 총점 컷입니다. '
+                '— 는 그 점수로는 해당 등급이 나오지 않는 칸입니다.</p>'
                 '<div class="grade-table__scroll"><table class="grade-table grade-table--wide"><thead><tr><th scope="col">등급</th>'
                 + head + '</tr></thead><tbody class="spoil-val">' + body + '</tbody></table></div></details>')
-    return out + ('<p class="grade-table__src">출처: <a href="https://suneungcalc.com/" rel="noopener" target="_blank">'
-                  '크럭스컨설팅 Crux Table</a></p>')
+    return out + '<p class="grade-table__src">출처: <a href="https://suneungcalc.com/" rel="noopener" target="_blank">크럭스컨설팅의 crux table</a></p>'
 
 
 # ── 내 점수 계산기 (scripts/crux/build_calc.py → data/crux-calc/, lib/score-calc.js) ──
@@ -1704,8 +1695,7 @@ def score_calc_html(cut: dict | None) -> str:
             '<div><dt>백분위</dt><dd data-out="pct">—</dd></div>'
             '<div><dt>등급</dt><dd data-out="grade">—</dd></div></dl>'
             '<p class="score-calc__msg" data-out="msg" hidden></p>'
-            '<p class="score-calc__src">크럭스컨설팅의 crux table 기준 계산 · 출처: '
-            '<a href="https://suneungcalc.com/" rel="noopener" target="_blank">크럭스컨설팅 Crux Table</a></p></div>')
+            '<p class="score-calc__src"><a href="https://suneungcalc.com/" rel="noopener" target="_blank">크럭스컨설팅의 crux table</a>로 계산합니다.</p></div>')
 
 
 _COMPARE_METRICS = (('raw', '1등급컷', '원점수'), ('top', '표점 최고', '표준점수'), ('std', '1등급 표점', '표준점수'))
@@ -1727,40 +1717,34 @@ def exam_insight_html(it: dict, series: list[dict], scores: dict) -> str:
     past = [x for x in pts if x['id'] != it['id'] and _exam_sort_key(x) < cur_key]
     sv = lambda v: f'<span class="spoil-val">{html_escape(str(v), quote=False)}{unit}</span>'
     fmt = lambda v: (f'{v:.2f}'.rstrip('0').rstrip('.') if isinstance(v, float) else v)
-    josa = '로' if unit == '%' else '으로'
-    vals = sorted({metric(x) for x in pts}, reverse=True)
-    rank = ''
+    # 같은 과목 역대 순위 — '높고'/'낮고'로 다음 말과 잇는다
+    rank_stem = ''
     if len(pts) >= 5:
         higher = sum(1 for x in pts if metric(x) > val)
         n = len(pts)
         if higher < n / 2:
-            rank = f'같은 과목 역대 {n}회 가운데 <span class="spoil-val">{"가장" if higher == 0 else f"{higher + 1}번째로"} 높습니다</span>.'
+            rank_stem = f'같은 과목 역대 {n}회 가운데 <span class="spoil-val">{"가장" if higher == 0 else f"{higher + 1}번째로"} 높</span>'
         else:
             lower = sum(1 for x in pts if metric(x) < val)
-            rank = f'같은 과목 역대 {n}회 가운데 <span class="spoil-val">{"가장" if lower == 0 else f"{lower + 1}번째로"} 낮습니다</span>.'
-    subject_word = '이 시험의 ' + ('1등급 비율은 ' if ratio_mode else '1등급컷은 원점수 ')
-    out = [f'{subject_word}{sv(fmt(val))}{josa}, {rank}' if rank else f'{subject_word}{sv(fmt(val))}입니다.']
-    tier_joined = False
+            rank_stem = f'같은 과목 역대 {n}회 가운데 <span class="spoil-val">{"가장" if lower == 0 else f"{lower + 1}번째로"} 낮</span>'
+    prev_stem = ''
     if past:
         prev = past[-1]; d = round(val - metric(prev), 2)
-        lab = (f"{prev.get('examYear')}년 {prev.get('month')}월" if prev.get('typeGroup') == 'education' and prev.get('examYear')
-               else f"{prev.get('gradeYear')}학년도 {KOREAN_TYPE_LABEL.get(prev.get('type'), '')}".strip())
-        L = html_escape(lab, quote=False)
-        has_tier = bool(sc.get('tier'))
-        if d:
-            word = ('올랐' if d > 0 else '내렸')
-            out.append(f'직전 회차({L})보다 <span class="spoil-val">{fmt(abs(d))}{unit}</span> {word}{"고," if has_tier else "습니다."}')
-        else:
-            out.append(f'직전 회차({L})와 같{"았고," if has_tier else "습니다."}')
-        tier_joined = has_tier
+        lab = html_escape((f"{prev.get('examYear')}년 {prev.get('month')}월" if prev.get('typeGroup') == 'education' and prev.get('examYear')
+                           else f"{prev.get('gradeYear')}학년도 {KOREAN_TYPE_LABEL.get(prev.get('type'), '')}".strip()), quote=False)
+        prev_stem = (f'직전 회차({lab})보다 <span class="spoil-val">{fmt(abs(d))}{unit}</span> {"높" if d > 0 else "낮"}'
+                     if d else f'직전 회차({lab})와 같')
+    what_word = '1등급 비율은' if ratio_mode else '1등급컷은'
+    out = []
+    if rank_stem and prev_stem:
+        out.append(f'{what_word} {rank_stem}고, {prev_stem}습니다.')
+    elif rank_stem or prev_stem:
+        out.append(f'{what_word} {rank_stem or prev_stem}습니다.')
     if sc.get('tier'):
-        _tl = TIER_LABELS[sc['tier']]
-        lead = '난이도는' if tier_joined else '역대 회차와 견준 난이도는'
-        out.append(f'{lead} <span class="spoil-val">「{_tl}」</span>{"으로" if _has_batchim(_tl) else "로"} 분류됩니다'
-                   f'(<a href="methodology.html#tiers">산정 기준</a>).')
-    if sc.get('top') and not ratio_mode:
-        out.append(f'표준점수 최고점은 <span class="spoil-val">{sc["top"]}점</span>입니다.')
-    # '…높고,' 로 끝난 문장 뒤에 난이도 문장이 이어지도록 공백으로 합친다
+        _adj = {1: '매우 쉬운 편', 2: '쉬운 편', 3: '보통 수준', 4: '어려운 편', 5: '매우 어려운 편'}[sc['tier']]
+        out.append(f'난이도는 <span class="spoil-val">{_adj}</span>입니다(<a href="methodology.html#tiers">산정 기준</a>).')
+    if not out:
+        return ''
     return '<p class="info-card__desc exam-insight" id="examInsight">' + ' '.join(out) + '</p>'
 
 
@@ -2330,7 +2314,8 @@ def exam_facts_description(it: dict, head: str, sc: dict | None, wr: list | None
     facts = []
     if sc and sc.get('raw') is not None:
         if not sc['abs']:
-            facts.append(f'1등급컷 원점수 {sc["raw"]:g}점({_basis_kind(sc) or "비공식"})')
+            _k = _basis_kind(sc)
+            facts.append(f'1등급컷 원점수 {sc["raw"]:g}점' + ('' if sc.get('basis') == 'crux_table' else f'({_k or "비공식"})'))
         elif sc.get('ratio') is not None:
             facts.append(f'1등급 비율 {sc["ratio"]:g}%')
         if sc.get('top') is not None and not sc['abs']:
@@ -2342,8 +2327,8 @@ def exam_facts_description(it: dict, head: str, sc: dict | None, wr: list | None
     if not facts:
         return ''
     docs = [x for x, k in (('문제지', 'questionUrl'), (answer_label_for(it), 'answerUrl'), ('해설지', 'solutionUrl')) if it.get(k)]
-    tail = f' {"·".join(dict.fromkeys(docs))} PDF를 무료로 내려받을 수 있습니다.' if docs else ''
-    return f'{head} {", ".join(facts)}.{tail}'
+    lead = f'{head} {"·".join(dict.fromkeys(docs))} 무료 다운로드.' if docs else head
+    return f'{lead} {", ".join(facts)}.'
 
 
 def wrong_rate_html(it: dict, rows: list, spoil_note: bool) -> str:
@@ -2965,7 +2950,7 @@ def build_static_exam_pages(items: list[dict], template_path: Path, out_root: Pa
         if _note.exists():
             html = html.replace('<section class="card-box exam__body" id="examBody" hidden></section>',
                                 '<section class="card-box exam__body" id="examBody">'
-                                + _note.read_text(encoding='utf-8').strip() + '</section>', 1)
+                                + exam_note_html(_note.read_text(encoding='utf-8')) + '</section>', 1)
 
         _off = edu_official_html(it) or suneung_dist_html(it) or entrance_dist_html(it)
         if sc is not None:   # 등급컷 섹션에 이미 스포일러 안내가 있으면 중복 표시하지 않는다(결과 보기 버튼은 전역 설정)
@@ -3170,11 +3155,10 @@ def build_set_meta(curr: str, year: str, t: str, sg: int | None, exams_in_set: l
 
     if is_reference:
         title = f'{head} PDF — 기출해체분석기'
-        desc = f'{full} 응시·접수·채점 현황 PDF를 한 페이지에서 확인하고 무료로 내려받으세요.'
+        desc = f'{full} 응시·접수·채점 현황 PDF 무료 다운로드.'
     elif is_ged:
         title = f'{head} 과목별 문제·정답 — 기출해체분석기'
-        desc = (f'{full} {subj_phrase} 기출 문제지와 정답(확정안)을 한 페이지에서 '
-                f'확인하고 무료로 내려받으세요.')
+        desc = f'{full} {subj_phrase} 기출 문제지와 정답(확정안) 무료 다운로드.'
     else:
         # 학생들이 실제로 검색하는 말(3모·6모, 모의고사, 답지)을 제목·설명에 넣는다. 공식 명칭은 그대로 둔다.
         base = f'{head}({short})' if short and short not in head else head
@@ -3183,29 +3167,24 @@ def build_set_meta(curr: str, year: str, t: str, sg: int | None, exams_in_set: l
         title = f'{base} {mock}문제·정답·해설{cut_t} — 기출해체분석기'
         if has_english_listen:
             desc = (f'{full} {subj_phrase} 기출 문제지·정답(답지)·해설지{cut_t}. '
-                    f'영어 듣기 MP3와 듣기 대본 PDF도 함께 받을 수 있습니다.')
+                    f'영어 듣기 MP3와 대본 포함.')
         else:
-            desc = (f'{full} {subj_phrase} 기출 문제지·정답(답지)·해설지' + ('와 등급컷을 ' if has_cuts else '를 ')
-                    + '영역별로 한 페이지에서 확인하고 무료로 내려받으세요.')
+            desc = (f'{full} {subj_phrase} 기출 문제지·정답(답지)·해설지 무료 다운로드'
+                    + (', 영역별 등급컷.' if has_cuts else '.'))
 
     if is_reference:
-        intro_parts = [f'{full} 자료입니다.',
-                       '연도별 응시 인원·접수 현황·과목별 채점 결과 PDF를 확인할 수 있습니다.']
+        intro_parts = [f'{full}. 연도별 응시 인원·접수 현황·과목별 채점 결과 PDF입니다.']
     elif is_ged:
-        intro_parts = [f'{full} 기출 자료입니다.',
-                       f'{subj_phrase} 과목별 문제지와 정답(확정안)을 확인할 수 있습니다.']
+        intro_parts = [f'{full} {subj_phrase} 문제지와 정답(확정안)입니다.']
     elif curr == '논술':
         more = ' 등' if len(subjects) > 6 else ''
-        intro_parts = [f'{full} 기출 자료입니다.',
-                       f'{subj_phrase}{more} 대학별 논술 문제지와 해설을 확인할 수 있습니다.']
+        intro_parts = [f'{full} {subj_phrase}{more} 대학별 논술 문제지와 해설입니다.']
     elif curr in ('사관', '경찰대', 'LEET', 'MEET', 'PEET'):
-        intro_parts = [f'{full} 기출 자료입니다.',
-                       f'{subj_phrase} 문제지와 정답, 해설지를 확인할 수 있습니다.']
+        intro_parts = [f'{full} {subj_phrase} 문제지와 정답, 해설지입니다.']
     else:
-        intro_parts = [f'{full} 기출 자료입니다.',
-                       f'국어·수학·영어·한국사·탐구 문제지와 정답, 해설지를 확인할 수 있습니다.']
+        intro_parts = [f'{full} 국어·수학·영어·한국사·탐구 문제지와 정답, 해설지입니다.']
     if has_english_listen:
-        intro_parts.append('영어 영역은 듣기 MP3와 듣기 대본 PDF도 함께 제공합니다.')
+        intro_parts.append('영어는 듣기 MP3와 대본도 있습니다.')
     intro = ' '.join(intro_parts)
 
     asset_kw = COMMON_ASSET_KEYWORDS if curr not in NO_GRADECUT_CURRS else NO_CUT_ASSET_KEYWORDS
@@ -3246,6 +3225,7 @@ def set_facts_html(head: str, exams: list[dict], scores: dict, by_key: dict) -> 
     esc = lambda v: html_escape(str(v), quote=False)
     rows = []
     no_tier = False
+    any_crux = any_other = False
     for it in sorted(exams, key=lambda x: (SUBJECT_ORDER.get(x.get('subject'), 99), x.get('subject') or '', sub_order_key(x.get('subSubject')))):
         sc = scores.get(it['id'])
         if not sc or not (sc['raw'] is not None or sc['top'] is not None or sc['tier'] or sc['ratio'] is not None):
@@ -3262,7 +3242,9 @@ def set_facts_html(head: str, exams: list[dict], scores: dict, by_key: dict) -> 
             cut = (esc(f'{base} · 1등급 {sc["ratio"]:g}%' if base else f'1등급 {sc["ratio"]:g}%')
                    if sc['ratio'] is not None else '절대평가')
         elif sc['raw'] is not None:
-            kind = _basis_kind(sc)
+            kind = '' if sc.get('basis') == 'crux_table' else _basis_kind(sc)
+            any_crux = any_crux or sc.get('basis') == 'crux_table'
+            any_other = any_other or sc.get('basis') != 'crux_table'
             cut = esc(f'{sc["raw"]:g}점') + (f'<small class="examset__est">{kind}</small>' if kind else '')
         else:
             cut = '-'
@@ -3283,13 +3265,16 @@ def set_facts_html(head: str, exams: list[dict], scores: dict, by_key: dict) -> 
             '<div class="examset__facts-head"><h2 id="examsetFactsTitle">등급컷과 난이도</h2>'
             '<button type="button" class="switch" role="switch" aria-checked="true" data-spoiler-toggle>스포일러 방지'
             '<span class="switch__knob" aria-hidden="true"></span></button></div>'
-            f'<p>{esc(head)} 영역별 1등급컷, 표준점수 최고점, 난이도입니다. 난이도는 같은 과목 역대 시험과 비교한 값이며 '
-            '계산 방법은 <a href="methodology.html">난이도 산정 기준</a>에 정리했습니다. 전년 대비는 같은 시험의 직전 학년도 1등급 원점수컷과의 차이입니다. '
-            '원점수 1등급컷은 평가원·교육청 발표값이 아니라 EBSi·입시기관 값입니다.'
+            '<p>난이도는 같은 과목 역대 시험과 견준 값이고(<a href="methodology.html">산정 기준</a>), '
+            '전년 대비는 직전 학년도 같은 시험의 1등급컷과 비교한 차이입니다. '
+            + ('원점수 1등급컷은 크럭스컨설팅의 crux table 값입니다.' if any_crux and not any_other
+               else '원점수 1등급컷은 크럭스컨설팅의 crux table과 EBSi·입시기관 값입니다.' if any_crux
+               else '원점수 1등급컷은 EBSi·입시기관이 낸 값입니다.')
             + (' 난이도 \'-\'는 비교할 역대 시험이 부족해 매기지 않은 과목입니다.' if no_tier else '') +
             '</p><div class="examset__facts-scroll"><table class="examset__table"><thead><tr><th scope="col">영역</th>'
             '<th scope="col">1등급컷</th><th scope="col">표준점수 최고점</th><th scope="col">난이도</th><th scope="col">전년 대비</th></tr></thead>'
-            f'<tbody>{"".join(rows)}</tbody></table></div></section>')
+            f'<tbody>{"".join(rows)}</tbody></table></div>'
+            + ('<p class="grade-table__src">출처: <a href="https://suneungcalc.com/" rel="noopener" target="_blank">크럭스컨설팅의 crux table</a></p>' if any_crux else '') + '</section>')
 
 
 def set_wrong_html(head: str, exams: list[dict]) -> str:
@@ -3342,6 +3327,15 @@ def set_news_html(it: dict) -> str:
 _SET_ARTICLES = None
 
 
+def exam_note_html(raw: str) -> str:
+    """data/exam-notes 글 머리 손질 — 실제로는 입시기관 평가를 모은 총평이라 '해설' 대신 '시험 총평'.
+    한꺼번에 찍힌 작성일 줄은 빼고 회차 총평 링크만 남긴다."""
+    t = raw.strip()
+    t = re.sub(r' 해설</h2>', ' 시험 총평</h2>', t, count=1)
+    t = re.sub(r'(<p class="exam__body-meta">)\d{4}-\d{2}-\d{2} (?:작성|수정) · ', r'\1', t, count=1)
+    return t.replace('>이 회차 전체 해설 보기</a>', '>이 회차 전체 총평 보기</a>', 1)
+
+
 def set_article_html(fname: str) -> str:
     """회차 페이지 '회차 해설' — data/set-articles.json(키 = 회차 파일명)의 글. 없으면 ''."""
     global _SET_ARTICLES
@@ -3356,9 +3350,7 @@ def set_article_html(fname: str) -> str:
         f'<h3>{esc(s["h"])}</h3>' + ''.join(f'<p>{esc(p)}</p>' for p in s.get('p') or [])
         for s in art.get('sections') or [])
     return ('<section class="examset__facts examset__article" id="review" aria-labelledby="examsetReviewTitle">'
-            '<div class="examset__facts-head"><h2 id="examsetReviewTitle">회차 해설</h2>'
-            + (f'<time datetime="{esc(art["updated"])}">{esc(art["updated"])} 작성</time>' if art.get('updated') else '')
-            + '</div>' + body + '</section>')
+            '<div class="examset__facts-head"><h2 id="examsetReviewTitle">회차 총평</h2></div>' + body + '</section>')
 
 
 def set_cut_summary(head: str, exams: list[dict], scores: dict, official_src: bool) -> tuple[str, str]:
@@ -3368,11 +3360,17 @@ def set_cut_summary(head: str, exams: list[dict], scores: dict, official_src: bo
     groups: dict[str, list[tuple[str, str]]] = {}
     ratio = None
     estimated = False
+    crux_n = other_n = 0
     order = sorted(exams, key=lambda x: (SUBJECT_ORDER.get(x.get('subject'), 99), x.get('subject') or '', sub_order_key(x.get('subSubject'))))
     def _add(it, sc):
-        nonlocal estimated
+        nonlocal estimated, crux_n, other_n
         kind = _basis_kind(sc)
-        estimated = estimated or bool(kind)
+        if sc.get('basis') == 'crux_table':
+            crux_n += 1
+            kind = ''
+        else:
+            other_n += 1
+            estimated = estimated or bool(kind)
         sub = pretty_sub(it.get('subSubject'))
         sub = '' if not sub or sub == it.get('subject') else sub
         groups.setdefault(it.get('subject') or '', []).append((sub, f'{sc["raw"]:g}점' + (f'({kind})' if kind else '')))
@@ -3407,10 +3405,11 @@ def set_cut_summary(head: str, exams: list[dict], scores: dict, official_src: bo
     has_raw = bool(groups)
     src_t = (('영어 1등급 비율은 평가원·시도교육청 발표값입니다. ' if official_src and ratio is not None else '')
              + ('표준점수 최고점은 원점수 만점일 때의 표준점수입니다. ' if official_src else '')
-             + (('원점수 1등급컷은 공식 발표값이 아니라 EBSi·입시기관 값이며, 역산·추정한 값은 따로 표시했습니다. ' if estimated
-                 else '원점수 1등급컷은 공식 발표값이 아니라 EBSi·입시기관 값입니다. ') if has_raw else ''))
-    src = (html_escape(src_t, quote=False)
-           + '과목별 값은 <a href="#examsetFactsTitle">등급컷과 난이도</a> 표, 출처 구분은 <a href="data-policy.html">데이터 원칙</a>에 있습니다.')
+             + (('원점수 1등급컷은 크럭스컨설팅의 crux table 값입니다. ' if crux_n and not other_n
+                 else '원점수 1등급컷은 크럭스컨설팅의 crux table과 EBSi·입시기관 값이고, 추정값은 따로 표시했습니다. ' if crux_n
+                 else '원점수 1등급컷은 EBSi·입시기관이 낸 값이고, 추정값은 따로 표시했습니다. ' if estimated
+                 else '원점수 1등급컷은 EBSi·입시기관이 낸 값입니다. ') if has_raw else ''))
+    src = html_escape(src_t, quote=False).rstrip() + ' <a href="data-policy.html">출처 기준</a>'
     html = (f'<p class="examset__answer"><strong>{e}</strong> {body_h}</p>'
             f'<p class="examset__answer-src">{src}</p>')
     return html, f'{head} {body_t} {src_t}'.strip()
