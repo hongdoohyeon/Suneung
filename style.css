@@ -1136,6 +1136,10 @@ body[data-exam-tab="obj"] #main > :not(.exam__crumb):not(.exam__top):not(.exam__
 .exam__aside .stat { padding: 10px 12px; border-radius: var(--r-md); background: var(--sunken); border: 0; }
 .exam__aside .stat__label { font-size: 11.5px; margin-bottom: 2px; }
 .exam__aside .stat__value { font-size: 18px; }
+/* 칸 수가 홀수면 마지막 칸을 한 줄 전체로 — 빈 반 칸이 남지 않게 (2026-12-15) */
+.exam__aside .stats > .stat:last-child:nth-child(odd) { grid-column: 1 / -1; flex-direction: row; align-items: center; justify-content: space-between; gap: 12px; min-height: 0; }
+.exam__aside .stats > .stat:last-child:nth-child(odd) .stat__label { margin-bottom: 0; }
+.exam__aside .stats > .stat:last-child:nth-child(odd) .stat__value { margin-top: 0; }
 .exam__aside .exam-card { padding: 0; border: 0; background: none; }
 .exam__aside .exam-card__head { margin-bottom: 4px; }
 .exam__aside .exam-card__title { font-size: 12.5px; color: var(--ink-4); font-weight: 600; }
@@ -1512,7 +1516,7 @@ svg[data-chart].is-kb:focus { outline: 2px solid var(--ink-4); outline-offset: 4
   .page-exam .exam > .exam__crumb { grid-column: 1 / -1; }
   .page-exam .exam__top { display: contents; }
   .page-exam .exam__head { grid-column: 1; padding-bottom: 16px; }
-  .page-exam .exam__actions { grid-column: 2; grid-row: 2; align-self: end; display: flex; flex-wrap: wrap; gap: 6px; padding: 8px; margin-bottom: 16px; border-radius: var(--r-lg); background: var(--surface); border: 1px solid var(--line); }
+  .page-exam .exam__actions { grid-column: 2; grid-row: 2; align-self: start; display: flex; flex-wrap: wrap; gap: 6px; padding: 8px; margin-bottom: 16px; border-radius: var(--r-lg); background: var(--surface); border: 1px solid var(--line); }
   .page-exam .exam__actions .btn { flex: 1 1 0; min-height: 40px; padding: 0 10px; justify-content: center; }
   .page-exam .exam__actions .btn--primary { flex: 1 1 100%; min-height: 48px; }
   .page-exam #examShareBtn { flex: 0 0 44px; padding: 0; }
@@ -1704,6 +1708,9 @@ svg[data-chart].is-kb:focus { outline: 2px solid var(--ink-4); outline-offset: 4
   .preview.is-full .pv-hint { bottom: auto; top: calc(64px + env(safe-area-inset-top)); }
   .preview__loading-action { padding: 0 18px; }
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .stats > .stat:last-child:nth-child(odd) { grid-column: 1 / -1; flex-direction: row; align-items: center; justify-content: space-between; gap: 12px; min-height: 0; }
+  .stats > .stat:last-child:nth-child(odd) .stat__label { margin-bottom: 0; }
+  .stats > .stat:last-child:nth-child(odd) .stat__value { margin-top: 0; }
   .stat { padding: 12px 14px; }
   .stat__value { font-size: 20px; }
   .bars { gap: 4px; height: 180px; }
