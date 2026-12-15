@@ -37454,7 +37454,7 @@
     "source": "crux-table",
     "id": 1058,
     "fullScore": 50,
-    "highestStandardScore": 93,
+    "highestStandardScore": 85,
     "standardPercentile": [
       96,
       90,
@@ -37483,7 +37483,8 @@
       "standardPercentile",
       "highestStandardScore"
     ],
-    "cruxSourceUrl": "https://suneungcalc.com/"
+    "cruxSourceUrl": "https://suneungcalc.com/",
+    "highestStandardScoreSource": "official-distribution"
   },
   {
     "curriculum": "2015",
@@ -50537,7 +50538,7 @@
     "source": "crux-table",
     "id": 1401,
     "fullScore": 50,
-    "highestStandardScore": 100,
+    "highestStandardScore": 94,
     "standardPercentile": [
       96,
       87,
@@ -50566,7 +50567,8 @@
       "standardPercentile",
       "highestStandardScore"
     ],
-    "cruxSourceUrl": "https://suneungcalc.com/"
+    "cruxSourceUrl": "https://suneungcalc.com/",
+    "highestStandardScoreSource": "official-distribution"
   },
   {
     "curriculum": "2015",
@@ -52509,7 +52511,7 @@
     "source": "crux-table",
     "id": 1450,
     "fullScore": 50,
-    "highestStandardScore": 100,
+    "highestStandardScore": 88,
     "standardPercentile": [
       96,
       91,
@@ -52538,7 +52540,8 @@
       "standardPercentile",
       "highestStandardScore"
     ],
-    "cruxSourceUrl": "https://suneungcalc.com/"
+    "cruxSourceUrl": "https://suneungcalc.com/",
+    "highestStandardScoreSource": "official-distribution"
   },
   {
     "curriculum": "2015",
@@ -226689,7 +226692,7 @@
       10.36,
       3.6
     ],
-    "highestStandardScore": 89,
+    "highestStandardScore": 84,
     "rawCuts": [
       35,
       30,
@@ -226712,7 +226715,8 @@
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
     "cruxAddedBy": "add_missing_rows",
-    "cruxNoExamPage": true
+    "cruxNoExamPage": true,
+    "highestStandardScoreSource": "official-distribution"
   },
   {
     "curriculum": "2015",
@@ -226745,7 +226749,7 @@
       12.69,
       4.31
     ],
-    "highestStandardScore": 99,
+    "highestStandardScore": 92,
     "rawCuts": [
       29,
       23,
@@ -226768,7 +226772,8 @@
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
     "cruxAddedBy": "add_missing_rows",
-    "cruxNoExamPage": true
+    "cruxNoExamPage": true,
+    "highestStandardScoreSource": "official-distribution"
   },
   {
     "curriculum": "2015",
@@ -226857,7 +226862,7 @@
       11.91,
       3.73
     ],
-    "highestStandardScore": 80,
+    "highestStandardScore": 75,
     "rawCuts": [
       37,
       33,
@@ -226880,7 +226885,8 @@
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
     "cruxAddedBy": "add_missing_rows",
-    "cruxNoExamPage": true
+    "cruxNoExamPage": true,
+    "highestStandardScoreSource": "official-distribution"
   },
   {
     "curriculum": "2015",
@@ -226913,7 +226919,7 @@
       9.66,
       3.45
     ],
-    "highestStandardScore": 82,
+    "highestStandardScore": 77,
     "rawCuts": [
       39,
       33,
@@ -226936,7 +226942,8 @@
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
     "cruxAddedBy": "add_missing_rows",
-    "cruxNoExamPage": true
+    "cruxNoExamPage": true,
+    "highestStandardScoreSource": "official-distribution"
   },
   {
     "curriculum": "2015",
@@ -226969,7 +226976,7 @@
       12.25,
       3.82
     ],
-    "highestStandardScore": 100,
+    "highestStandardScore": 89,
     "rawCuts": [
       26,
       23,
@@ -226992,7 +226999,8 @@
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
     "cruxAddedBy": "add_missing_rows",
-    "cruxNoExamPage": true
+    "cruxNoExamPage": true,
+    "highestStandardScoreSource": "official-distribution"
   },
   {
     "curriculum": "2015",
@@ -227081,7 +227089,7 @@
       11.13,
       3.57
     ],
-    "highestStandardScore": 82,
+    "highestStandardScore": 76,
     "rawCuts": [
       36,
       32,
@@ -227104,7 +227112,8 @@
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
     "cruxAddedBy": "add_missing_rows",
-    "cruxNoExamPage": true
+    "cruxNoExamPage": true,
+    "highestStandardScoreSource": "official-distribution"
   },
   {
     "curriculum": "2015",
@@ -227137,7 +227146,7 @@
       11.52,
       3.8
     ],
-    "highestStandardScore": 99,
+    "highestStandardScore": 87,
     "rawCuts": [
       29,
       24,
@@ -227160,7 +227169,8 @@
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
     "cruxAddedBy": "add_missing_rows",
-    "cruxNoExamPage": true
+    "cruxNoExamPage": true,
+    "highestStandardScoreSource": "official-distribution"
   },
   {
     "curriculum": "2015",
@@ -227305,7 +227315,7 @@
       11.11,
       3.79
     ],
-    "highestStandardScore": 86,
+    "highestStandardScore": 83,
     "rawCuts": [
       37,
       31,
@@ -227328,7 +227338,8 @@
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
     "cruxAddedBy": "add_missing_rows",
-    "cruxNoExamPage": true
+    "cruxNoExamPage": true,
+    "highestStandardScoreSource": "official-distribution"
   },
   {
     "curriculum": "2015",
@@ -227361,7 +227372,7 @@
       10.0,
       4.49
     ],
-    "highestStandardScore": 95,
+    "highestStandardScore": 86,
     "rawCuts": [
       32,
       26,
@@ -227384,7 +227395,8 @@
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
     "cruxAddedBy": "add_missing_rows",
-    "cruxNoExamPage": true
+    "cruxNoExamPage": true,
+    "highestStandardScoreSource": "official-distribution"
   },
   {
     "curriculum": "2015",
@@ -227473,7 +227485,7 @@
       10.42,
       3.18
     ],
-    "highestStandardScore": 84,
+    "highestStandardScore": 75,
     "rawCuts": [
       34,
       30,
@@ -227496,7 +227508,8 @@
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
     "cruxAddedBy": "add_missing_rows",
-    "cruxNoExamPage": true
+    "cruxNoExamPage": true,
+    "highestStandardScoreSource": "official-distribution"
   },
   {
     "curriculum": "2015",
@@ -227529,7 +227542,7 @@
       11.34,
       5.23
     ],
-    "highestStandardScore": 79,
+    "highestStandardScore": 77,
     "rawCuts": [
       43,
       35,
@@ -227552,7 +227565,8 @@
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
     "cruxAddedBy": "add_missing_rows",
-    "cruxNoExamPage": true
+    "cruxNoExamPage": true,
+    "highestStandardScoreSource": "official-distribution"
   },
   {
     "curriculum": "2015",
@@ -227585,7 +227599,7 @@
       null,
       4.49
     ],
-    "highestStandardScore": 88,
+    "highestStandardScore": 81,
     "rawCuts": [
       40,
       28,
@@ -227608,7 +227622,8 @@
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
     "cruxAddedBy": "add_missing_rows",
-    "cruxNoExamPage": true
+    "cruxNoExamPage": true,
+    "highestStandardScoreSource": "official-distribution"
   },
   {
     "curriculum": "2015",
