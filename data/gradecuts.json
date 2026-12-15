@@ -10392,7 +10392,7 @@
     "source": "crux-table",
     "id": 302,
     "fullScore": 50,
-    "highestStandardScore": 88,
+    "highestStandardScore": 94,
     "rawCuts": [
       35,
       24,
@@ -10421,8 +10421,7 @@
       "standardPercentile",
       "highestStandardScore"
     ],
-    "cruxSourceUrl": "https://suneungcalc.com/",
-    "highestStandardScoreSource": "official-distribution"
+    "cruxSourceUrl": "https://suneungcalc.com/"
   },
   {
     "curriculum": "2015",
@@ -20135,7 +20134,7 @@
     "source": "crux-table",
     "id": 614,
     "fullScore": 50,
-    "highestStandardScore": 81,
+    "highestStandardScore": 83,
     "rawCuts": [
       38,
       31,
@@ -20164,8 +20163,7 @@
       "standardPercentile",
       "highestStandardScore"
     ],
-    "cruxSourceUrl": "https://suneungcalc.com/",
-    "highestStandardScoreSource": "official-distribution"
+    "cruxSourceUrl": "https://suneungcalc.com/"
   },
   {
     "curriculum": "2015",
@@ -52455,7 +52453,7 @@
     "source": "crux-table",
     "id": 1449,
     "fullScore": 50,
-    "highestStandardScore": 76,
+    "highestStandardScore": 79,
     "rawCuts": [
       38,
       33,
@@ -52484,8 +52482,7 @@
       "standardPercentile",
       "highestStandardScore"
     ],
-    "cruxSourceUrl": "https://suneungcalc.com/",
-    "highestStandardScoreSource": "official-distribution"
+    "cruxSourceUrl": "https://suneungcalc.com/"
   },
   {
     "curriculum": "2015",
@@ -73322,7 +73319,7 @@
       89.65,
       96.77
     ],
-    "highestStandardScore": 164,
+    "highestStandardScore": 167,
     "source": "crux-table",
     "id": 1998,
     "fullScore": 100,
@@ -73345,8 +73342,7 @@
       "standardPercentile",
       "highestStandardScore"
     ],
-    "cruxSourceUrl": "https://suneungcalc.com/",
-    "highestStandardScoreSource": "official-distribution"
+    "cruxSourceUrl": "https://suneungcalc.com/"
   },
   {
     "curriculum": "2015",
@@ -220466,7 +220462,7 @@
       14.29,
       5.71
     ],
-    "highestStandardScore": 96,
+    "highestStandardScore": 100,
     "rawCuts": [
       18,
       16,
@@ -220488,8 +220484,7 @@
       "highestStandardScore"
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
-    "cruxAddedBy": "add_missing_rows",
-    "highestStandardScoreSource": "official-distribution"
+    "cruxAddedBy": "add_missing_rows"
   },
   {
     "curriculum": "2015",
@@ -220632,7 +220627,7 @@
       11.24,
       2.25
     ],
-    "highestStandardScore": 79,
+    "highestStandardScore": 100,
     "rawCuts": [
       24,
       18,
@@ -220654,8 +220649,7 @@
       "highestStandardScore"
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
-    "cruxAddedBy": "add_missing_rows",
-    "highestStandardScoreSource": "official-distribution"
+    "cruxAddedBy": "add_missing_rows"
   },
   {
     "curriculum": "2015",
@@ -221018,7 +221012,7 @@
       null,
       3.85
     ],
-    "highestStandardScore": 86,
+    "highestStandardScore": 92,
     "rawCuts": [
       33,
       21,
@@ -221040,8 +221034,7 @@
       "highestStandardScore"
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
-    "cruxAddedBy": "add_missing_rows",
-    "highestStandardScoreSource": "official-distribution"
+    "cruxAddedBy": "add_missing_rows"
   },
   {
     "curriculum": "2015",
@@ -221184,7 +221177,7 @@
       14.81,
       3.96
     ],
-    "highestStandardScore": 82,
+    "highestStandardScore": 84,
     "rawCuts": [
       36,
       31,
@@ -221206,8 +221199,7 @@
       "highestStandardScore"
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
-    "cruxAddedBy": "add_missing_rows",
-    "highestStandardScoreSource": "official-distribution"
+    "cruxAddedBy": "add_missing_rows"
   },
   {
     "curriculum": "2015",
@@ -221460,7 +221452,7 @@
       14.02,
       3.66
     ],
-    "highestStandardScore": 72,
+    "highestStandardScore": 88,
     "rawCuts": [
       33,
       28,
@@ -221482,8 +221474,7 @@
       "highestStandardScore"
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
-    "cruxAddedBy": "add_missing_rows",
-    "highestStandardScoreSource": "official-distribution"
+    "cruxAddedBy": "add_missing_rows"
   },
   {
     "curriculum": "2015",
@@ -222616,7 +222607,7 @@
       10,
       4
     ],
-    "highestStandardScore": 89,
+    "highestStandardScore": 98,
     "rawCuts": [
       31,
       24,
@@ -222638,8 +222629,7 @@
       "highestStandardScore"
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
-    "cruxAddedBy": "add_missing_rows",
-    "highestStandardScoreSource": "official-distribution"
+    "cruxAddedBy": "add_missing_rows"
   },
   {
     "curriculum": "2015",
@@ -222727,7 +222717,7 @@
       13,
       3
     ],
-    "highestStandardScore": 94,
+    "highestStandardScore": 100,
     "rawCuts": [
       29,
       21,
@@ -222749,8 +222739,7 @@
       "highestStandardScore"
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
-    "cruxAddedBy": "add_missing_rows",
-    "highestStandardScoreSource": "official-distribution"
+    "cruxAddedBy": "add_missing_rows"
   },
   {
     "curriculum": "2015",
@@ -223993,7 +223982,7 @@
       11,
       6
     ],
-    "highestStandardScore": 89,
+    "highestStandardScore": 97,
     "rawCuts": [
       29,
       25,
@@ -224015,8 +224004,7 @@
       "highestStandardScore"
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
-    "cruxAddedBy": "add_missing_rows",
-    "highestStandardScoreSource": "official-distribution"
+    "cruxAddedBy": "add_missing_rows"
   },
   {
     "curriculum": "2015",
@@ -224104,7 +224092,7 @@
       13.85,
       4.03
     ],
-    "highestStandardScore": 81,
+    "highestStandardScore": 84,
     "rawCuts": [
       37,
       32,
@@ -224126,8 +224114,7 @@
       "highestStandardScore"
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
-    "cruxAddedBy": "add_missing_rows",
-    "highestStandardScoreSource": "official-distribution"
+    "cruxAddedBy": "add_missing_rows"
   },
   {
     "curriculum": "2015",
@@ -224215,7 +224202,7 @@
       11.46,
       3.13
     ],
-    "highestStandardScore": 71,
+    "highestStandardScore": 89,
     "rawCuts": [
       35,
       30,
@@ -224237,8 +224224,7 @@
       "highestStandardScore"
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
-    "cruxAddedBy": "add_missing_rows",
-    "highestStandardScoreSource": "official-distribution"
+    "cruxAddedBy": "add_missing_rows"
   },
   {
     "curriculum": "2015",
@@ -224326,7 +224312,7 @@
       11.67,
       5.0
     ],
-    "highestStandardScore": 72,
+    "highestStandardScore": 97,
     "rawCuts": [
       29,
       26,
@@ -224348,8 +224334,7 @@
       "highestStandardScore"
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
-    "cruxAddedBy": "add_missing_rows",
-    "highestStandardScoreSource": "official-distribution"
+    "cruxAddedBy": "add_missing_rows"
   },
   {
     "curriculum": "2015",
@@ -225757,7 +225742,7 @@
       9.62,
       5.77
     ],
-    "highestStandardScore": 73,
+    "highestStandardScore": 100,
     "rawCuts": [
       20,
       17,
@@ -225779,8 +225764,7 @@
       "highestStandardScore"
     ],
     "cruxSourceUrl": "https://suneungcalc.com/",
-    "cruxAddedBy": "add_missing_rows",
-    "highestStandardScoreSource": "official-distribution"
+    "cruxAddedBy": "add_missing_rows"
   },
   {
     "curriculum": "2015",

@@ -1503,7 +1503,7 @@ def score_stats_html(sc: dict) -> str:
     else:
         cells.append((f'1등급컷 ({kind or "비공식"})', f'{esc(sc["raw"])}<small>원점수</small>', True))
         if sc.get('top') is not None:
-            cells.append(('표준점수 최고점', esc(sc['top']), True))
+            cells.append(('표준점수 최고점 (만점 기준)', esc(sc['top']), True))
         elif sc.get('std') is not None:
             cells.append(('1등급 표준점수', esc(sc['std']), True))
         if sc.get('cum') is not None:
@@ -2141,8 +2141,8 @@ def suneung_dist_html(it: dict) -> str:
         return ''
     mode = max(freq.items(), key=lambda kv: kv[1])[0]
     female = sum(v['female'] for v in dist.values())
-    cells = [('응시자', f'{n:,}<small>명</small>'), ('표준점수 최고점', f'{max(freq)}'),
-             ('최고점 인원', f'{freq[max(freq)]:,}<small>명</small>'), ('성비 (남 : 여)', f'{(n - female) / n * 100:.1f} : {female / n * 100:.1f}')]
+    cells = [('응시자', f'{n:,}<small>명</small>'), ('실제 최고점', f'{max(freq)}'),
+             ('실제 최고점 인원', f'{freq[max(freq)]:,}<small>명</small>'), ('성비 (남 : 여)', f'{(n - female) / n * 100:.1f} : {female / n * 100:.1f}')]
     cut = _dist_cut_matcher()(it)
     svg = dist_svg(freq, f'{subj} 표준점수 분포', clean_cut_series(cut.get('standardCuts'), 1, 200) if cut else None)
     scope = f'{subj} 영역 전체 응시자 기준입니다. ' if shared else ''
@@ -3405,7 +3405,8 @@ def set_cut_summary(head: str, exams: list[dict], scores: dict, official_src: bo
         body_t = f'영어 1등급 비율은 {ratio:g}%입니다.'
     # 상대평가 원점수컷은 평가원·교육청이 발표하지 않는다 — 이 사이트의 값은 모두 EBSi·입시기관 값
     has_raw = bool(groups)
-    src_t = ((('표준점수 최고점과 영어 1등급 비율은' if ratio is not None else '표준점수 최고점은') + ' 평가원·시도교육청 발표값입니다. ' if official_src else '')
+    src_t = (('영어 1등급 비율은 평가원·시도교육청 발표값입니다. ' if official_src and ratio is not None else '')
+             + ('표준점수 최고점은 원점수 만점일 때의 표준점수입니다. ' if official_src else '')
              + (('원점수 1등급컷은 공식 발표값이 아니라 EBSi·입시기관 값이며, 역산·추정한 값은 따로 표시했습니다. ' if estimated
                  else '원점수 1등급컷은 공식 발표값이 아니라 EBSi·입시기관 값입니다. ') if has_raw else ''))
     src = (html_escape(src_t, quote=False)
