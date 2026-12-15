@@ -1,25 +1,25 @@
 'use strict';
-import { CURRICULUM_CONFIG, getTypeConf, prettySub } from './config.js?v=4839d7be714e4b6365ca';
-import { escHtml as _escHtml, escAttr, safeUrl as _safeUrl, $ as _$ } from './lib/dom.js?v=4839d7be714e4b6365ca';
-import { setMeta, setMetaProp, setCanonical, injectJsonLd as _injectJsonLd, STATIC_PAGE, applySeo } from './lib/seo.js?v=4839d7be714e4b6365ca';
-import { renderAllAdSlots } from './lib/ads.js?v=4839d7be714e4b6365ca';
-import { renderPdf, renderPreviewCover, renderUnsupported, renderEmpty, urlExtension } from './lib/exam-pdf.js?v=4839d7be714e4b6365ca';
-import { LOADING_PREVIEWS } from './lib/loading-previews.js?v=4839d7be714e4b6365ca';
-import { renderGradeDist } from './lib/exam-gradedist.js?v=4839d7be714e4b6365ca';
-import { pushRecent } from './lib/recent.js?v=4839d7be714e4b6365ca';
-import './lib/report.js?v=4839d7be714e4b6365ca';
-import { shareLink } from './lib/share.js?v=4839d7be714e4b6365ca';
-import { mountExamDock } from './lib/exam-dock.js?v=4839d7be714e4b6365ca';
-import { enableForcedDownloads } from './lib/download.js?v=4839d7be714e4b6365ca';
+import { CURRICULUM_CONFIG, getTypeConf, prettySub } from './config.js?v=610466e2179523277fcf';
+import { escHtml as _escHtml, escAttr, safeUrl as _safeUrl, $ as _$ } from './lib/dom.js?v=610466e2179523277fcf';
+import { setMeta, setMetaProp, setCanonical, injectJsonLd as _injectJsonLd, STATIC_PAGE, applySeo } from './lib/seo.js?v=610466e2179523277fcf';
+import { renderAllAdSlots } from './lib/ads.js?v=610466e2179523277fcf';
+import { renderPdf, renderPreviewCover, renderUnsupported, renderEmpty, urlExtension } from './lib/exam-pdf.js?v=610466e2179523277fcf';
+import { LOADING_PREVIEWS } from './lib/loading-previews.js?v=610466e2179523277fcf';
+import { renderGradeDist } from './lib/exam-gradedist.js?v=610466e2179523277fcf';
+import { pushRecent } from './lib/recent.js?v=610466e2179523277fcf';
+import './lib/report.js?v=610466e2179523277fcf';
+import { shareLink } from './lib/share.js?v=610466e2179523277fcf';
+import { mountExamDock } from './lib/exam-dock.js?v=610466e2179523277fcf';
+import { enableForcedDownloads } from './lib/download.js?v=610466e2179523277fcf';
 // 듣기 플레이어는 듣기 음원이 있는 영어 페이지에서만 받는다(나머지 상세 페이지는 10KB 덜 받음)
 // 스크립트를 못 받으면(연결이 잠깐 끊김) 한 번 더 받아 보고, 그래도 안 되면 음원 링크라도 남긴다 — 전에는 듣기 칸이 빈 채로 남았다
-const LISTEN_PLAYER = './lib/listen-player.js?v=4839d7be714e4b6365ca';
+const LISTEN_PLAYER = './lib/listen-player.js?v=610466e2179523277fcf';
 const mountListenPlayer = (el, opts) => import(LISTEN_PLAYER)
   .catch(() => import(LISTEN_PLAYER + '&retry=1'))   // 실패한 import 는 브라우저에 남아 같은 주소로는 다시 받지 못한다
   .then(m => m.mountListenPlayer(el, opts))
   .catch(() => { el.insertAdjacentHTML('beforeend', `<a class="exam__listen-dl" href="${_escHtml(opts.src)}" download>영어 듣기 mp3 열기</a>`); });
 // 동적 split 주소도 CI 자산 버전을 따라야 이전 PDF 연결이 브라우저 캐시에 남지 않는다.
-const DATA_VERSION = '4839d7be714e4b6365ca';
+const DATA_VERSION = '610466e2179523277fcf';
 
 enableForcedDownloads();
 
@@ -325,7 +325,7 @@ async function main() {
   // (robots.txt 가 data/exam/ 을 막아 검색엔진 렌더러가 여기로 오면 12MB 를 매 페이지 받게 된다)
   if (!exam && !isStaticExam) {
     try {
-      const res = await fetch('data/exams.json?v=4839d7be714e4b6365ca');
+      const res = await fetch('data/exams.json?v=610466e2179523277fcf');
       if (res.ok) {
         const exams = await res.json();
         exam = exams.find(e => e.id === id) ?? null;
