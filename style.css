@@ -1067,6 +1067,7 @@ body:has(.selbar:not([hidden])) .pagination-wrap { margin-bottom: 72px; }
 .exam__chips .chiplet--ink { font-family: var(--mono); font-size: 12px; color: var(--ink-4); }
 .exam__title { font-size: 28px; line-height: 1.25; font-weight: var(--h1-weight); letter-spacing: var(--h1-track); }
 .exam__sub { font-size: 13.5px; color: var(--ink-4); }
+.exam__sub:empty { display: none; }
 .exam__answer { margin: 6px 0 0; max-width: 680px; font-size: 15px; line-height: 1.65; color: var(--ink-2); }
 .exam__answer-src { margin: 2px 0 0; max-width: 680px; font-size: 12.5px; line-height: 1.6; color: var(--ink-4); }
 .exam__answer-src a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }

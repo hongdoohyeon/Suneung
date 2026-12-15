@@ -1536,9 +1536,8 @@ def exam_cut_answer(it: dict, head: str, sc: dict | None) -> str:
         src = '원점수 1등급컷은 EBSi·입시기관이 낸 값입니다'
         cut = sc.get('cut') or {}
         if cut.get('source') == 'crux-table':
-            # 크럭스컨설팅 사용 허락 조건 — 페이지 소개에 '크럭스컨설팅의 crux table' 명시
-            src = ('등급컷은 크럭스컨설팅의 crux table 값입니다' if 'rawCuts' in (cut.get('cruxFields') or [])
-                   else '표준점수·백분위는 크럭스컨설팅의 crux table 값이고, 원점수 1등급컷은 EBSi·입시기관이 낸 값입니다')
+            # 크럭스 출처는 등급컷 표 아래 설명·출처 줄에만 단다 (2026-12-15 사용자 요청으로 상단 줄 제거)
+            src = ''
     if src:
         src = src.rstrip('. ') + '. <a href="data-policy.html">출처 기준</a>'
     return (f'<p class="exam__answer"><strong>{e}</strong> {body}</p>'
@@ -1598,10 +1597,14 @@ def grade_table_html(cut: dict, absolute: bool, ratios: list | None = None) -> s
     if crux and not crux_raw:
         note = ' · '.join(x for x in (note, '표준점수·백분위는 크럭스컨설팅의 crux table') if x)
     if crux and not absolute and any(v is not None for v in clean_cut_series(cut.get('cumulativePercent'), 0, 100) or []):
-        note = (note + ' ' if note else '') + '누적 비율만 크럭스 자료가 아닙니다.'
-    lead = ' · '.join(x for x in (f'만점 {cut.get("fullScore")}점' if cut.get('fullScore') else '',
-                                  '절대평가' if absolute else '') if x)
-    legend = (lead + ('. ' if crux_raw else ' · ') + note) if lead and note else (lead or note)
+        note = (note + ' ' if note else '') + '누적 비율은 크럭스 자료가 아닙니다.'
+    if crux_raw and not absolute:
+        # 크럭스 원점수컷 표: 출처 문장을 설명 맨 앞에 둔다 (페이지 상단 출처 줄 대신)
+        legend = ' '.join(x for x in ('등급컷은 크럭스컨설팅의 crux table 값입니다. <a href="data-policy.html">출처 기준</a>', note) if x)
+    else:
+        lead = ' · '.join(x for x in (f'만점 {cut.get("fullScore")}점' if cut.get('fullScore') else '',
+                                      '절대평가' if absolute else '') if x)
+        legend = (lead + ('. ' if crux_raw else ' · ') + note) if lead and note else (lead or note)
     head = ''.join(f'<th scope="col">{lbl}</th>' for lbl, _, _ in cols)
     return ('<table class="grade-table"><thead><tr><th scope="col">등급</th>' + head + '</tr></thead>'
             '<tbody' + ('' if absolute else ' class="spoil-val"') + '>' + ''.join(rows) + '</tbody></table>'
@@ -2815,8 +2818,7 @@ def build_static_exam_pages(items: list[dict], template_path: Path, out_root: Pa
         html = html.replace('<div class="exam__chips" id="examChips"></div>',
                             f'<div class="exam__chips" id="examChips">{chips}</div>', 1)
         html = html.replace('<p class="exam__sub" id="examSub"></p>',
-                            f'<p class="exam__sub" id="examSub">{html_escape(exam_sub_label(it), quote=False)}</p>'
-                            + exam_cut_answer(it, head, sc), 1)
+                            exam_cut_answer(it, head, sc), 1)
 
         # 시험 정보 카드 + 소개 문장(검색엔진용 고유 설명 — 키워드 나열 없이 사실만)
         facts = ''.join(f'<dt>{k}</dt><dd>{v}</dd>' for k, v in exam_fact_rows(it))

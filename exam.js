@@ -139,7 +139,6 @@ function renderHead(exam) {
       `<span class="chiplet chiplet--ink">${escHtml(dy.label)}${dy.suffix ? ' ' + dy.suffix : ''}</span>`;
   }
   if ($('examTitle').textContent.trim() === '자료 불러오는 중…') $('examTitle').textContent = buildTitle(exam);
-  if (!$('examSub').textContent.trim()) $('examSub').textContent = buildSubtitle(exam);
   if (!$('examFacts')?.children.length) $('examInfo')?.setAttribute('hidden', '');
 
   // 다운로드 액션
