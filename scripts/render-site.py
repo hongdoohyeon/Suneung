@@ -475,7 +475,68 @@ def subject_hub_list(items: list[dict]) -> list[dict]:
     return hubs
 
 
-def _write_subject_hub(h: dict) -> None:
+_HUB_TREND_ROWS = 30
+
+
+def _hub_cut_trend(h: dict, scores: dict) -> str:
+    """과목 허브 첫머리 '최근 1등급컷' 표 — 회차·시험 페이지에 흩어진 1등급컷·표준점수 최고점을 한 표로 모은다.
+    허브가 링크 목록만으로 보이지 않도록, 이 허브에만 있는 묶음 정보를 준다. 값이 3행 미만이면 빈 문자열."""
+    esc = lambda v: bd.html_escape(str(v), quote=False)
+    picked = []
+    for it in h['exams']:
+        sc = scores.get(it['id'])
+        if not sc:
+            continue
+        if sc['abs']:
+            if sc.get('ratio') is None:
+                continue   # 한국사처럼 비교할 값이 없는 절대평가
+        elif sc['raw'] is None:
+            continue
+        picked.append((it, sc))
+    # 최근 4개 시행년도만 — 한국사처럼 옛 시험에만 컷이 있는 허브에 10년 전 표가 '최근'으로 올라오지 않게
+    newest = max((it.get('examYear') or 0) for it, _ in picked) if picked else 0
+    picked = [r for r in picked if (r[0].get('examYear') or 0) >= newest - 3]
+    if len(picked) < 3:
+        return ''
+    picked.sort(key=lambda r: (-(r[0].get('examYear') or 0), -(r[0].get('month') or 0),
+                               r[0].get('studentGrade') and -r[0]['studentGrade'] or 0,
+                               str(r[0].get('type') or ''), bd._subject_sort_key(r[0])))
+    picked = picked[:_HUB_TREND_ROWS]
+    any_crux = any_other = False
+    rows = []
+    for it, sc in picked:
+        lab = bd.build_exam_meta(it)['head']
+        if sc['abs']:
+            base = f'{sc["raw"]:g}점 · ' if sc['raw'] is not None else ''
+            cut = esc(f'{base}1등급 {sc["ratio"]:g}%')
+        else:
+            crux = sc.get('basis') == 'crux_table'
+            any_crux = any_crux or crux
+            any_other = any_other or not crux
+            kind = '' if crux else bd._basis_kind(sc)
+            cut = esc(f'{sc["raw"]:g}점') + (f'<small class="examset__est">{esc(kind)}</small>' if kind else '')
+        top = f'{sc["top"]:g}점' if sc.get('top') is not None else '-'
+        rows.append((f'<tr><th scope="row"><a href="exam-{it["id"]}.html">{esc(lab)}</a></th>'
+                     f'<td>{cut}</td>', f'<td>{esc(top)}</td>'))
+    with_top = any(sc.get('top') is not None for _, sc in picked)   # 영어(절대평가)는 표준점수가 없다
+    rows = [a + (b if with_top else '') + '</tr>' for a, b in rows]
+    src = ('원점수 1등급컷은 크럭스컨설팅의 crux table 값입니다.' if any_crux and not any_other
+           else '원점수 1등급컷은 크럭스컨설팅의 crux table과 EBSi·입시기관 값입니다.' if any_crux
+           else '원점수 1등급컷은 EBSi·입시기관이 낸 값입니다.' if any_other else '')
+    return ('<section class="legal__section examset__facts" aria-labelledby="hubTrendTitle">'
+            '<h2 id="hubTrendTitle">최근 시험 1등급컷</h2>'
+            f'<p>최근 {len(rows)}개 시험의 1등급컷' + ('과 표준점수 최고점(만점 기준)' if with_top else '') + '입니다. '
+            f'시험 이름을 누르면 문제지·정답과 등급별 컷을 볼 수 있어요. {src} '
+            '<a href="data-policy.html">출처 기준</a></p>'
+            '<div class="examset__facts-scroll"><table class="examset__table"><thead><tr>'
+            '<th scope="col">시험</th><th scope="col">1등급컷</th>'
+            + ('<th scope="col">표준점수 최고점</th>' if with_top else '') +
+            f'</tr></thead><tbody>{"".join(rows)}</tbody></table></div>'
+            + ('<p class="grade-table__src">출처: <a href="https://suneungcalc.com/" rel="noopener" target="_blank">크럭스컨설팅의 crux table</a></p>' if any_crux else '')
+            + '</section>')
+
+
+def _write_subject_hub(h: dict, scores: dict | None = None) -> None:
     base = 'https://kicegg.com'
     tl = _TG_HUB_LABEL[h['tg']]
     subject, fname, count = h['subject'], h['fname'], h['count']
@@ -500,6 +561,9 @@ def _write_subject_hub(h: dict) -> None:
         label = f'{gy}학년도' if gy else '기타'
         sections.append(f'<section class="legal__section"><h2>{label}</h2>'
                         f'<ul class="hub-list">{"".join(lis)}</ul></section>')
+    trend = _hub_cut_trend(h, scores) if scores else ''
+    if trend:
+        sections.insert(0, trend)
 
     yr_sp = (yr + ' ') if yr else ''
     intro = (f'{topic} 기출 {count}건을 한곳에 모았습니다. '
@@ -518,8 +582,9 @@ def render_subject_hubs(items: list[dict]) -> list[dict]:
         for old in ROOT.glob(pat):
             old.unlink()
     hubs = subject_hub_list(items)
+    scores = bd.compute_exam_scores(items)
     for h in hubs:
-        _write_subject_hub(h)
+        _write_subject_hub(h, scores)
     print(f'  + 과목별 기출 허브 {len(hubs)}개')
     return hubs
 
