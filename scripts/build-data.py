@@ -625,83 +625,25 @@ def _og_badge_key(tg: str, typ: str = '') -> str:
 
 
 def _og_base(key: str):
-    """기관별 바탕 + 글래스 판(한 번만 그려 두고 복사해 쓴다)."""
+    """바탕: 사이트와 같은 미색 종이 + 머리(로고·이름·주소) + 가는 선. 장식은 넣지 않는다."""
     if key in _OG_BASE_CACHE:
         return _OG_BASE_CACHE[key].copy()
-    from PIL import Image, ImageDraw, ImageFilter, ImageEnhance, ImageChops
+    from PIL import Image, ImageDraw
     W, H = 1200, 630
     img = Image.new('RGB', (W, H), '#f4f3ee')
-    # 종이 질감(노이즈)은 넣지 않는다 — JPG 용량이 두 배가 된다(시험 카드 1만여 장)
-
-    # 판 뒤: 기관 색에서 뽑은 이웃 색 3~4개를 부드럽게 겹친 메시 그라데이션.
-    # 진한 배지 색을 그대로 섞으면 미색과 만나 탁해지므로, 같은 색상(hue)의 밝은 파스텔로 바꿔 쓴다.
-    # 글자가 놓이는 왼쪽 가운데는 비워 두고 오른쪽 위·왼쪽 아래 모서리에 색을 모은다.
-    import colorsys
-    fg, _bg = _OG_BADGE[key]
-    r_, g_, b_ = (int(fg[i:i + 2], 16) / 255 for i in (1, 3, 5))
-    hue, _l, sat = colorsys.rgb_to_hls(r_, g_, b_)
-    sat = max(.14, min(.78, sat * 1.25))
-
-    def _pastel(dh, l, ds=1.0):
-        rr, gg, bb = colorsys.hls_to_rgb((hue + dh) % 1, l, sat * ds)
-        return (int(rr * 255), int(gg * 255), int(bb * 255))
-
-    for (cx, cy, rx, ry, col, a, blur) in (
-        (1060, -40, 520, 330, _pastel(0, .71), 225, 110),        # 오른쪽 위: 주 색
-        (760, 40, 360, 240, _pastel(.07, .79, .9), 190, 100),     # 그 옆: 이웃 색(따뜻한 쪽)
-        (1180, 520, 360, 260, _pastel(-.08, .78, .85), 200, 110), # 오른쪽 아래: 이웃 색(차가운 쪽)
-        (-40, 640, 420, 240, _pastel(.04, .80, .8), 140, 110),    # 왼쪽 아래: 옅은 받침
-    ):
-        m = Image.new('L', (W, H), 0)
-        ImageDraw.Draw(m).ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=a)
-        m = m.filter(ImageFilter.GaussianBlur(blur))
-        img = Image.composite(Image.new('RGB', (W, H), col), img, m)
-
-    # 글래스 판: 뒤를 흐리고(채도·밝기 올림) 흰 막을 얹은 뒤, 그림자·테두리·빛 맺힘
-    x0, y0, x1, y1, r = 56, 112, W - 56, H - 56, 30
-    mask = Image.new('L', (W, H), 0)
-    ImageDraw.Draw(mask).rounded_rectangle([x0, y0, x1, y1], radius=r, fill=255)
-    sh_mask = mask.filter(ImageFilter.GaussianBlur(26)).point(lambda a: int(a * 0.22))
-    shifted = Image.new('L', (W, H), 0)
-    shifted.paste(sh_mask, (0, 18))
-    img = Image.composite(Image.new('RGB', (W, H), '#1a1a28'), img, shifted)
-    frosted = img.filter(ImageFilter.GaussianBlur(22))
-    frosted = ImageEnhance.Color(frosted).enhance(1.9)
-    frosted = ImageEnhance.Brightness(frosted).enhance(1.04)
-    frosted = Image.blend(frosted, Image.new('RGB', (W, H), '#ffffff'), 0.5)
-    img = Image.composite(frosted, img, mask)
-    # 가장자리: 왼쪽 위·오른쪽 아래에 빛이 맺히는 테(--glass-spec) + 바깥 0.5px 선
-    ring = Image.new('L', (W, H), 0)
-    rd = ImageDraw.Draw(ring)
-    rd.rounded_rectangle([x0, y0, x1, y1], radius=r, outline=255, width=3)
-    grad = Image.linear_gradient('L').resize((W, H))   # 위→아래
-    spec = Image.new('L', (W, H))
-    px = spec.load()
-    for yy in range(0, H, 2):
-        for xx in range(0, W, 2):
-            t = (xx / W + yy / H) / 2
-            v = 1 - t / .48 if t < .48 else (0 if t < .7 else (t - .7) / .3 * .75)
-            v = max(0, min(1, v))
-            g = int(255 * v)
-            px[xx, yy] = g
-    spec = spec.filter(ImageFilter.MaxFilter(3))
-    ring = ImageChops.multiply(ring, spec.point(lambda v: int(v * 0.9 + 0.1 * 255)))
-    img = Image.composite(Image.new('RGB', (W, H), '#ffffff'), img, ring)
-    edge = Image.new('L', (W, H), 0)
-    ImageDraw.Draw(edge).rounded_rectangle([x0 - 1, y0 - 1, x1 + 1, y1 + 1], radius=r + 1, outline=40, width=1)
-    img = Image.composite(Image.new('RGB', (W, H), '#000000'), img, edge)
-
-    # 판 밖 머리: 로고(막대 세 개) + 이름, 오른쪽 주소
     d = ImageDraw.Draw(img)
-    lx, ly, ls = 58, 38, 46
+    # 머리: 로고(막대 세 개) + 이름, 오른쪽 주소, 아래 가는 선(--line)
+    lx, ly, ls = 72, 50, 44
     d.rounded_rectangle([lx, ly, lx + ls, ly + ls], radius=10, fill='#0a0a0a')
+    k = ls / 46
     for (bx, by, bh, op) in ((11.5, 20, 17, .45), (20.5, 13, 24, .7), (29.5, 8.5, 28.5, 1)):
         c = int(10 + (250 - 10) * op)
-        d.rounded_rectangle([lx + bx, ly + by, lx + bx + 4.5, ly + by + bh], radius=1.5, fill=(c, c, c))
-    d.text((lx + ls + 16, ly + 6), '기출해체분석기', font=_og_font(29, 'Bold'), fill=_OG_INK)
+        d.rounded_rectangle([lx + bx * k, ly + by * k, lx + (bx + 4.5) * k, ly + (by + bh) * k], radius=1.5, fill=(c, c, c))
+    d.text((lx + ls + 16, ly + 5), '기출해체분석기', font=_og_font(28, 'Bold'), fill=_OG_INK)
     dom = 'kicegg.com'
     df = _og_font(24, 'SemiBold')
-    d.text((W - 60 - d.textlength(dom, font=df), ly + 11), dom, font=df, fill=_OG_INK4)
+    d.text((W - 72 - d.textlength(dom, font=df), ly + 10), dom, font=df, fill=_OG_INK4)
+    d.line([(72, 130), (W - 72, 130)], fill='#e2e2de', width=2)
     _OG_BASE_CACHE[key] = img
     return img.copy()
 
@@ -727,14 +669,16 @@ def _og_draw_text(d, xy, text, font, fill):
     return x
 
 
-def _og_card(key: str, badge: str, meta: str, title: str, boxes: list, foot: str, out_path: Path):
+def _og_card(key: str, badge: str, meta: str, title: str, items: list, out_path: Path):
+    """미색 바탕에 기관 배지·시행 정보, 시험명, 받을 수 있는 자료를 사이트 글자 그대로 놓는다.
+    색은 기관 배지에만 쓴다(사이트 원칙: 뜻이 있을 때만 색)."""
     from PIL import ImageDraw
     img = _og_base(key)
     d = ImageDraw.Draw(img)
     fg, bg = _OG_BADGE[key]
-    px, maxw = 104, 1200 - 104 * 2
+    px, maxw = 72, 1200 - 72 * 2
     # 제목 — 왼쪽 정렬, 길면 공백에서 두 줄(줄 길이가 가장 비슷하게)
-    size = 64
+    size = 68
     tf = _og_font(size, 'Bold')
     lines = [title]
     if _og_text_w(d, title, tf) > maxw:
@@ -742,16 +686,16 @@ def _og_card(key: str, badge: str, meta: str, title: str, boxes: list, foot: str
         cands = [(' '.join(words[:k]), ' '.join(words[k:])) for k in range(1, len(words))]
         if cands:
             lines = list(min(cands, key=lambda ab: max(_og_text_w(d, ab[0], tf), _og_text_w(d, ab[1], tf))))
-        size = 56
+        size = 60
         tf = _og_font(size, 'Bold')
         while max(_og_text_w(d, x, tf) for x in lines) > maxw and size > 40:
             size -= 2
             tf = _og_font(size, 'Bold')
-    lh = int(size * 1.28)
-    boxes = boxes[:5]
-    # 판(112~574) 안에서 내용 덩어리를 세로 가운데에
-    block = 44 + 26 + lh * len(lines) + (24 + 64 if boxes else 0) + (26 + 30 if foot else 0)
-    top = 112 + (574 - 112 - block) // 2
+    lh = int(size * 1.26)
+    text = ' · '.join(items)
+    # 선(130) 아래 남은 칸에서 내용 덩어리를 세로 가운데에
+    block = 44 + 30 + lh * len(lines) + (30 + 36 if text else 0)
+    top = 130 + (630 - 40 - 130 - block) // 2
     # 기관 배지(사각, --r-xs) + 시행 정보
     bf = _og_font(26, 'SemiBold')
     bw = 0
@@ -761,25 +705,13 @@ def _og_card(key: str, badge: str, meta: str, title: str, boxes: list, foot: str
         _og_draw_text(d, (px + 14, top + 6), badge, bf, fg)
     if meta:
         _og_draw_text(d, (px + bw, top + 7), meta, bf, _OG_INK4)
-    y = top + 44 + 26 - int(size * 0.12)
+    y = top + 44 + 30 - int(size * 0.12)
     for line in lines:
         _og_draw_text(d, (px, y), line, tf, _OG_INK)
         y += lh
-    y = top + 44 + 26 + lh * len(lines)
-    # 자료 칸 — 둥근 사각형, 흰 면 + 옅은 선, 체크 + 이름
-    if boxes:
-        cf = _og_font(28, 'SemiBold')
-        by, bx = y + 24, px
-        for lab in boxes:
-            w = _og_text_w(d, lab, cf) + 30 + 34 + 24
-            d.rounded_rectangle([bx, by, bx + w, by + 64], radius=14, fill=(255, 255, 255), outline=(226, 226, 222), width=1)
-            cx, cy = bx + 30 + 12, by + 32
-            d.line([(cx - 10, cy + 1), (cx - 3, cy + 8), (cx + 11, cy - 8)], fill=_OG_INK, width=4, joint='curve')
-            _og_draw_text(d, (bx + 30 + 34, by + 14), lab, cf, _OG_INK2)
-            bx += w + 12
-        y = by + 64
-    if foot:
-        _og_draw_text(d, (px, y + 26), foot, _og_font(24, 'SemiBold'), _OG_INK4)
+    # 받을 수 있는 자료 — 사이트 본문처럼 가운뎃점으로 이은 한 줄
+    if text:
+        _og_draw_text(d, (px, top + 44 + 30 + lh * len(lines) + 30), text, _og_font(30, 'SemiBold'), _OG_INK3)
     # 품질 56: 시험 카드 1만여 장이라 예전 카드(평균 30KB)와 같은 용량을 맞춘다(Pages 1GB 한도)
     img.save(out_path, 'JPEG', quality=56, optimize=True, progressive=True)
 
@@ -798,9 +730,8 @@ def generate_og_image(it: dict, head: str, out_path: Path, has_cut: bool = False
         labels.append('듣기')
     if has_cut:
         labels.append('등급컷')
-    foot = '가입 없이 무료' + (' · 등급컷은 풀고 나서 확인' if has_cut else '')
     _og_card(_og_badge_key(it.get('typeGroup'), it.get('type')), exam_badge_label(it), _exam_when(it),
-             head, labels, foot, out_path)
+             head, labels, out_path)
 
 
 def generate_set_og_image(head: str, exams: list[dict], has_cut: bool, tg: str, out_path: Path):
@@ -812,18 +743,16 @@ def generate_set_og_image(head: str, exams: list[dict], has_cut: bool, tg: str, 
         if s and s not in subjects:
             subjects.append(s)
     if len(subjects) > 5:
-        subjects = subjects[:4] + [f'외 {len(subjects) - 4}개']
+        subjects = subjects[:3] + [f'{subjects[3]} 외 {len(subjects) - 4}개']
     meta = ' · '.join(x for x in (_exam_when(e0), f'{len(exams)}개 영역') if x)
-    foot = '영역별 문제지 · 정답 · 해설' + (' · 등급컷' if has_cut else '') + ' 무료'
-    _og_card(_og_badge_key(tg, e0.get('type')), exam_badge_label(e0) if e0 else '', meta, head, subjects, foot, out_path)
+    _og_card(_og_badge_key(tg, e0.get('type')), exam_badge_label(e0) if e0 else '', meta, head, subjects, out_path)
 
 
 
 def generate_default_og_image(out_path: Path):
     """사이트 기본 공유 카드(og-image.png) — 시험 카드와 같은 틀."""
     _og_card('suneung', '', '수능 · 평가원 · 교육청 · 사관 · 경찰대 · LEET · MEET · 논술 · 검정고시',
-             '기출 문제지를 한 페이지에서', ['문제지', '정답', '해설', '등급컷'],
-             '가입 없이 무료 · 등급컷은 풀고 나서 확인', out_path)
+             '수능 기출 PDF', ['문제지', '정답', '해설', '등급컷', '영어 듣기'], out_path)
 
 # ─ 학생 검색어 별칭 ──────────────────────────────────────────────
 # "27학년도 5모" / "2026년 5월 고3 학평" 같은 약식·정식 검색어를 본문·키워드 배열에 깔아둠.
