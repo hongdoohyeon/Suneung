@@ -8,7 +8,7 @@
 |---|---|---|
 | `page_view` | 모든 페이지 | `content_group` = home · exam · exam_set · hub · blog · calendar · info · 404 |
 | `exam_view` | 과목 상세가 시험 정보를 받았을 때 | exam_id · exam_group · exam_type · grade_year · subject |
-| `material_download` | 자료 다운로드 클릭 | file_kind(question·answer·solution·listening·script·other) · file_ext · file_name · click_area · subject |
+| `material_download` | 자료 다운로드 클릭(`a[download]`, 허브 목록의 `a.hub-dl` — 2026-12-16 추가, click_area=`hub_list`, subject=행 제목) | file_kind(question·answer·solution·listening·script·other) · file_ext · file_name · click_area · subject |
 | `bulk_download` | 여러 시험 선택 → 받기 | mode(merge·zip·each) · exam_count · file_count · kinds |
 | `search` / `search_no_results` | 기출검색 검색어(입력 멈추고 1.5초) | search_term · result_count |
 | `filter_apply` | 필터 변경(처음 열린 상태는 제외) | filters · result_count |
