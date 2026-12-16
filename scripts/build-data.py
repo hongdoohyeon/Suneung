@@ -598,259 +598,232 @@ _OG_FONT_PATH = (str(_BUNDLED_OG_FONT) if _BUNDLED_OG_FONT.exists()
                  else '/System/Library/Fonts/AppleSDGothicNeo.ttc')
 _OG_DIR = ROOT / 'og'
 
-def _og_stats(sc: dict | None, wr: list | None) -> tuple[list, list]:
-    """OG 카드 숫자 칸 [(라벨, 값, 작은 꼬리표)] 과 출처 문구 목록. 보여 줄 값이 없으면 ([], [])."""
-    if not sc:
-        return [], []
-    boxes, src = [], []
-    if sc['abs']:
-        if sc.get('ratio') is None:
-            return [], []
-        if sc.get('raw') is not None:
-            boxes.append(('1등급 기준', f'{sc["raw"]:g}점', '이상'))
-        boxes.append(('1등급 비율', f'{sc["ratio"]:g}%', ''))
-    else:
-        if sc.get('raw') is None:
-            return [], []
-        crux = sc.get('basis') == 'crux_table'
-        kind = '' if crux else _basis_kind(sc)
-        boxes.append(('원점수 1등급컷', f'{sc["raw"]:g}점', kind))
-        if sc.get('top') is not None:
-            boxes.append(('표준점수 최고점', f'{sc["top"]:g}점', '만점 기준'))
-        src.append('원점수 1등급컷: 크럭스컨설팅의 crux table' if crux
-                   else '원점수 1등급컷: EBSi·입시기관 추정' if kind else '')
-    if wr and len(boxes) < 3:
-        no, rate = wr[0][0], wr[0][1]
-        boxes.append(('오답률 1위', f'{no}번', f'{rate:g}%'))
-        src.append('오답률: EBSi')
-    return boxes, [s for s in src if s]
+# ─ 공유 카드(OG) — 사이트 디자인을 따른다 ────────────────────────
+# 미색 종이 바탕(--bg #f4f3ee)+옅은 질감, 그 위에 떠 있는 리퀴드 글래스 판(--glass) 하나.
+# 판 뒤에는 시험지 몇 장과 기관 색 번짐만 — 글래스가 흐리게 비친다. 글자는 거의 검정(--ink),
+# 색은 기관 배지(--tb-*)에만. 모서리는 둥근 사각형, 알약 없음.
+# 등급컷·점수·정답 숫자는 넣지 않는다: 링크를 받은 사람이 풀기 전에 보게 되므로(사용자 결정 2026-12-16).
+_OG_FONT_DIR = Path(__file__).resolve().parent.parent / 'fonts'
+_OG_BADGE = {   # style.css --tb-* (라이트)
+    'suneung': ('#0066cc', '#e6f0fa'), 'csat': ('#0a3a75', '#dbe3ef'), 'education': ('#475569', '#eef1f4'),
+    'military': ('#6b4220', '#efe9df'), 'police': ('#0c4a6e', '#e0f2fe'), 'leet': ('#a3243b', '#f4dbe0'),
+    'meet': ('#9a4508', '#f6e2c6'), 'peet': ('#5b6410', '#eceed2'), 'essay': ('#6d28d9', '#f5f3ff'),
+    'ged': ('#0e7a5f', '#e7f5ef'), 'reference': ('#45454c', '#ededef'),
+}
+_OG_INK, _OG_INK2, _OG_INK3, _OG_INK4 = '#18181a', '#2d2d30', '#47474b', '#6c6c70'
+_OG_BASE_CACHE: dict = {}
 
 
-def generate_og_image(it: dict, head: str, out_path: Path, sc: dict | None = None, wr: list | None = None):
-    """1200×630 JPG. 흰 배경 + 색띠 + 시험명 + 부가정보.
-    등급컷이 있으면 시험명 아래에 1등급컷·표준점수 최고점(만점 기준)·오답률 1위 칸을 그려
-    카톡·커뮤니티에 링크만 붙여도 미리보기에서 핵심 숫자가 보이게 한다(공유 카드)."""
-    boxes, src = _og_stats(sc, wr)
-    if boxes:
-        return _og_stat_card(it, head, boxes, src, out_path)
-    from PIL import Image, ImageDraw, ImageFont
+def _og_font(size: int, weight: str = 'Regular'):
+    from PIL import ImageFont
+    p = _OG_FONT_DIR / f'SUITE-{weight}.ttf'
+    return ImageFont.truetype(str(p) if p.exists() else _OG_FONT_PATH, size)
+
+
+def _og_badge_key(tg: str, typ: str = '') -> str:
+    return 'csat' if tg == 'suneung' and typ == 'csat' else (tg if tg in _OG_BADGE else 'suneung')
+
+
+def _og_base(key: str):
+    """기관별 바탕 + 글래스 판(한 번만 그려 두고 복사해 쓴다)."""
+    if key in _OG_BASE_CACHE:
+        return _OG_BASE_CACHE[key].copy()
+    import random
+    from PIL import Image, ImageDraw, ImageFilter, ImageEnhance, ImageChops
     W, H = 1200, 630
-    img = Image.new('RGB', (W, H), '#ffffff')
+    rnd = random.Random(7)
+    img = Image.new('RGB', (W, H), '#f4f3ee')
+    # 종이 질감(노이즈)은 넣지 않는다 — JPG 용량이 두 배가 된다(시험 카드 1만여 장)
+
+    # 판 뒤: 기관 색 번짐 + 비스듬히 놓인 시험지 세 장
+    fg, _bg = _OG_BADGE[key]
+    blob = Image.new('L', (W, H), 0)
+    bd_ = ImageDraw.Draw(blob)
+    bd_.ellipse([640, -160, 1280, 380], fill=105)
+    bd_.ellipse([-180, 400, 380, 780], fill=55)
+    blob = blob.filter(ImageFilter.GaussianBlur(90))
+    img = Image.composite(Image.new('RGB', (W, H), fg), img, blob)
+    for i, (x, y, ang) in enumerate(((700, 60, -9), (790, 40, 4), (880, 90, 13))):
+        sh = Image.new('RGBA', (300, 400), (0, 0, 0, 0))
+        sd = ImageDraw.Draw(sh)
+        sd.rounded_rectangle([0, 0, 299, 399], radius=10, fill=(252, 251, 248, 255), outline=(207, 207, 202, 255))
+        for ly in range(40, 380, 22):
+            w = rnd.randint(140, 250)
+            sd.rounded_rectangle([28, ly, 28 + w, ly + 7], radius=3, fill=(214, 214, 210, 255))
+        sh = sh.rotate(ang, expand=True, resample=Image.BICUBIC)
+        shadow = Image.new('RGBA', sh.size, (0, 0, 0, 0))
+        shadow.putalpha(sh.getchannel('A').point(lambda a: int(a * 0.18)))
+        shadow = shadow.filter(ImageFilter.GaussianBlur(10))
+        img.paste(shadow, (x, y + 10), shadow)
+        img.paste(sh, (x, y), sh)
+
+    # 글래스 판: 뒤를 흐리고(채도·밝기 올림) 흰 막을 얹은 뒤, 그림자·테두리·빛 맺힘
+    x0, y0, x1, y1, r = 56, 112, W - 56, H - 56, 30
+    mask = Image.new('L', (W, H), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([x0, y0, x1, y1], radius=r, fill=255)
+    sh_mask = mask.filter(ImageFilter.GaussianBlur(26)).point(lambda a: int(a * 0.22))
+    shifted = Image.new('L', (W, H), 0)
+    shifted.paste(sh_mask, (0, 18))
+    img = Image.composite(Image.new('RGB', (W, H), '#1a1a28'), img, shifted)
+    frosted = img.filter(ImageFilter.GaussianBlur(22))
+    frosted = ImageEnhance.Color(frosted).enhance(1.9)
+    frosted = ImageEnhance.Brightness(frosted).enhance(1.04)
+    frosted = Image.blend(frosted, Image.new('RGB', (W, H), '#ffffff'), 0.58)
+    img = Image.composite(frosted, img, mask)
+    # 가장자리: 왼쪽 위·오른쪽 아래에 빛이 맺히는 테(--glass-spec) + 바깥 0.5px 선
+    ring = Image.new('L', (W, H), 0)
+    rd = ImageDraw.Draw(ring)
+    rd.rounded_rectangle([x0, y0, x1, y1], radius=r, outline=255, width=3)
+    grad = Image.linear_gradient('L').resize((W, H))   # 위→아래
+    spec = Image.new('L', (W, H))
+    px = spec.load()
+    for yy in range(0, H, 2):
+        for xx in range(0, W, 2):
+            t = (xx / W + yy / H) / 2
+            v = 1 - t / .48 if t < .48 else (0 if t < .7 else (t - .7) / .3 * .75)
+            v = max(0, min(1, v))
+            g = int(255 * v)
+            px[xx, yy] = g
+    spec = spec.filter(ImageFilter.MaxFilter(3))
+    ring = ImageChops.multiply(ring, spec.point(lambda v: int(v * 0.9 + 0.1 * 255)))
+    img = Image.composite(Image.new('RGB', (W, H), '#ffffff'), img, ring)
+    edge = Image.new('L', (W, H), 0)
+    ImageDraw.Draw(edge).rounded_rectangle([x0 - 1, y0 - 1, x1 + 1, y1 + 1], radius=r + 1, outline=40, width=1)
+    img = Image.composite(Image.new('RGB', (W, H), '#000000'), img, edge)
+
+    # 판 밖 머리: 로고(막대 세 개) + 이름, 오른쪽 주소
     d = ImageDraw.Draw(img)
+    lx, ly, ls = 58, 38, 46
+    d.rounded_rectangle([lx, ly, lx + ls, ly + ls], radius=10, fill='#0a0a0a')
+    for (bx, by, bh, op) in ((11.5, 20, 17, .45), (20.5, 13, 24, .7), (29.5, 8.5, 28.5, 1)):
+        c = int(10 + (250 - 10) * op)
+        d.rounded_rectangle([lx + bx, ly + by, lx + bx + 4.5, ly + by + bh], radius=1.5, fill=(c, c, c))
+    d.text((lx + ls + 16, ly + 6), '기출해체분석기', font=_og_font(29, 'Bold'), fill=_OG_INK)
+    dom = 'kicegg.com'
+    df = _og_font(24, 'SemiBold')
+    d.text((W - 60 - d.textlength(dom, font=df), ly + 11), dom, font=df, fill=_OG_INK4)
+    _OG_BASE_CACHE[key] = img
+    return img.copy()
 
-    # typeGroup별 색띠
-    color = {
-        'suneung':   '#1f6feb',
-        'education': '#475569',
-        'military':  '#6b4220',
-        'police':    '#2e3a5f',
-        'leet':      '#7c2d12',
-        'meet':      '#581c87',
-        'peet':      '#5b6410',
-        'ged':       '#0e7a5f',
-    }.get(it.get('typeGroup'), '#1f6feb')
-    d.rectangle([0, 0, W, 12], fill=color)
 
-    brand_font  = ImageFont.truetype(_OG_FONT_PATH, 30)
-    title_font  = ImageFont.truetype(_OG_FONT_PATH, 64)
-    sub_font    = ImageFont.truetype(_OG_FONT_PATH, 32)
-    bottom_font = ImageFont.truetype(_OG_FONT_PATH, 26)
-    domain_font = ImageFont.truetype(_OG_FONT_PATH, 22)
+def _og_text_w(d, text, font):
+    return sum(d.textlength(p, font=font) for p in text.split('·')) + text.count('·') * font.size * 0.25
 
-    # 가운뎃점(·)은 SUITE 글리프 폭이 넓어 직접 그린다(사이트에서 Pretendard 글리프로 바꾼 것과 같은 폭 0.25em).
-    def text_w(text, font):
-        return sum(d.textlength(p, font=font) for p in text.split('·')) + text.count('·') * font.size * 0.25
 
-    def draw_text(xy, text, font, fill):
-        x, y = xy
-        size = font.size
-        baseline = y + font.getmetrics()[0]
-        parts = text.split('·')
-        for i, part in enumerate(parts):
-            if part:
-                d.text((x, y), part, fill=fill, font=font)
-                x += d.textlength(part, font=font)
-            if i < len(parts) - 1:
-                cx, cy, r = x + size * 0.125, baseline - size * 0.36, size * 0.045
-                d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=fill)
-                x += size * 0.25
+def _og_draw_text(d, xy, text, font, fill):
+    """가운뎃점(·)은 SUITE 글리프 폭이 넓어 직접 그린다(사이트에서 Pretendard 글리프로 바꾼 것과 같은 폭 0.25em)."""
+    x, y = xy
+    size = font.size
+    baseline = y + font.getmetrics()[0]
+    parts = text.split('·')
+    for i, part in enumerate(parts):
+        if part:
+            d.text((x, y), part, fill=fill, font=font)
+            x += d.textlength(part, font=font)
+        if i < len(parts) - 1:
+            cx, cy, rr = x + size * 0.125, baseline - size * 0.36, size * 0.05
+            d.ellipse([cx - rr, cy - rr, cx + rr, cy + rr], fill=fill)
+            x += size * 0.25
+    return x
 
-    # 좌상단 브랜드 + 차별화 슬로건 태그라인 (공유될 때마다 노출)
-    d.text((60, 56), '기출해체분석기', fill='#64748b', font=brand_font)
-    tagline_font = ImageFont.truetype(_OG_FONT_PATH, 22)
-    tagline = ('가입 없이 · 한 페이지에서 · 등급컷까지'
-               if it.get('typeGroup') in ('suneung', 'education')
-               else '가입 없이 · 한 페이지에서 · 전부 무료')
-    draw_text((60, 96), tagline, tagline_font, '#94a3b8')
 
-    # 중앙 시험명 — 너무 길면 자동 줄바꿈
-    title = head
-    if len(title) > 22:
-        # 중간 공백에서 분할
+def _og_card(key: str, badge: str, meta: str, title: str, boxes: list, foot: str, out_path: Path):
+    from PIL import ImageDraw
+    img = _og_base(key)
+    d = ImageDraw.Draw(img)
+    fg, bg = _OG_BADGE[key]
+    px, maxw = 104, 1200 - 104 * 2
+    # 제목 — 왼쪽 정렬, 길면 공백에서 두 줄(줄 길이가 가장 비슷하게)
+    size = 64
+    tf = _og_font(size, 'Bold')
+    lines = [title]
+    if _og_text_w(d, title, tf) > maxw:
         words = title.split(' ')
-        mid = len(words) // 2
-        title_lines = [' '.join(words[:mid]), ' '.join(words[mid:])]
-    else:
-        title_lines = [title]
-
-    # 줄별 측정 + 중앙 배치
-    y_cur = H / 2 - (len(title_lines) * 80) / 2 + 10
-    for line in title_lines:
-        tw = text_w(line, title_font)
-        draw_text(((W - tw) / 2, y_cur), line, title_font, '#0f172a')
-        y_cur += 80
-
-    # 부제 — "기출"
-    sub = '기출'
-    bbox = d.textbbox((0, 0), sub, font=sub_font)
-    sw = bbox[2] - bbox[0]
-    d.text(((W - sw) / 2, y_cur + 14), sub, fill='#64748b', font=sub_font)
-
-    # 하단 — 자료 종류
-    bottom = '문제지 · 정답 · 등급컷'
-    if it.get('listenUrl'):
-        bottom += ' · 영어 듣기 mp3'
-    bw = text_w(bottom, bottom_font)
-    draw_text(((W - bw) / 2, H - 100), bottom, bottom_font, '#94a3b8')
-
-    # 도메인
-    dom = 'kicegg.com'
-    bbox = d.textbbox((0, 0), dom, font=domain_font)
-    dw_ = bbox[2] - bbox[0]
-    d.text(((W - dw_) / 2, H - 50), dom, fill='#cbd5e1', font=domain_font)
-
-    img.save(out_path, 'JPEG', quality=82, optimize=True)
-
-
-def _og_color(tg):
-    return {'suneung': '#1f6feb', 'education': '#475569', 'military': '#6b4220', 'police': '#2e3a5f',
-            'leet': '#7c2d12', 'meet': '#581c87', 'peet': '#5b6410', 'ged': '#0e7a5f'}.get(tg, '#1f6feb')
-
-
-def _og_canvas(color):
-    from PIL import Image, ImageDraw, ImageFont
-    W, H = 1200, 630
-    img = Image.new('RGB', (W, H), '#ffffff')
-    d = ImageDraw.Draw(img)
-    d.rectangle([0, 0, W, 12], fill=color)
-    F = lambda n: ImageFont.truetype(_OG_FONT_PATH, n)
-
-    def text_w(text, font):
-        return sum(d.textlength(p, font=font) for p in text.split('·')) + text.count('·') * font.size * 0.25
-
-    def draw_text(xy, text, font, fill, bold=False):
-        x, y = xy
-        size = font.size
-        baseline = y + font.getmetrics()[0]
-        parts = text.split('·')
-        sw = 1 if bold else 0
-        for i, part in enumerate(parts):
-            if part:
-                d.text((x, y), part, fill=fill, font=font, stroke_width=sw, stroke_fill=fill)
-                x += d.textlength(part, font=font)
-            if i < len(parts) - 1:
-                cx, cy, r = x + size * 0.125, baseline - size * 0.36, size * 0.05
-                d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=fill)
-                x += size * 0.25
-
-    def fit(text, size, maxw):
-        f = F(size)
-        while text_w(text, f) > maxw and size > 28:
+        cands = [(' '.join(words[:k]), ' '.join(words[k:])) for k in range(1, len(words))]
+        if cands:
+            lines = list(min(cands, key=lambda ab: max(_og_text_w(d, ab[0], tf), _og_text_w(d, ab[1], tf))))
+        size = 56
+        tf = _og_font(size, 'Bold')
+        while max(_og_text_w(d, x, tf) for x in lines) > maxw and size > 40:
             size -= 2
-            f = F(size)
-        return f
-    d.text((60, 44), '기출해체분석기', fill='#64748b', font=F(28))
-    dom = 'kicegg.com'
-    d.text((W - 60 - d.textlength(dom, font=F(24)), 48), dom, fill='#94a3b8', font=F(24))
-    return img, d, F, text_w, draw_text, fit, W, H
+            tf = _og_font(size, 'Bold')
+    lh = int(size * 1.28)
+    boxes = boxes[:5]
+    # 판(112~574) 안에서 내용 덩어리를 세로 가운데에
+    block = 44 + 26 + lh * len(lines) + (24 + 64 if boxes else 0) + (26 + 30 if foot else 0)
+    top = 112 + (574 - 112 - block) // 2
+    # 기관 배지(사각, --r-xs) + 시행 정보
+    bf = _og_font(26, 'SemiBold')
+    bw = 0
+    if badge:
+        bw = _og_text_w(d, badge, bf) + 28 + 16
+        d.rounded_rectangle([px, top, px + bw - 16, top + 44], radius=8, fill=bg)
+        _og_draw_text(d, (px + 14, top + 6), badge, bf, fg)
+    if meta:
+        _og_draw_text(d, (px + bw, top + 7), meta, bf, _OG_INK4)
+    y = top + 44 + 26 - int(size * 0.12)
+    for line in lines:
+        _og_draw_text(d, (px, y), line, tf, _OG_INK)
+        y += lh
+    y = top + 44 + 26 + lh * len(lines)
+    # 자료 칸 — 둥근 사각형, 흰 면 + 옅은 선, 체크 + 이름
+    if boxes:
+        cf = _og_font(28, 'SemiBold')
+        by, bx = y + 24, px
+        for lab in boxes:
+            w = _og_text_w(d, lab, cf) + 30 + 34 + 24
+            d.rounded_rectangle([bx, by, bx + w, by + 64], radius=14, fill=(255, 255, 255), outline=(226, 226, 222), width=1)
+            cx, cy = bx + 30 + 12, by + 32
+            d.line([(cx - 10, cy + 1), (cx - 3, cy + 8), (cx + 11, cy - 8)], fill=_OG_INK, width=4, joint='curve')
+            _og_draw_text(d, (bx + 30 + 34, by + 14), lab, cf, _OG_INK2)
+            bx += w + 12
+        y = by + 64
+    if foot:
+        _og_draw_text(d, (px, y + 26), foot, _og_font(24, 'SemiBold'), _OG_INK4)
+    # 품질 56: 시험 카드 1만여 장이라 예전 카드(평균 30KB)와 같은 용량을 맞춘다(Pages 1GB 한도)
+    img.save(out_path, 'JPEG', quality=56, optimize=True, progressive=True)
 
 
-def _og_stat_card(it, head, boxes, src, out_path):
-    """시험 하나의 공유 카드: 시험명 + 숫자 칸 2~3개 + 출처."""
-    img, d, F, text_w, draw_text, fit, W, H = _og_canvas(_og_color(it.get('typeGroup')))
-    tf = fit(head, 58, W - 120)
-    draw_text(((W - text_w(head, tf)) / 2, 128), head, tf, '#0f172a', bold=True)
-    n = len(boxes)
-    gap, bw = 28, (W - 120 - 28 * (n - 1)) / n
-    top, bh = 250, 230
-    for i, (lab, val, tag) in enumerate(boxes):
-        x0 = 60 + i * (bw + gap)
-        d.rounded_rectangle([x0, top, x0 + bw, top + bh], radius=22, fill='#f1f5f9')
-        lf = F(28)
-        draw_text((x0 + (bw - text_w(lab, lf)) / 2, top + 30), lab, lf, '#475569')
-        vf = fit(val, 84, bw - 40)
-        draw_text((x0 + (bw - text_w(val, vf)) / 2, top + 78), val, vf, '#0f172a', bold=True)
-        if tag:
-            gf = F(24)
-            draw_text((x0 + (bw - text_w(tag, gf)) / 2, top + 176), tag, gf, '#64748b')
-    foot = '문제지 · 정답 · 해설 · 등급컷 무료'
-    ff = F(26)
-    draw_text(((W - text_w(foot, ff)) / 2, 510), foot, ff, '#475569')
-    if src:
-        s = ' / '.join(src)
-        sf = F(20)
-        draw_text(((W - text_w(s, sf)) / 2, 566), s, sf, '#94a3b8')
-    img.save(out_path, 'JPEG', quality=84, optimize=True)
+def _exam_when(it: dict) -> str:
+    ey, mo = str(it.get('examYear') or ''), str(it.get('month') or '')
+    if ey.isdigit() and mo.isdigit():
+        return f'{int(ey)}년 {int(mo)}월 시행'
+    return f'{int(ey)}년 시행' if ey.isdigit() else ''
 
 
-def generate_list_og_image(title: str, sub: str, rows: list, src: list, tg: str, out_path: Path):
-    """회차·과목 허브 공유 카드: 제목 + (이름, 값) 최대 6줄 두 단 + 출처."""
-    img, d, F, text_w, draw_text, fit, W, H = _og_canvas(_og_color(tg))
-    tf = fit(title, 54, W - 120)
-    draw_text(((W - text_w(title, tf)) / 2, 112), title, tf, '#0f172a', bold=True)
-    sf = F(28)
-    draw_text(((W - text_w(sub, sf)) / 2, 186), sub, sf, '#475569')
-    rows = rows[:6]
-    cols = 2 if len(rows) > 3 else 1
-    per = (len(rows) + cols - 1) // cols
-    cw = (W - 120 - 28 * (cols - 1)) / cols
-    top, rh = 250, 82
-    for i, (name, val) in enumerate(rows):
-        c, r = divmod(i, per)
-        x0, y0 = 60 + c * (cw + 28), top + r * (rh + 12)
-        d.rounded_rectangle([x0, y0, x0 + cw, y0 + rh], radius=16, fill='#f1f5f9')
-        nf = fit(name, 30, cw * 0.62)
-        draw_text((x0 + 26, y0 + (rh - nf.size) / 2 - 4), name, nf, '#334155')
-        vf = F(40)
-        draw_text((x0 + cw - 26 - text_w(val, vf), y0 + (rh - 40) / 2 - 6), val, vf, '#0f172a', bold=True)
-    if src:
-        s = ' / '.join(src)
-        xf = F(20)
-        draw_text(((W - text_w(s, xf)) / 2, 576), s, xf, '#94a3b8')
-    img.save(out_path, 'JPEG', quality=84, optimize=True)
+def generate_og_image(it: dict, head: str, out_path: Path, has_cut: bool = False):
+    """시험 공유 카드 — 기관 배지, 시행 시기, 시험명, 받을 수 있는 자료. 숫자는 넣지 않는다."""
+    labels = [lab for key, lab in (('questionUrl', '문제지'), ('answerUrl', '정답'), ('solutionUrl', '해설')) if it.get(key)]
+    if it.get('listenUrl'):
+        labels.append('듣기')
+    if has_cut:
+        labels.append('등급컷')
+    foot = '가입 없이 무료' + (' · 등급컷은 풀고 나서 확인' if has_cut else '')
+    _og_card(_og_badge_key(it.get('typeGroup'), it.get('type')), exam_badge_label(it), _exam_when(it),
+             head, labels, foot, out_path)
 
 
-def set_og_rows(exams: list[dict], scores: dict) -> tuple[list, list]:
-    """회차 공유 카드 줄 — 국어·수학 원점수 1등급컷과 영어 1등급 비율(set_cut_summary와 같은 값)."""
-    rows, ratio, crux_n, other_n, est = [], None, 0, 0, False
-    order = sorted(exams, key=lambda x: (SUBJECT_ORDER.get(x.get('subject'), 99), x.get('subject') or '', sub_order_key(x.get('subSubject'))))
-    for it in order:
-        sc = scores.get(it['id'])
-        if not sc:
-            continue
-        if it.get('subject') in ('국어', '수학') and not sc['abs'] and sc['raw'] is not None:
-            sub = pretty_sub(it.get('subSubject'))
-            name = it['subject'] + (f' {sub}' if sub and sub != it['subject'] else '')
-            if sc.get('basis') == 'crux_table':
-                crux_n += 1
-            else:
-                other_n += 1
-                est = est or bool(_basis_kind(sc))
-            rows.append((name, f'{sc["raw"]:g}점'))
-        elif it.get('subject') == '영어' and sc['abs'] and sc.get('ratio') is not None and ratio is None:
-            ratio = sc['ratio']
-    rows = rows[:5]
-    if ratio is not None:
-        rows.append(('영어 1등급 비율', f'{ratio:g}%'))
-    src = []
-    if crux_n and not other_n:
-        src.append('원점수 1등급컷: 크럭스컨설팅의 crux table')
-    elif crux_n:
-        src.append('원점수 1등급컷: 크럭스컨설팅의 crux table·EBSi·입시기관' + (' (추정 포함)' if est else ''))
-    elif other_n:
-        src.append('원점수 1등급컷: EBSi·입시기관' + (' (추정 포함)' if est else ''))
-    return rows, src
+def generate_set_og_image(head: str, exams: list[dict], has_cut: bool, tg: str, out_path: Path):
+    """회차 공유 카드 — 회차 이름, 시행 시기·영역 수, 영역 목록. 숫자(등급컷)는 넣지 않는다."""
+    e0 = exams[0] if exams else {}
+    subjects = []
+    for e in sorted(exams, key=lambda x: SUBJECT_ORDER.get(x.get('subject'), 99)):
+        s = e.get('subject') or ''
+        if s and s not in subjects:
+            subjects.append(s)
+    if len(subjects) > 5:
+        subjects = subjects[:4] + [f'외 {len(subjects) - 4}개']
+    meta = ' · '.join(x for x in (_exam_when(e0), f'{len(exams)}개 영역') if x)
+    foot = '영역별 문제지 · 정답 · 해설' + (' · 등급컷' if has_cut else '') + ' 무료'
+    _og_card(_og_badge_key(tg, e0.get('type')), exam_badge_label(e0) if e0 else '', meta, head, subjects, foot, out_path)
 
+
+
+def generate_default_og_image(out_path: Path):
+    """사이트 기본 공유 카드(og-image.png) — 시험 카드와 같은 틀."""
+    _og_card('reference', '', '수능 · 평가원 · 교육청 · 사관 · 경찰대 · LEET · MEET · 논술 · 검정고시',
+             '기출 문제지를 한 페이지에서', ['문제지', '정답', '해설', '등급컷'],
+             '가입 없이 무료 · 등급컷은 풀고 나서 확인', out_path)
 
 # ─ 학생 검색어 별칭 ──────────────────────────────────────────────
 # "27학년도 5모" / "2026년 5월 고3 학평" 같은 약식·정식 검색어를 본문·키워드 배열에 깔아둠.
@@ -2938,7 +2911,7 @@ def build_static_exam_pages(items: list[dict], template_path: Path, out_root: Pa
         # 시험별 OG 이미지 생성 — 1200×630 JPG
         og_path = _OG_DIR / f'exam-{it["id"]}.jpg'
         try:
-            generate_og_image(it, head, og_path, _scores.get(it['id']), wrong_rates_for(it))
+            generate_og_image(it, head, og_path, bool(_scores.get(it['id'])))
             og_url = f'https://kicegg.com/og/exam-{it["id"]}.jpg'
         except Exception as e:
             # 폰트 또는 PIL 없으면 default OG로 fallback
@@ -3753,12 +3726,11 @@ def build_static_set_pages(items: list[dict], template_path: Path, out_root: Pat
         html = _set_attr(html, pat['twt'],   meta['title'])
         html = _set_attr(html, pat['twd'],   meta['description'])
         html = _set_attr(html, pat['robots'], 'index,follow')   # 친화 URL은 인덱싱 대상
-        og_rows, og_src = set_og_rows(merged_exams, _scores) if facts_html else ([], [])
-        if og_rows:
-            og_name = 'set-' + fname[len('exam-set-'):-len('.html')] + '.jpg'
+        og_name = 'set-' + fname[len('exam-set-'):-len('.html')] + '.jpg'
+        if merged_exams:
             try:
-                generate_list_og_image(meta['head'], '원점수 1등급컷 · 문제지 · 정답 · 해설 무료', og_rows, og_src,
-                                       exams_in_set[0].get('typeGroup') or '', _OG_DIR / og_name)
+                generate_set_og_image(meta['head'], merged_exams, bool(facts_html),
+                                      exams_in_set[0].get('typeGroup') or '', _OG_DIR / og_name)
                 html = _set_attr(html, pat['ogi'], f'https://kicegg.com/og/{og_name}')
                 html = _set_attr(html, pat['twi'], f'https://kicegg.com/og/{og_name}')
             except Exception as e:
