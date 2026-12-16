@@ -1,9 +1,9 @@
 'use strict';
-import { CURRICULUM_CONFIG, getTypeConf, prettySub, legacyTabKey } from './config.js?v=cebb9e7787fef96011aa';
-import { $, escHtml, escAttr, safeUrl } from './lib/dom.js?v=cebb9e7787fef96011aa';
-import { setMeta, setMetaProp, setCanonical, injectJsonLd as _injectJsonLd, STATIC_PAGE } from './lib/seo.js?v=cebb9e7787fef96011aa';
-import { renderAllAdSlots } from './lib/ads.js?v=cebb9e7787fef96011aa';
-import { enableForcedDownloads } from './lib/download.js?v=cebb9e7787fef96011aa';
+import { CURRICULUM_CONFIG, getTypeConf, prettySub, legacyTabKey } from './config.js?v=62caed1b6348b0c95675';
+import { $, escHtml, escAttr, safeUrl } from './lib/dom.js?v=62caed1b6348b0c95675';
+import { setMeta, setMetaProp, setCanonical, injectJsonLd as _injectJsonLd, STATIC_PAGE } from './lib/seo.js?v=62caed1b6348b0c95675';
+import { renderAllAdSlots } from './lib/ads.js?v=62caed1b6348b0c95675';
+import { enableForcedDownloads } from './lib/download.js?v=62caed1b6348b0c95675';
 enableForcedDownloads();
 const injectJsonLd = (p) => _injectJsonLd('jsonld-set', p);
 const SET_CURR_SLUG = {
@@ -208,7 +208,7 @@ async function main() {
   // 친화 URL은 빌드 시 완전한 카드가 SSG되어 있다. 네트워크·재렌더 없이 그대로 사용.
   if (friendlyMatch && $('examsetGrid')?.children.length) return;
   const stem = friendlyMatch?.[1] || splitStem(curriculum, yearRaw, type, studentGrade);
-  const sources = [`data/set/${stem}.json?v=20260801a`, 'data/exams.json?v=cebb9e7787fef96011aa'];
+  const sources = [`data/set/${stem}.json?v=20260801a`, 'data/exams.json?v=62caed1b6348b0c95675'];
   for (const source of sources) {
     try {
       const res = await fetch(source);
