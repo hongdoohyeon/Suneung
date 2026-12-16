@@ -1516,13 +1516,19 @@ svg[data-chart].is-kb:focus { outline: 2px solid var(--ink-4); outline-offset: 4
   .page-exam .exam > .exam__crumb { grid-column: 1 / -1; }
   .page-exam .exam__top { display: contents; }
   .page-exam .exam__head { grid-column: 1; padding-bottom: 16px; }
-  .page-exam .exam__actions { grid-column: 2; grid-row: 2; align-self: start; display: flex; flex-wrap: wrap; gap: 6px; padding: 8px; margin-bottom: 16px; border-radius: var(--r-lg); background: var(--surface); border: 1px solid var(--line); }
+  /* 받기 카드와 오른쪽 기둥은 같은 칸(2행부터)을 함께 쓰고, 기둥은 카드 높이만큼 내려 시작한다.
+     카드가 제목보다 길어도(수능 홀·짝수형 등) 제목 아래 왼쪽에 빈 줄이 생기지 않게 (2026-12-16).
+     --acts-h 기본값은 버튼 수로 어림하고, exam.js 가 실제 카드 높이로 바꿔 준다. */
+  .page-exam .exam { --acts-h: 112px; }
+  .page-exam .exam:has(> .exam__top > .exam__actions > :nth-child(5)) { --acts-h: 158px; }
+  .page-exam .exam:has(> .exam__top > .exam__actions > :nth-child(7)) { --acts-h: 204px; }
+  .page-exam .exam__actions { grid-column: 2; grid-row: 2 / span 31; align-self: start; display: flex; flex-wrap: wrap; gap: 6px; padding: 8px; border-radius: var(--r-lg); background: var(--surface); border: 1px solid var(--line); }
   .page-exam .exam__actions .btn { flex: 1 1 0; min-height: 40px; padding: 0 10px; justify-content: center; }
   .page-exam .exam__actions .btn--primary { flex: 1 1 100%; min-height: 48px; }
   .page-exam #examShareBtn { flex: 0 0 44px; padding: 0; }
   .page-exam .exam__grid { display: contents; }
   .page-exam .exam__paper { grid-column: 1; }
-  .page-exam .exam__aside { grid-column: 2; grid-row: 3 / span 30; align-self: start; }
+  .page-exam .exam__aside { grid-column: 2; grid-row: 2 / span 31; align-self: start; margin-top: calc(var(--acts-h) + 16px); }
   .page-exam .exam__aside::-webkit-scrollbar { display: none; }
   /* 아래 구역은 왼쪽 칸에만 — 오른쪽 기둥(따라옴)이 끝까지 자기 칸을 지켜 글 위로 겹치지 않는다 */
   .page-exam .exam > .ad-slot, .page-exam .exam > .exam-section, .page-exam .exam > section, .page-exam .exam > .exam-related { grid-column: 1; }

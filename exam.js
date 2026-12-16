@@ -224,6 +224,16 @@ function renderHead(exam) {
 
   mountExamDock();
 
+  // PC: 오른쪽 기둥(등급컷)이 받기 카드 바로 아래에서 시작하도록 카드의 실제 높이를 CSS 변수로 알려 준다.
+  //     (듣기 블록이 붙거나 버튼이 두 줄로 접혀도 맞춰짐 · style.css --acts-h)
+  if (_actionsEl && 'ResizeObserver' in window) {
+    const examEl = _actionsEl.closest('.exam');
+    if (examEl) new ResizeObserver(() => {
+      const h = _actionsEl.offsetHeight;
+      if (h) examEl.style.setProperty('--acts-h', h + 'px');
+    }).observe(_actionsEl);
+  }
+
   // 공유 버튼 동작
   const shareBtn = document.getElementById('examShareBtn');
   if (shareBtn) {
