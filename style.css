@@ -1334,6 +1334,8 @@ a.obj-fine { color: var(--pop); }
 
 /* 공유 알림 */
 .share-toast { position: fixed; left: 50%; bottom: calc(96px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 200; padding: 10px 16px; border-radius: var(--r-md); background: var(--ink); color: var(--on-ink); font-size: 13.5px; font-weight: 600; box-shadow: var(--shadow); }
+.cut-card { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 10px 0 0; }
+.cut-card__hint { color: var(--ink-3); font-size: 13px; }
 
 /* ═══ 시험지 미리보기 · 뷰어 ═════════════════════════════════ */
 .preview { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); overflow: clip; display: flex; flex-direction: column; min-width: 0; }

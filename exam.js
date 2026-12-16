@@ -8,7 +8,7 @@ import { LOADING_PREVIEWS } from './lib/loading-previews.js?v=cebb9e7787fef96011
 import { renderGradeDist } from './lib/exam-gradedist.js?v=cebb9e7787fef96011aa';
 import { pushRecent } from './lib/recent.js?v=cebb9e7787fef96011aa';
 import './lib/report.js?v=cebb9e7787fef96011aa';
-import { shareLink } from './lib/share.js?v=cebb9e7787fef96011aa';
+import { shareLink, shareImage } from './lib/share.js?v=cebb9e7787fef96011aa';
 import { mountExamDock } from './lib/exam-dock.js?v=cebb9e7787fef96011aa';
 import { enableForcedDownloads } from './lib/download.js?v=cebb9e7787fef96011aa';
 // 듣기 플레이어는 듣기 음원이 있는 영어 페이지에서만 받는다(나머지 상세 페이지는 10KB 덜 받음)
@@ -355,6 +355,7 @@ async function main() {
 
   renderHead(exam);
   if (renderGradeDist(exam, gradecuts)) $('gradeDist')?.removeAttribute('hidden');
+  mountCutCard(exam);
   pushRecent(exam);  // localStorage 최근 본 시험 기록 (메인 페이지 chip 용)
   window.kgTrack?.exam?.(exam);  // GA: 이후 이벤트에 과목·학년도 붙이기 (lib/measure.js)
 
@@ -443,5 +444,25 @@ function mountListenScript(box, exam) {
       art.dataset.loaded = '1';
       renderPdf(url, art.querySelector('.preview__viewer'), art.querySelector('.preview__meta'), { inkKey: `script-${exam.id}` });
     }
+  });
+}
+
+// 등급컷 카드(og/exam-{id}.jpg) 공유 — 등급컷 숫자가 있는 시험만. 카톡 미리보기와 같은 이미지.
+function mountCutCard(exam) {
+  const stats = $('gradeDistStats');
+  if (!stats || !stats.querySelector('.stat') || $('cutCardBtn')) return;
+  const og = document.querySelector('meta[property="og:image"]')?.content || '';
+  let src = '';
+  try { src = new URL(og).pathname; } catch { return; }
+  if (!/^\/og\/exam-\d+\.jpg$/.test(src)) return;
+  const wrap = document.createElement('p');
+  wrap.className = 'cut-card';
+  wrap.innerHTML = '<button type="button" class="btn btn--sm" id="cutCardBtn">등급컷 카드 공유</button>'
+    + '<span class="cut-card__hint">친구에게 사진으로 보내거나 저장할 수 있어요</span>';
+  stats.insertAdjacentElement('afterend', wrap);
+  $('cutCardBtn').addEventListener('click', async () => {
+    const name = buildTitle(exam).replace(/[\\/:*?"<>|]/g, ' ').trim() + ' 등급컷.jpg';
+    const r = await shareImage({ src, filename: name, title: buildTitle(exam) + ' 등급컷', text: location.href });
+    window.kgTrack?.('share', { method: 'cut_card_' + r, content_type: 'cut_card' });
   });
 }

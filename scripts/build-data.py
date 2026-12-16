@@ -598,8 +598,41 @@ _OG_FONT_PATH = (str(_BUNDLED_OG_FONT) if _BUNDLED_OG_FONT.exists()
                  else '/System/Library/Fonts/AppleSDGothicNeo.ttc')
 _OG_DIR = ROOT / 'og'
 
-def generate_og_image(it: dict, head: str, out_path: Path):
-    """1200×630 JPG. 흰 배경 + 색띠 + 시험명 + 부가정보."""
+def _og_stats(sc: dict | None, wr: list | None) -> tuple[list, list]:
+    """OG 카드 숫자 칸 [(라벨, 값, 작은 꼬리표)] 과 출처 문구 목록. 보여 줄 값이 없으면 ([], [])."""
+    if not sc:
+        return [], []
+    boxes, src = [], []
+    if sc['abs']:
+        if sc.get('ratio') is None:
+            return [], []
+        if sc.get('raw') is not None:
+            boxes.append(('1등급 기준', f'{sc["raw"]:g}점', '이상'))
+        boxes.append(('1등급 비율', f'{sc["ratio"]:g}%', ''))
+    else:
+        if sc.get('raw') is None:
+            return [], []
+        crux = sc.get('basis') == 'crux_table'
+        kind = '' if crux else _basis_kind(sc)
+        boxes.append(('원점수 1등급컷', f'{sc["raw"]:g}점', kind))
+        if sc.get('top') is not None:
+            boxes.append(('표준점수 최고점', f'{sc["top"]:g}점', '만점 기준'))
+        src.append('원점수 1등급컷: 크럭스컨설팅의 crux table' if crux
+                   else '원점수 1등급컷: EBSi·입시기관 추정' if kind else '')
+    if wr and len(boxes) < 3:
+        no, rate = wr[0][0], wr[0][1]
+        boxes.append(('오답률 1위', f'{no}번', f'{rate:g}%'))
+        src.append('오답률: EBSi')
+    return boxes, [s for s in src if s]
+
+
+def generate_og_image(it: dict, head: str, out_path: Path, sc: dict | None = None, wr: list | None = None):
+    """1200×630 JPG. 흰 배경 + 색띠 + 시험명 + 부가정보.
+    등급컷이 있으면 시험명 아래에 1등급컷·표준점수 최고점(만점 기준)·오답률 1위 칸을 그려
+    카톡·커뮤니티에 링크만 붙여도 미리보기에서 핵심 숫자가 보이게 한다(공유 카드)."""
+    boxes, src = _og_stats(sc, wr)
+    if boxes:
+        return _og_stat_card(it, head, boxes, src, out_path)
     from PIL import Image, ImageDraw, ImageFont
     W, H = 1200, 630
     img = Image.new('RGB', (W, H), '#ffffff')
@@ -687,6 +720,136 @@ def generate_og_image(it: dict, head: str, out_path: Path):
     d.text(((W - dw_) / 2, H - 50), dom, fill='#cbd5e1', font=domain_font)
 
     img.save(out_path, 'JPEG', quality=82, optimize=True)
+
+
+def _og_color(tg):
+    return {'suneung': '#1f6feb', 'education': '#475569', 'military': '#6b4220', 'police': '#2e3a5f',
+            'leet': '#7c2d12', 'meet': '#581c87', 'peet': '#5b6410', 'ged': '#0e7a5f'}.get(tg, '#1f6feb')
+
+
+def _og_canvas(color):
+    from PIL import Image, ImageDraw, ImageFont
+    W, H = 1200, 630
+    img = Image.new('RGB', (W, H), '#ffffff')
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, W, 12], fill=color)
+    F = lambda n: ImageFont.truetype(_OG_FONT_PATH, n)
+
+    def text_w(text, font):
+        return sum(d.textlength(p, font=font) for p in text.split('·')) + text.count('·') * font.size * 0.25
+
+    def draw_text(xy, text, font, fill, bold=False):
+        x, y = xy
+        size = font.size
+        baseline = y + font.getmetrics()[0]
+        parts = text.split('·')
+        sw = 1 if bold else 0
+        for i, part in enumerate(parts):
+            if part:
+                d.text((x, y), part, fill=fill, font=font, stroke_width=sw, stroke_fill=fill)
+                x += d.textlength(part, font=font)
+            if i < len(parts) - 1:
+                cx, cy, r = x + size * 0.125, baseline - size * 0.36, size * 0.05
+                d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=fill)
+                x += size * 0.25
+
+    def fit(text, size, maxw):
+        f = F(size)
+        while text_w(text, f) > maxw and size > 28:
+            size -= 2
+            f = F(size)
+        return f
+    d.text((60, 44), '기출해체분석기', fill='#64748b', font=F(28))
+    dom = 'kicegg.com'
+    d.text((W - 60 - d.textlength(dom, font=F(24)), 48), dom, fill='#94a3b8', font=F(24))
+    return img, d, F, text_w, draw_text, fit, W, H
+
+
+def _og_stat_card(it, head, boxes, src, out_path):
+    """시험 하나의 공유 카드: 시험명 + 숫자 칸 2~3개 + 출처."""
+    img, d, F, text_w, draw_text, fit, W, H = _og_canvas(_og_color(it.get('typeGroup')))
+    tf = fit(head, 58, W - 120)
+    draw_text(((W - text_w(head, tf)) / 2, 128), head, tf, '#0f172a', bold=True)
+    n = len(boxes)
+    gap, bw = 28, (W - 120 - 28 * (n - 1)) / n
+    top, bh = 250, 230
+    for i, (lab, val, tag) in enumerate(boxes):
+        x0 = 60 + i * (bw + gap)
+        d.rounded_rectangle([x0, top, x0 + bw, top + bh], radius=22, fill='#f1f5f9')
+        lf = F(28)
+        draw_text((x0 + (bw - text_w(lab, lf)) / 2, top + 30), lab, lf, '#475569')
+        vf = fit(val, 84, bw - 40)
+        draw_text((x0 + (bw - text_w(val, vf)) / 2, top + 78), val, vf, '#0f172a', bold=True)
+        if tag:
+            gf = F(24)
+            draw_text((x0 + (bw - text_w(tag, gf)) / 2, top + 176), tag, gf, '#64748b')
+    foot = '문제지 · 정답 · 해설 · 등급컷 무료'
+    ff = F(26)
+    draw_text(((W - text_w(foot, ff)) / 2, 510), foot, ff, '#475569')
+    if src:
+        s = ' / '.join(src)
+        sf = F(20)
+        draw_text(((W - text_w(s, sf)) / 2, 566), s, sf, '#94a3b8')
+    img.save(out_path, 'JPEG', quality=84, optimize=True)
+
+
+def generate_list_og_image(title: str, sub: str, rows: list, src: list, tg: str, out_path: Path):
+    """회차·과목 허브 공유 카드: 제목 + (이름, 값) 최대 6줄 두 단 + 출처."""
+    img, d, F, text_w, draw_text, fit, W, H = _og_canvas(_og_color(tg))
+    tf = fit(title, 54, W - 120)
+    draw_text(((W - text_w(title, tf)) / 2, 112), title, tf, '#0f172a', bold=True)
+    sf = F(28)
+    draw_text(((W - text_w(sub, sf)) / 2, 186), sub, sf, '#475569')
+    rows = rows[:6]
+    cols = 2 if len(rows) > 3 else 1
+    per = (len(rows) + cols - 1) // cols
+    cw = (W - 120 - 28 * (cols - 1)) / cols
+    top, rh = 250, 82
+    for i, (name, val) in enumerate(rows):
+        c, r = divmod(i, per)
+        x0, y0 = 60 + c * (cw + 28), top + r * (rh + 12)
+        d.rounded_rectangle([x0, y0, x0 + cw, y0 + rh], radius=16, fill='#f1f5f9')
+        nf = fit(name, 30, cw * 0.62)
+        draw_text((x0 + 26, y0 + (rh - nf.size) / 2 - 4), name, nf, '#334155')
+        vf = F(40)
+        draw_text((x0 + cw - 26 - text_w(val, vf), y0 + (rh - 40) / 2 - 6), val, vf, '#0f172a', bold=True)
+    if src:
+        s = ' / '.join(src)
+        xf = F(20)
+        draw_text(((W - text_w(s, xf)) / 2, 576), s, xf, '#94a3b8')
+    img.save(out_path, 'JPEG', quality=84, optimize=True)
+
+
+def set_og_rows(exams: list[dict], scores: dict) -> tuple[list, list]:
+    """회차 공유 카드 줄 — 국어·수학 원점수 1등급컷과 영어 1등급 비율(set_cut_summary와 같은 값)."""
+    rows, ratio, crux_n, other_n, est = [], None, 0, 0, False
+    order = sorted(exams, key=lambda x: (SUBJECT_ORDER.get(x.get('subject'), 99), x.get('subject') or '', sub_order_key(x.get('subSubject'))))
+    for it in order:
+        sc = scores.get(it['id'])
+        if not sc:
+            continue
+        if it.get('subject') in ('국어', '수학') and not sc['abs'] and sc['raw'] is not None:
+            sub = pretty_sub(it.get('subSubject'))
+            name = it['subject'] + (f' {sub}' if sub and sub != it['subject'] else '')
+            if sc.get('basis') == 'crux_table':
+                crux_n += 1
+            else:
+                other_n += 1
+                est = est or bool(_basis_kind(sc))
+            rows.append((name, f'{sc["raw"]:g}점'))
+        elif it.get('subject') == '영어' and sc['abs'] and sc.get('ratio') is not None and ratio is None:
+            ratio = sc['ratio']
+    rows = rows[:5]
+    if ratio is not None:
+        rows.append(('영어 1등급 비율', f'{ratio:g}%'))
+    src = []
+    if crux_n and not other_n:
+        src.append('원점수 1등급컷: 크럭스컨설팅의 crux table')
+    elif crux_n:
+        src.append('원점수 1등급컷: 크럭스컨설팅의 crux table·EBSi·입시기관' + (' (추정 포함)' if est else ''))
+    elif other_n:
+        src.append('원점수 1등급컷: EBSi·입시기관' + (' (추정 포함)' if est else ''))
+    return rows, src
 
 
 # ─ 학생 검색어 별칭 ──────────────────────────────────────────────
@@ -2775,7 +2938,7 @@ def build_static_exam_pages(items: list[dict], template_path: Path, out_root: Pa
         # 시험별 OG 이미지 생성 — 1200×630 JPG
         og_path = _OG_DIR / f'exam-{it["id"]}.jpg'
         try:
-            generate_og_image(it, head, og_path)
+            generate_og_image(it, head, og_path, _scores.get(it['id']), wrong_rates_for(it))
             og_url = f'https://kicegg.com/og/exam-{it["id"]}.jpg'
         except Exception as e:
             # 폰트 또는 PIL 없으면 default OG로 fallback
@@ -3485,10 +3648,17 @@ def build_static_set_pages(items: list[dict], template_path: Path, out_root: Pat
       'ogu':    r'(<meta property="og:url" content=")[^"]*(")',
       'twt':    r'(<meta name="twitter:title" content=")[^"]*(")',
       'twd':    r'(<meta name="twitter:description" content=")[^"]*(")',
+      'ogi':    r'(<meta property="og:image" content=")[^"]*(")',
+      'twi':    r'(<meta name="twitter:image" content=")[^"]*(")',
       'robots': r'(<meta name="robots" content=")[^"]*(")',  # 템플릿의 noindex 를 index 로 덮어씀
     }
     def _set_attr(html, p, v):
         return re.sub(p, lambda m: m.group(1) + html_escape(v, quote=True) + m.group(2), html, count=1)
+
+    # 회차 공유 카드(og/set-*.jpg) — 옛 카드 정리 후 다시 만든다
+    _OG_DIR.mkdir(exist_ok=True)
+    for old in _OG_DIR.glob('set-*.jpg'):
+        old.unlink()
 
     # 파일명 기준 병합 — '7차'/'2007개정'처럼 다른 curriculum 이 같은 slug 로
     # 합쳐지는 경우(pre2009-2011-june/sept 등) 마지막 그룹이 파일을 덮어써
@@ -3583,6 +3753,16 @@ def build_static_set_pages(items: list[dict], template_path: Path, out_root: Pat
         html = _set_attr(html, pat['twt'],   meta['title'])
         html = _set_attr(html, pat['twd'],   meta['description'])
         html = _set_attr(html, pat['robots'], 'index,follow')   # 친화 URL은 인덱싱 대상
+        og_rows, og_src = set_og_rows(merged_exams, _scores) if facts_html else ([], [])
+        if og_rows:
+            og_name = 'set-' + fname[len('exam-set-'):-len('.html')] + '.jpg'
+            try:
+                generate_list_og_image(meta['head'], '원점수 1등급컷 · 문제지 · 정답 · 해설 무료', og_rows, og_src,
+                                       exams_in_set[0].get('typeGroup') or '', _OG_DIR / og_name)
+                html = _set_attr(html, pat['ogi'], f'https://kicegg.com/og/{og_name}')
+                html = _set_attr(html, pat['twi'], f'https://kicegg.com/og/{og_name}')
+            except Exception as e:
+                print(f'[warn] set og fail {fname}: {e}', file=sys.stderr)
 
         # body data-* — exam-set.js 가 친화 URL에서도 동작하게
         body_data = (
