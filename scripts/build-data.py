@@ -628,34 +628,34 @@ def _og_base(key: str):
     """기관별 바탕 + 글래스 판(한 번만 그려 두고 복사해 쓴다)."""
     if key in _OG_BASE_CACHE:
         return _OG_BASE_CACHE[key].copy()
-    import random
     from PIL import Image, ImageDraw, ImageFilter, ImageEnhance, ImageChops
     W, H = 1200, 630
-    rnd = random.Random(7)
     img = Image.new('RGB', (W, H), '#f4f3ee')
     # 종이 질감(노이즈)은 넣지 않는다 — JPG 용량이 두 배가 된다(시험 카드 1만여 장)
 
-    # 판 뒤: 기관 색 번짐 + 비스듬히 놓인 시험지 세 장
+    # 판 뒤: 기관 색에서 뽑은 이웃 색 3~4개를 부드럽게 겹친 메시 그라데이션.
+    # 진한 배지 색을 그대로 섞으면 미색과 만나 탁해지므로, 같은 색상(hue)의 밝은 파스텔로 바꿔 쓴다.
+    # 글자가 놓이는 왼쪽 가운데는 비워 두고 오른쪽 위·왼쪽 아래 모서리에 색을 모은다.
+    import colorsys
     fg, _bg = _OG_BADGE[key]
-    blob = Image.new('L', (W, H), 0)
-    bd_ = ImageDraw.Draw(blob)
-    bd_.ellipse([640, -160, 1280, 380], fill=105)
-    bd_.ellipse([-180, 400, 380, 780], fill=55)
-    blob = blob.filter(ImageFilter.GaussianBlur(90))
-    img = Image.composite(Image.new('RGB', (W, H), fg), img, blob)
-    for i, (x, y, ang) in enumerate(((700, 60, -9), (790, 40, 4), (880, 90, 13))):
-        sh = Image.new('RGBA', (300, 400), (0, 0, 0, 0))
-        sd = ImageDraw.Draw(sh)
-        sd.rounded_rectangle([0, 0, 299, 399], radius=10, fill=(252, 251, 248, 255), outline=(207, 207, 202, 255))
-        for ly in range(40, 380, 22):
-            w = rnd.randint(140, 250)
-            sd.rounded_rectangle([28, ly, 28 + w, ly + 7], radius=3, fill=(214, 214, 210, 255))
-        sh = sh.rotate(ang, expand=True, resample=Image.BICUBIC)
-        shadow = Image.new('RGBA', sh.size, (0, 0, 0, 0))
-        shadow.putalpha(sh.getchannel('A').point(lambda a: int(a * 0.18)))
-        shadow = shadow.filter(ImageFilter.GaussianBlur(10))
-        img.paste(shadow, (x, y + 10), shadow)
-        img.paste(sh, (x, y), sh)
+    r_, g_, b_ = (int(fg[i:i + 2], 16) / 255 for i in (1, 3, 5))
+    hue, _l, sat = colorsys.rgb_to_hls(r_, g_, b_)
+    sat = max(.14, min(.78, sat * 1.25))
+
+    def _pastel(dh, l, ds=1.0):
+        rr, gg, bb = colorsys.hls_to_rgb((hue + dh) % 1, l, sat * ds)
+        return (int(rr * 255), int(gg * 255), int(bb * 255))
+
+    for (cx, cy, rx, ry, col, a, blur) in (
+        (1060, -40, 520, 330, _pastel(0, .71), 225, 110),        # 오른쪽 위: 주 색
+        (760, 40, 360, 240, _pastel(.07, .79, .9), 190, 100),     # 그 옆: 이웃 색(따뜻한 쪽)
+        (1180, 520, 360, 260, _pastel(-.08, .78, .85), 200, 110), # 오른쪽 아래: 이웃 색(차가운 쪽)
+        (-40, 640, 420, 240, _pastel(.04, .80, .8), 140, 110),    # 왼쪽 아래: 옅은 받침
+    ):
+        m = Image.new('L', (W, H), 0)
+        ImageDraw.Draw(m).ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=a)
+        m = m.filter(ImageFilter.GaussianBlur(blur))
+        img = Image.composite(Image.new('RGB', (W, H), col), img, m)
 
     # 글래스 판: 뒤를 흐리고(채도·밝기 올림) 흰 막을 얹은 뒤, 그림자·테두리·빛 맺힘
     x0, y0, x1, y1, r = 56, 112, W - 56, H - 56, 30
@@ -668,7 +668,7 @@ def _og_base(key: str):
     frosted = img.filter(ImageFilter.GaussianBlur(22))
     frosted = ImageEnhance.Color(frosted).enhance(1.9)
     frosted = ImageEnhance.Brightness(frosted).enhance(1.04)
-    frosted = Image.blend(frosted, Image.new('RGB', (W, H), '#ffffff'), 0.58)
+    frosted = Image.blend(frosted, Image.new('RGB', (W, H), '#ffffff'), 0.5)
     img = Image.composite(frosted, img, mask)
     # 가장자리: 왼쪽 위·오른쪽 아래에 빛이 맺히는 테(--glass-spec) + 바깥 0.5px 선
     ring = Image.new('L', (W, H), 0)
@@ -821,7 +821,7 @@ def generate_set_og_image(head: str, exams: list[dict], has_cut: bool, tg: str, 
 
 def generate_default_og_image(out_path: Path):
     """사이트 기본 공유 카드(og-image.png) — 시험 카드와 같은 틀."""
-    _og_card('reference', '', '수능 · 평가원 · 교육청 · 사관 · 경찰대 · LEET · MEET · 논술 · 검정고시',
+    _og_card('suneung', '', '수능 · 평가원 · 교육청 · 사관 · 경찰대 · LEET · MEET · 논술 · 검정고시',
              '기출 문제지를 한 페이지에서', ['문제지', '정답', '해설', '등급컷'],
              '가입 없이 무료 · 등급컷은 풀고 나서 확인', out_path)
 
