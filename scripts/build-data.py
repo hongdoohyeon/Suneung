@@ -1593,6 +1593,12 @@ _TIER_BASIS_LABEL = {'ratio': '1등급 비율', 'mean': '추정 평균 점수율
                      'top': '표점 최고점', 'raw': '1등급컷'}
 
 
+# 시험 요약 문장에서 1등급컷 순위와 난이도가 엇갈릴 때 붙이는 '무엇으로 본 난이도인지' 말 (exam_insight_html).
+# 1등급컷·1등급 비율 기준이면 순위와 같은 값이라 엇갈리지 않는다.
+_TIER_BASIS_PHRASE = {'mean': '응시자 전체의 추정 평균 점수로 보면', 'skewtop': '표준점수 분포로 보면',
+                      'skew': '표준점수 분포로 보면', 'top': '표준점수 최고점으로 보면'}
+
+
 def _tier_stat_label(sc: dict) -> str:
     n = sc.get('tierN')
     b = _TIER_BASIS_LABEL.get(sc.get('tierBasis'), '')
@@ -1855,9 +1861,12 @@ def exam_insight_html(it: dict, series: list[dict], scores: dict) -> str:
     fmt = lambda v: (f'{v:.2f}'.rstrip('0').rstrip('.') if isinstance(v, float) else v)
     # 같은 과목 역대 순위 — '높고'/'낮고'로 다음 말과 잇는다
     rank_stem = ''
+    rank_ease = None   # 이 회차 값의 역대 백분위(중간순위, 높을수록 쉬움) — 난이도 문장과 방향이 엇갈리는지 볼 때 쓴다
     if len(pts) >= 5:
         higher = sum(1 for x in pts if metric(x) > val)
         n = len(pts)
+        # 화면에 쓰는 'N번째로 높/낮'과 같은 자리로 계산한다(동점은 위쪽 자리 — 문장과 어긋나지 않게)
+        rank_ease = (1 - (higher + 0.5) / n) if higher < n / 2 else (sum(1 for x in pts if metric(x) < val) + 0.5) / n
         if higher < n / 2:
             rank_stem = f'같은 과목 역대 {n}회 가운데 <span class="spoil-val">{"가장" if higher == 0 else f"{higher + 1}번째로"} 높</span>'
         else:
@@ -1878,7 +1887,19 @@ def exam_insight_html(it: dict, series: list[dict], scores: dict) -> str:
         out.append(f'{what_word} {rank_stem or prev_stem}습니다.')
     if sc.get('tier'):
         _adj = {1: '매우 쉬운 편', 2: '쉬운 편', 3: '보통 수준', 4: '어려운 편', 5: '매우 어려운 편'}[sc['tier']]
-        out.append(f'난이도는 <span class="spoil-val">{_adj}</span>입니다(<a href="methodology.html#tiers">산정 기준</a>).')
+        # 난이도는 1등급컷이 아니라 추정 평균 점수율·표점 분포 등으로 매긴다(compute_exam_scores). 1등급컷 순위와
+        # 방향이 반대면(1컷은 하위권인데 '쉬운 편' 등) 두 문장이 서로 부딪쳐 보여, 무엇으로 본 난이도인지 밝힌다.
+        # 2026-12 기준 시험 페이지 약 300곳이 이 경우였다.
+        basis_phrase = _TIER_BASIS_PHRASE.get(sc.get('tierBasis'))
+        if sc.get('tierBasis') == 'mean' and sc.get('shift'):
+            basis_phrase = '응시 집단 수준을 보정한 평균 점수로 보면'
+        clash = rank_stem and rank_ease is not None and basis_phrase and (
+            (rank_ease < 0.4 and sc['tier'] <= 2) or (rank_ease > 0.6 and sc['tier'] >= 4))
+        if clash:
+            out.append(f'다만 {basis_phrase} 난이도는 <span class="spoil-val">{_adj}</span>입니다'
+                       f'(<a href="methodology.html#tiers">산정 기준</a>).')
+        else:
+            out.append(f'난이도는 <span class="spoil-val">{_adj}</span>입니다(<a href="methodology.html#tiers">산정 기준</a>).')
     if not out:
         return ''
     return '<p class="info-card__desc exam-insight" id="examInsight">' + ' '.join(out) + '</p>'
