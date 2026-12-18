@@ -77955,7 +77955,7 @@
     "typeGroup": "suneung",
     "type": "csat",
     "subject": "수학",
-    "subSubject": null,
+    "subSubject": "나형",
     "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v2/mat_4454_q.pdf?name=2009%ED%95%99%EB%85%84%EB%8F%84%20%EC%88%98%EB%8A%A5%20%EC%88%98%ED%95%99%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf",
     "questionDownload": "2009학년도 수능 수학 문제지.pdf",
     "answerUrl": "https://suneung-files.hdh061224.workers.dev/kice-ans-v2/kans2_2009_csat_74eb1bd5ff6c.pdf?name=2009%ED%95%99%EB%85%84%EB%8F%84%20%EC%88%98%EB%8A%A5%20%EC%88%98%ED%95%99%20%EC%A0%95%EB%8B%B5.pdf",
@@ -225445,5 +225445,27 @@
     "scriptUrl": null,
     "scriptDownload": null,
     "source": "savetest"
+  },
+  {
+    "id": 14737,
+    "curriculum": "7차",
+    "gradeYear": 2009,
+    "examYear": 2008,
+    "month": 11,
+    "studentGrade": 3,
+    "typeGroup": "suneung",
+    "type": "csat",
+    "subject": "수학",
+    "subSubject": "가형",
+    "questionUrl": "https://suneung-files.hdh061224.workers.dev/kice-fix-v2/mat_4454_q.pdf?name=2009%ED%95%99%EB%85%84%EB%8F%84%20%EC%88%98%EB%8A%A5%20%EC%88%98%ED%95%99%28%EA%B0%80%ED%98%95%29%20%EB%AC%B8%EC%A0%9C%EC%A7%80.pdf",
+    "questionDownload": "2009학년도 수능 수학(가형) 문제지.pdf",
+    "answerUrl": null,
+    "answerDownload": null,
+    "solutionUrl": null,
+    "listenUrl": null,
+    "listenDownload": null,
+    "scriptUrl": null,
+    "scriptDownload": null,
+    "source": "kice-archive"
   }
 ]
