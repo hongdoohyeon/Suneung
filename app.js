@@ -1,22 +1,22 @@
 'use strict';
-import { enableForcedDownloads } from './lib/download.js?v=c20c7ff5b648bac8d495';
-import { publicFileUrl } from './lib/dom.js?v=c20c7ff5b648bac8d495';
+import { enableForcedDownloads } from './lib/download.js?v=c581f530b9a8cf436128';
+import { publicFileUrl } from './lib/dom.js?v=c581f530b9a8cf436128';
 enableForcedDownloads();
 import {
   CURRICULUM_CONFIG, EXAM_TYPE_CONFIG, TAB_CONFIG,
   getTypeConf, getGroupConf, getTabConf, legacyTabKey, prettySub, navTabKey, navSiblings,
-} from './config.js?v=c20c7ff5b648bac8d495';
+} from './config.js?v=c581f530b9a8cf436128';
 import {
   state, PAGE_SIZE,
   resetFilters, toggleMulti,
   getDisplayYear, availableGradeYears,
   filtered, subjectCounts, tabCounts,
   tabCurriculums, tabCurriculumConfs, tabSubjects, curriculumOfGradeYear,
-} from './state.js?v=c20c7ff5b648bac8d495';
-import { renderAllAdSlots, renderAdSlot } from './lib/ads.js?v=c20c7ff5b648bac8d495';
-import { recentItems, clearRecent } from './lib/recent.js?v=c20c7ff5b648bac8d495';
-import { initSelect, isSelecting, checkboxHTML } from './lib/select.js?v=c20c7ff5b648bac8d495';
-import { vt, flipChips, resize, underline, onSwipe, settled, EASE as M } from './lib/motion.js?v=c20c7ff5b648bac8d495';
+} from './state.js?v=c581f530b9a8cf436128';
+import { renderAllAdSlots, renderAdSlot } from './lib/ads.js?v=c581f530b9a8cf436128';
+import { recentItems, clearRecent } from './lib/recent.js?v=c581f530b9a8cf436128';
+import { initSelect, isSelecting, checkboxHTML } from './lib/select.js?v=c581f530b9a8cf436128';
+import { vt, flipChips, resize, underline, onSwipe, settled, EASE as M } from './lib/motion.js?v=c581f530b9a8cf436128';
 let placeTabInk = null;   // 시험 종류 탭 밑줄 옮기기(아래 markActiveNavTab) — 모듈 초기에 탭 표시가 먼저 불릴 수 있어 맨 위에 선언
 
 const tabConf = () => getTabConf(state.tab);
@@ -47,7 +47,7 @@ const tabIsSingleType = () => {
 
 // 검색 첫 진입에서 9MB 전체 목록을 받지 않고 현재 탭 split만 로드한다.
 // CI render-site.py가 data/archive/{tab}.json을 exams.json에서 생성한다.
-const DATA_VERSION = 'c20c7ff5b648bac8d495';
+const DATA_VERSION = 'c581f530b9a8cf436128';
 const FULL_DATA_URL = `data/exams.json?v=${DATA_VERSION}`;
 const tabDataCache = new Map();
 let fullDataCache = null;
