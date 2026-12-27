@@ -40,6 +40,9 @@ DAESUNG = ROOT / 'data/raw/academy-cuts/daesung.json'
 OUT = ROOT / 'data/lecture-links.json'
 OUT_INDEX = ROOT / 'data/lecture-index.json'
 RAW = {'대성마이맥': ROOT / 'data/raw/lectures/daesung.json', '이투스': ROOT / 'data/raw/lectures/etoos.json'}
+RAW_EBSI = ROOT / 'data/raw/lectures/ebsi.json'
+EBSI_LIST = 'https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D{g}00'   # 학년별 기출문제 목록(회차 전체 보기)
+EBSI_COURSE = re.compile(r'^https://www\.ebsi\.co\.kr/ebs/lms/lmsx/retrieveSbjtDtl\.ebs\?courseId=S\d+$')
 EXAMS = ROOT / 'data/exams.json'
 
 DAESUNG_URL = 'https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo={g}&gtab=1'
@@ -57,7 +60,11 @@ CHECKED = '2026-12-27'
 
 _ROMAN = {'I': 'Ⅰ', 'II': 'Ⅱ', '1': 'Ⅰ', '2': 'Ⅱ', 'Ⅰ': 'Ⅰ', 'Ⅱ': 'Ⅱ'}
 _SCI = ('물리학', '화학', '생명과학', '지구과학')
-_RENAME = {'사회문화': '사회·문화', '정치와법': '정치와법', '생활과윤리': '생활과윤리', '윤리와사상': '윤리와사상'}
+_RENAME = {'사회문화': '사회·문화', '정치와법': '정치와법', '생활과윤리': '생활과윤리', '윤리와사상': '윤리와사상',
+           # 직업탐구는 사이트 표기(띄어쓰기 포함)로
+           '성공적인직업생활': '성공적인 직업생활', '농업기초기술': '농업 기초 기술', '공업일반': '공업 일반',
+           '상업경제': '상업 경제', '수산해운산업기초': '수산·해운 산업 기초', '수산·해운산업기초': '수산·해운 산업 기초',
+           '인간발달': '인간 발달'}
 AREA_ORDER = ['국어', '수학', '영어', '한국사', '통합사회', '통합과학',
               '생활과윤리', '윤리와사상', '한국지리', '세계지리', '동아시아사', '세계사', '경제', '정치와법', '사회·문화',
               '물리학Ⅰ', '화학Ⅰ', '생명과학Ⅰ', '지구과학Ⅰ', '물리학Ⅱ', '화학Ⅱ', '생명과학Ⅱ', '지구과학Ⅱ']
@@ -82,9 +89,14 @@ def subject_rank(s: str) -> int:
     return AREA_ORDER.index(s) if s in AREA_ORDER else len(AREA_ORDER)
 
 
+def subject_key(name: str) -> str:
+    """과목 맞추기용 키 — 띄어쓰기를 뺀 사이트 표기."""
+    return re.sub(r'\s+', '', name or '')
+
+
 def page_subject_keys(it: dict) -> set:
-    """상세 페이지 한 장이 받아들일 강의 과목 이름(사이트 표기)."""
-    return {norm_subject(x) for x in (it.get('subject'), it.get('subSubject')) if x}
+    """상세 페이지 한 장이 받아들일 강의 과목 키."""
+    return {subject_key(norm_subject(x)) for x in (it.get('subject'), it.get('subSubject')) if x}
 
 
 def load_lectures() -> dict:
@@ -102,14 +114,40 @@ def load_lectures() -> dict:
                 for t in subj.get('teachers') or []:
                     if not t.get('name'):
                         continue
-                    row = {'subject': name, 'teacher': t['name'].strip(),
-                           'items': [[i['title'].strip(), bool(i.get('ready'))] for i in t.get('items') or [] if i.get('title')]}
+                    # 준비중(아직 안 올라온) 강의는 넣지 않는다 — 다시 모으면 올라온 것만 들어온다
+                    items = [i['title'].strip() for i in t.get('items') or [] if i.get('title') and i.get('ready')]
+                    if not items:
+                        continue
+                    row = {'subject': name, 'teacher': t['name'].strip(), 'items': items}
                     tu = t.get('teacher_url')
                     if tu and re.match(r'^https://www\.etoos\.com/teacher/main\.asp\?teacher_id=\d+$', tu):
                         row['teacherUrl'] = tu
                     rows.append(row)
             rows.sort(key=lambda r: subject_rank(r['subject']))     # 같은 과목 안 순서는 기관 화면 순서 그대로
             out[(src, page['key'])] = {'url': page['url'], 'rows': rows}
+    return out
+
+
+def load_ebsi() -> dict:
+    """{key: [row]} — EBSi 는 시험·과목마다 강좌 페이지가 따로 있어 줄마다 그 주소(url)를 단다.
+    강사 칸의 '[연합]'(여러 강사가 함께 맡은 강좌)은 '(연합 강좌)'로 옮긴다. 제작완료가 아니거나 강의 수가 0이면 넣지 않는다."""
+    out: dict = {}
+    if not RAW_EBSI.exists():
+        return out
+    for c in json.loads(RAW_EBSI.read_text(encoding='utf-8')).get('courses', []):
+        if c.get('status') != '제작완료' or not EBSI_COURSE.match(c.get('course_url') or ''):
+            continue
+        m = re.match(r'(\d+)\s*/\s*(\d+)', c.get('lectures') or '')
+        if not m or int(m.group(1)) == 0 or not c.get('held') or not c.get('teacher'):
+            continue
+        y, mo = map(int, c['held'].split('-'))
+        t = c['teacher'].strip()
+        t = re.sub(r'^\[연합\]\s*(.+)$', r'\1 (연합 강좌)', t)
+        row = {'subject': norm_subject(c.get('subject')), 'teacher': t, 'items': [f'강의 {int(m.group(1))}개'],
+               'url': c['course_url']}
+        out.setdefault(key(y, mo, int(c['grade'])), []).append(row)
+    for v in out.values():
+        v.sort(key=lambda r: subject_rank(r['subject']))
     return out
 
 
@@ -144,12 +182,18 @@ def main() -> None:
             rounds.setdefault(key(year, month, 3), []).append(
                 {'source': '이투스', 'url': ETOOS_URL.format(d=f'{year}{mmdd}')})
 
-    order = {'대성마이맥': 0, '이투스': 1}
+    for k, rows in load_ebsi().items():
+        rounds.setdefault(k, []).append({'source': 'EBSi', 'url': EBSI_LIST.format(g=k[-1]), 'lectures': rows})
+
+    order = {'EBSi': 0, '대성마이맥': 1, '이투스': 2}
     lectures = load_lectures()
     n_rows = 0
     for k, v in rounds.items():
         v.sort(key=lambda x: order.get(x['source'], 9))
         for x in v:
+            if x['source'] == 'EBSi':
+                n_rows += len(x['lectures'])
+                continue
             got = lectures.get((x['source'], k))
             if got and got['url'] == x['url'] and got['rows']:      # 같은 주소를 연 기록만 붙인다
                 x['lectures'] = got['rows']
@@ -159,7 +203,7 @@ def main() -> None:
             'description': '상세 페이지 해설강의 탭(회차 단위). 키 = 시행연도-월-g학년. lectures = 그 회차 페이지에 보인 과목·강사·강의.',
             'checked': CHECKED,
             'build': 'python3 scripts/build-lecture-links.py',
-            'note': '링크만 건다(영상·이미지 가져오지 않음). 준비중 표시는 확인한 날 기준.',
+            'note': '링크만 건다(영상·이미지 가져오지 않음). 확인한 날 올라와 있던 강의만 넣는다(준비중 제외).',
         },
         'rounds': dict(sorted(rounds.items())),
     }
@@ -198,7 +242,8 @@ def main() -> None:
             if its[0].get('typeGroup') == 'suneung' else '학평'
         srcs = []
         for x in v:
-            rows = [[r['subject'], r['teacher'], r['items'], exam_of.get(r['subject'])] for r in x.get('lectures', [])]
+            rows = [[r['subject'], r['teacher'], r['items'], exam_of.get(subject_key(r['subject'])), r.get('url')]
+                    for r in x.get('lectures', [])]
             srcs.append({'s': x['source'], 'u': x['url'], 'L': rows})
         idx.append({'k': k, 'label': round_label(its[0]), 'y': int(y), 'm': int(m), 'g': int(g), 'kind': kind, 'src': srcs})
     OUT_INDEX.write_text(json.dumps({'checked': CHECKED, 'rounds': idx}, ensure_ascii=False, separators=(',', ':')) + '\n',

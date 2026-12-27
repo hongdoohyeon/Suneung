@@ -2087,23 +2087,28 @@ def lecture_tab_html(it: dict) -> tuple[str, str]:
             if r.get('subject') and r.get('teacher'):
                 groups.setdefault(str(r['subject']), []).append((x['source'], x['url'], r))
     order = list(groups)
-    page_subj = next((g for g in order if g in mine), None)
+    page_subj = next((g for g in order if re.sub(r'\s+', '', g) in mine), None)
     order = sorted(order, key=lambda g: g != page_subj)      # 안정 정렬: 이 페이지 과목만 앞으로
     trs = []
     for g in order:
         for src, url, r in groups[g]:
-            items = []
-            for t in r.get('items') or []:
-                title, ready = (t[0], t[1]) if isinstance(t, (list, tuple)) else (t, True)
-                items.append(esc(title) if ready else f'{esc(title)}<span class="is-muted"> (준비중)</span>')
+            # 강의 이름(준비중은 수집 단계에서 이미 뺐다). 줄 주소가 있으면(EBSi 과목별 강좌) 그걸, 없으면 회차 페이지
+            items = [esc(t[0] if isinstance(t, (list, tuple)) else t) for t in r.get('items') or []
+                     if not (isinstance(t, (list, tuple)) and len(t) > 1 and not t[1])]
+            if not items:
+                continue
+            row_url = r.get('url') if re.match(r'^https://', str(r.get('url') or '')) else url
             trs.append(f'<tr data-subj="{attr(g)}" data-src="{attr(src)}"><td class="lec-c-subj">{esc(g)}</td>'
-                       f'<td><a href="{attr(url)}" target="_blank" rel="noopener">{esc(r["teacher"])}</a></td>'
+                       f'<td><a href="{attr(row_url)}" target="_blank" rel="noopener">{esc(r["teacher"])}</a></td>'
                        f'<td class="is-muted">{esc(src)}</td><td>{", ".join(items)}</td></tr>')
     srcs = ', '.join(f'<a href="{attr(x["url"])}" target="_blank" rel="noopener">{esc(x["source"])}</a>' for x in links)
     checked = _LECTURE_META.get('checked')
+    # 해설강의 페이지로 — 이 과목으로 걸러서 연다
+    more = 'lectures.html' + (f'?subj={quote(page_subj)}' if page_subj else '')
+    more_label = f'다른 시험 {page_subj} 해설강의' if page_subj else '다른 시험 해설강의'
     src_line = (f'<p class="grade-table__src">출처: {srcs} 해설강의 페이지'
                 + (f' ({esc(checked)} 확인)' if checked else '') + '</p>'
-                '<p class="grade-table__src"><a href="lectures.html">다른 시험 해설강의</a></p>')
+                f'<p class="grade-table__src"><a href="{attr(more)}">{esc(more_label)}</a></p>')
     segs = ''
     if trs:
         if page_subj and len(order) > 1:
