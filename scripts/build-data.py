@@ -2103,7 +2103,7 @@ def lecture_tab_html(it: dict) -> tuple[str, str]:
             for t in r.get('items') or []:
                 title, ready = (t[0], t[1]) if isinstance(t, (list, tuple)) else (t, True)
                 items.append(f'<span class="lec-item">{esc(title)}</span>' if ready
-                             else f'<span class="lec-item is-wait">{esc(title)} 준비중</span>')
+                             else f'<span class="lec-item is-wait">{esc(title)}<em>준비중</em></span>')
             q = ' '.join([r['teacher'], src, g] + [str(t[0] if isinstance(t, (list, tuple)) else t) for t in r.get('items') or []])
             rows.append(
                 f'<li class="lec-row" data-src="{attr(src)}" data-q="{attr(q)}">'
@@ -2135,13 +2135,13 @@ def lecture_tab_html(it: dict) -> tuple[str, str]:
         src_names = [s_ for s_ in dict.fromkeys(srcs_all) if any(src == s_ for v in groups.values() for src, _, _ in v)]
         chips_o = ''
         if len(src_names) > 1:
-            chips_o = ('<div class="lec-chips" role="group" aria-label="기관">'
-                       '<button type="button" class="lec-chip" data-f-src="" aria-pressed="true">전체 기관</button>'
+            chips_o = ('<div class="seg lec-seg" role="group" aria-label="기관">'
+                       '<button type="button" class="lec-chip" data-f-src="" aria-pressed="true">전체</button>'
                        + ''.join(f'<button type="button" class="lec-chip" data-f-src="{attr(n)}" aria-pressed="false">{esc(n)}</button>'
                                  for n in src_names) + '</div>')
         tools = ('<div class="lec-tools" hidden>'
                  '<input type="search" class="lec-q" placeholder="강사·과목·강의 이름으로 찾기" aria-label="해설강의 검색" autocomplete="off" />'
-                 f'<div class="lec-chips" role="group" aria-label="과목">{"".join(chips_s)}</div>{chips_o}</div>')
+                 f'<div class="lec-filters"><div class="seg lec-seg" role="group" aria-label="과목">{"".join(chips_s)}</div>{chips_o}</div></div>')
     body = (f'{tools}<div class="lec-groups">{"".join(sections)}</div>'
             '<p class="lec-empty" hidden>찾는 강의가 없어요. 검색어를 바꾸거나 전체 과목을 눌러 보세요.</p>') if total else ''
     n = len(groups.get(page_subj, [])) if page_subj else total
@@ -2153,7 +2153,7 @@ def lecture_tab_html(it: dict) -> tuple[str, str]:
              '<header class="lec-head"><h2 class="lec-title">무료 해설강의</h2>'
              '<p class="lec-sub">입시기관이 무료로 공개한 이 회차 해설강의예요.</p></header>'
              f'{body}'
-             f'<p class="lec-more"><span>기관 페이지에서 전체 보기</span>{whole}</p>'
+             f'<p class="lec-more"><span>기관 페이지에서 보기</span>{whole}</p>'
              f'<p class="lec-note">{note} <a href="lectures.html">다른 시험 해설강의 찾기</a></p></div></section>')
     return tab, panel
 
