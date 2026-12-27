@@ -1,0 +1,470 @@
+{
+ "_meta": {
+  "description": "상세 페이지 받기 카드 아래 무료 해설강의 링크(회차 단위). 키 = 시행연도-월-g학년.",
+  "checked": "2026-12-27",
+  "build": "python3 scripts/build-lecture-links.py",
+  "note": "링크만 건다(영상·이미지 가져오지 않음). 과목별로 강의가 없거나 준비중인 회차가 있다."
+ },
+ "rounds": {
+  "2023-03-g1": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=364&gtab=1"
+   }
+  ],
+  "2023-03-g2": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=363&gtab=1"
+   }
+  ],
+  "2023-03-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=362&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20230323/sub6.asp?Grd=3"
+   }
+  ],
+  "2023-05-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=366&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20230510/sub6.asp?Grd=3"
+   }
+  ],
+  "2023-06-g1": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=372&gtab=1"
+   }
+  ],
+  "2023-06-g2": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=371&gtab=1"
+   }
+  ],
+  "2023-06-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=370&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20230601/sub6.asp?Grd=3"
+   }
+  ],
+  "2023-07-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=373&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20230711/sub6.asp?Grd=3"
+   }
+  ],
+  "2023-09-g1": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=376&gtab=1"
+   }
+  ],
+  "2023-09-g2": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=375&gtab=1"
+   }
+  ],
+  "2023-09-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=374&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20230906/sub6.asp?Grd=3"
+   }
+  ],
+  "2023-10-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=377&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20231012/sub6.asp?Grd=3"
+   }
+  ],
+  "2023-11-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=378&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20231116/sub6.asp?Grd=3"
+   }
+  ],
+  "2024-03-g1": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=390&gtab=1"
+   }
+  ],
+  "2024-03-g2": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=389&gtab=1"
+   }
+  ],
+  "2024-03-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=388&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20240328/sub6.asp?Grd=3"
+   }
+  ],
+  "2024-05-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=391&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20240508/sub6.asp?Grd=3"
+   }
+  ],
+  "2024-06-g1": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=394&gtab=1"
+   }
+  ],
+  "2024-06-g2": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=393&gtab=1"
+   }
+  ],
+  "2024-06-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=392&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20240604/sub6.asp?Grd=3"
+   }
+  ],
+  "2024-07-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=395&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20240711/sub6.asp?Grd=3"
+   }
+  ],
+  "2024-09-g1": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=398&gtab=1"
+   }
+  ],
+  "2024-09-g2": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=397&gtab=1"
+   }
+  ],
+  "2024-09-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=396&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20240904/sub6.asp?Grd=3"
+   }
+  ],
+  "2024-10-g1": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=401&gtab=1"
+   }
+  ],
+  "2024-10-g2": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=400&gtab=1"
+   }
+  ],
+  "2024-10-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=399&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20241015/sub6.asp?Grd=3"
+   }
+  ],
+  "2024-11-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=402&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20241114/sub6.asp?Grd=3"
+   }
+  ],
+  "2025-03-g1": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=415&gtab=1"
+   }
+  ],
+  "2025-03-g2": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=414&gtab=1"
+   }
+  ],
+  "2025-03-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=413&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20250326/sub6.asp?Grd=3"
+   }
+  ],
+  "2025-05-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=416&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20250508/sub6.asp?Grd=3"
+   }
+  ],
+  "2025-06-g1": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=419&gtab=1"
+   }
+  ],
+  "2025-06-g2": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=418&gtab=1"
+   }
+  ],
+  "2025-06-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=417&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20250604/sub6.asp?Grd=3"
+   }
+  ],
+  "2025-07-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=420&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20250710/sub6.asp?Grd=3"
+   }
+  ],
+  "2025-09-g1": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=423&gtab=1"
+   }
+  ],
+  "2025-09-g2": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=422&gtab=1"
+   }
+  ],
+  "2025-09-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=421&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20250903/sub6.asp?Grd=3"
+   }
+  ],
+  "2025-10-g1": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=426&gtab=1"
+   }
+  ],
+  "2025-10-g2": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=425&gtab=1"
+   }
+  ],
+  "2025-10-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=424&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20251014/sub6.asp?Grd=3"
+   }
+  ],
+  "2025-11-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=427&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20251113/sub6.asp?Grd=3"
+   }
+  ],
+  "2026-03-g1": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=440&gtab=1"
+   }
+  ],
+  "2026-03-g2": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=439&gtab=1"
+   }
+  ],
+  "2026-03-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=438&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20260324/sub6.asp?Grd=3"
+   }
+  ],
+  "2026-05-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=441&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20260507/sub6.asp?Grd=3"
+   }
+  ],
+  "2026-06-g1": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=444&gtab=1"
+   }
+  ],
+  "2026-06-g2": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=443&gtab=1"
+   }
+  ],
+  "2026-06-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=442&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20260604/sub6.asp?Grd=3"
+   }
+  ],
+  "2026-07-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=445&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20260708/sub6.asp?Grd=3"
+   }
+  ],
+  "2026-09-g1": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=448&gtab=1"
+   }
+  ],
+  "2026-09-g2": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=447&gtab=1"
+   }
+  ],
+  "2026-09-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=446&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20260902/sub6.asp?Grd=3"
+   }
+  ],
+  "2026-10-g1": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=451&gtab=1"
+   }
+  ],
+  "2026-10-g2": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=450&gtab=1"
+   }
+  ],
+  "2026-10-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=449&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20261020/sub6.asp?Grd=3"
+   }
+  ],
+  "2026-11-g3": [
+   {
+    "source": "대성마이맥",
+    "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=452&gtab=1"
+   },
+   {
+    "source": "이투스",
+    "url": "https://www.etoos.com/report/exam/20261119/sub6.asp?Grd=3"
+   }
+  ]
+ }
+}

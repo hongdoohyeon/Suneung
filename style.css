@@ -1044,6 +1044,13 @@ body:has(.selbar:not([hidden])) .pagination-wrap { margin-bottom: 72px; }
   font-size: 12px; line-height: 1.55; color: var(--ink-4); }
 .exam__credit a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .exam__credit a:hover { color: var(--ink); }
+/* 받기 버튼 아래 무료 해설강의 링크 (회차 단위, 바깥 사이트 · 새 탭) */
+.exam__lectures { flex: 1 1 100%; margin: 2px 0 0; padding-top: 8px; border-top: 1px solid var(--line-soft);
+  font-size: 13px; line-height: 1.55; color: var(--ink-4); }
+.exam__credit + .exam__lectures { border-top: 0; padding-top: 0; }
+.exam__lectures-label { margin-right: 4px; font-weight: var(--ui-weight); color: var(--ink-3); }
+.exam__lectures a { color: var(--ink-2); text-decoration: underline; text-underline-offset: 3px; }
+.exam__lectures a:hover { color: var(--ink); }
 .exam__actions .btn--primary::before { content: ""; width: 16px; height: 16px; flex: none; margin-left: -2px; background: currentColor;
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14'/%3E%3C/svg%3E") center / contain no-repeat;
           mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14'/%3E%3C/svg%3E") center / contain no-repeat; }

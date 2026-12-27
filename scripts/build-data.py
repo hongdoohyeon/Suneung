@@ -2029,6 +2029,40 @@ def credit_note_html(it: dict) -> str:
     return f'<p class="exam__credit">{" · ".join(parts)}</p>'
 
 
+_LECTURE_LINKS: dict | None = None
+
+
+def lecture_links_html(it: dict) -> str:
+    """받기 카드 아래 '무료 해설강의' 한 줄 — data/lecture-links.json(회차 단위, 링크만).
+    수능·모평은 학년 3, 학평은 studentGrade. 표에 없는 회차는 빈 문자열."""
+    global _LECTURE_LINKS
+    if _LECTURE_LINKS is None:
+        p = Path(__file__).resolve().parents[1] / 'data' / 'lecture-links.json'
+        try:
+            _LECTURE_LINKS = json.loads(p.read_text(encoding='utf-8')).get('rounds', {})
+        except (OSError, ValueError):
+            _LECTURE_LINKS = {}
+    tg = it.get('typeGroup')
+    if tg == 'suneung' and it.get('type') in ('csat', 'june', 'sept'):
+        grade = 3
+    elif tg == 'education' and it.get('studentGrade'):
+        grade = it['studentGrade']
+    else:
+        return ''
+    try:
+        k = f'{int(it["examYear"])}-{int(it["month"]):02d}-g{int(grade)}'
+    except (KeyError, TypeError, ValueError):
+        return ''
+    links = [x for x in _LECTURE_LINKS.get(k, [])
+             if re.match(r'^https://', str(x.get('url') or '')) and x.get('source')]
+    if not links:
+        return ''
+    a = ' · '.join(
+        f'<a href="{html_escape(str(x["url"]), quote=True)}" target="_blank" rel="noopener">'
+        f'{html_escape(str(x["source"]), quote=False)}</a>' for x in links)
+    return f'<p class="exam__lectures"><span class="exam__lectures-label">무료 해설강의</span> {a}</p>'
+
+
 def source_note_html(it: dict) -> str:
     """상세 페이지 '자료 출처' 섹션 — 발행기관과 파일 보관 위치(URL 호스트로 판별 가능한 사실만)."""
     pub = _PUBLISHERS.get(it.get('typeGroup'))
@@ -3047,7 +3081,7 @@ def build_static_exam_pages(items: list[dict], template_path: Path, out_root: Pa
             'stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>'
             '<span class="btn__label">공유</span></button>')
         btns_html = ''.join(b for b in btns if b) + credit_note_html(it) + ''.join(
-            f'<p class="exam__credit">{html_escape(str(x["note"]), quote=False)}</p>' for x in extras if x.get('note'))
+            f'<p class="exam__credit">{html_escape(str(x["note"]), quote=False)}</p>' for x in extras if x.get('note')) + lecture_links_html(it)
         html = re.sub(
             r'(<div class="exam__actions" id="examActions">)\s*(</div>)',
             lambda m: m.group(1) + btns_html + m.group(2),
