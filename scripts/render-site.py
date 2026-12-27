@@ -1116,12 +1116,6 @@ def render_site_summary(items: list[dict]) -> None:
     print(f'  + data/site-summary.json ({len(recent)}건 최신 요약)')
 
 
-def _loading_previews() -> dict:
-    """lib/loading-previews.js 의 과목별 흐림 대표 이미지 맵."""
-    src = (ROOT / 'lib' / 'loading-previews.js').read_text(encoding='utf-8')
-    return json.loads(src[src.index('{'):src.rindex('}') + 1])
-
-
 def _replace_block(html: str, name: str, body: str) -> str:
     start, end = f'<!-- {name}:start', f'<!-- {name}:end -->'
     a = html.index(start)
@@ -1130,116 +1124,21 @@ def _replace_block(html: str, name: str, body: str) -> str:
     return html[:a] + '\n' + body + '\n      ' + html[b:]
 
 
-_HOME_SUBJECTS = ('국어', '수학', '영어', '한국사')
-
-
 def _blog_posts() -> list[dict]:
-    """data/blog-posts.json — 블로그·분석 글 목록(최신순). 홈 카드·블로그 목록·사이트맵이 함께 쓴다."""
+    """data/blog-posts.json — 블로그·분석 글 목록(최신순). 블로그 목록·사이트맵이 함께 쓴다."""
     return json.loads((ROOT / 'data' / 'blog-posts.json').read_text(encoding='utf-8'))
 
 
 def render_home(items: list[dict]) -> None:
-    """index.html 의 '최근 시험'·'시험 종류' 블록을 정적으로 채운다 (JS 없이도 크롤·표시)."""
+    """index.html(기출검색 첫 화면)을 archive.html 로 다시 만들고, blog.html 목록을 채운다.
+
+    2026-12: 홈 아래의 '최근 시험'·'시험 종류'·'과목별 기출'·'블로그' 블록은 사용자 결정으로 뺐다.
+    허브·회차·블로그로 가는 길은 머리글·푸터의 '전체 회차'(sets.html)·'블로그' 링크와 사이트맵이 맡는다.
+    """
     esc = bd.html_escape
-    previews = _loading_previews()
-
-    # 최근 시험: 평가원 + 고3 학평 회차 중 시행 시점 최신 8개
-    sets: dict = {}
-    for it in items:
-        tg = it.get('typeGroup')
-        if tg == 'suneung' and it.get('type') in ('csat', 'june', 'sept'):
-            gy = it['gradeYear']
-            month = {'csat': 11, 'june': 6, 'sept': 9}[it['type']]
-            when = ((gy - 1) * 100 + month, 1)
-            key = ('suneung', it['curriculum'], gy, it['type'], None)
-        elif tg == 'education' and it.get('studentGrade') == 3 and it.get('examYear') and it.get('month'):
-            when = (it['examYear'] * 100 + it['month'], 0)
-            key = ('education', it['curriculum'], it['gradeYear'], it['type'], 3)
-        else:
-            continue
-        sets.setdefault(key, {'when': when, 'exams': []})['exams'].append(it)
-    latest = sorted((v for v in sets.values() if any(e['subject'] == '국어' for e in v['exams'])),
-                    key=lambda v: v['when'], reverse=True)[:8]
-
-    cards, more = [], []
-    for i, s in enumerate(latest):
-        ex = s['exams']
-        first = ex[0]
-        tg, gy, t = first['typeGroup'], first['gradeYear'], first['type']
-        if tg == 'suneung':
-            badge = bd.KOREAN_TYPE_LABEL.get(t, t)
-            title = f'{gy}학년도 {bd.FULL_TYPE_LABEL.get(t, badge)}'
-            meta = f'평가원 · {gy - 1}년 {({"csat": 11, "june": 6, "sept": 9})[t]}월'
-            img = previews.get('suneung||국어', {}).get('image', '')
-            sg = None
-        else:
-            badge = f'{first["month"]}월 학평'
-            title = f'{first["examYear"]}년 {first["month"]}월 고3 학력평가'
-            meta = f'교육청 · {first["examYear"]}년 {first["month"]}월'
-            img = previews.get('education|3|국어', {}).get('image', '')
-            sg = 3
-        set_href = bd.set_friendly_filename(str(first['curriculum']), str(gy), t, sg)
-        links = []
-        for subj in _HOME_SUBJECTS:
-            hit = sorted((e for e in ex if e['subject'] == subj), key=lambda e: e['id'])
-            if hit:
-                links.append(f'<a href="exam-{hit[0]["id"]}.html">{subj}</a>')
-        if any(e['subject'] in ('사회탐구', '과학탐구', '직업탐구') for e in ex):
-            links.append(f'<a href="{set_href}">탐구</a>')
-        if i >= 4:   # 5~8번째는 표지 없는 줄 — 카드 8장이면 좁은 화면에서 너무 길다
-            more.append(f'        <li><a class="latest-more__title" href="{set_href}">{esc(title, quote=False)}</a>'
-                        f'<span class="latest-more__meta">{esc(meta, quote=False)}</span>'
-                        f'<nav class="subj-links" aria-label="{esc(title, quote=True)} 과목">{"".join(links)}</nav></li>')
-            continue
-        cover = (f'<img src="{esc(img, quote=True)}" alt="" loading="lazy" decoding="async" />' if img else '')
-        cards.append(
-            '        <article class="card-box latest-card">\n'
-            f'          <div class="cover">{cover}<span class="type-badge tg-{tg}{" tg-csat" if t == "csat" else ""}">{esc(badge, quote=False)}</span></div>\n'
-            f'          <h3 class="latest-card__title"><a href="{set_href}">{esc(title, quote=False)}</a></h3>\n'
-            f'          <p class="latest-card__meta">{esc(meta, quote=False)}</p>\n'
-            f'          <nav class="subj-links" aria-label="{esc(title, quote=True)} 과목">{"".join(links)}</nav>\n'
-            '        </article>')
-    latest_html = '      <div class="latest-rail">\n' + '\n'.join(cards) + '\n      </div>'
-    if more:
-        latest_html += '\n      <ul class="latest-more">\n' + '\n'.join(more) + '\n      </ul>'
-
-    def count(pred) -> str:
-        return f'{sum(1 for e in items if pred(e)):,}'
-    cats = [
-        ('/?tab=senior', count(lambda e: e.get('typeGroup') == 'suneung'), '수능·평가원', '수능 · 6모 · 9모 · 예비시험'),
-        ('/?tab=senior&amp;typeGroup=education', count(lambda e: e.get('typeGroup') == 'education'), '학력평가', '고1 · 고2 · 고3 교육청'),
-        ('/?tab=essay', count(lambda e: e.get('typeGroup') == 'essay'), '대학별 논술', '대학별 본논술 · 모의논술'),
-        ('/?tab=mp', count(lambda e: e.get('typeGroup') in ('military', 'police')), '사관·경찰대', '1차 시험'),
-        ('/?tab=gradschool', count(lambda e: e.get('typeGroup') in ('leet', 'meet', 'peet')), 'LEET·MEET·PEET', '전문대학원 적성시험'),
-        ('/?tab=gedhigh', count(lambda e: e.get('typeGroup') == 'ged'), '검정고시', '초졸 · 중졸 · 고졸'),
-    ]
-    arrow = ('<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" '
-             'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>')
-    cat_html = '      <div class="cat-grid">\n' + '\n'.join(
-        f'        <a class="card-box cat-card" href="{href}"><span class="cat-card__n">{n}</span>'
-        f'<span><span class="cat-card__name">{name}</span><span class="cat-card__sub">{sub}</span></span>{arrow}</a>'
-        for href, n, name, sub in cats) + '\n      </div>'
-
-    # 과목별 기출 허브 — 홈에서 허브(시험 약 200개씩)로 바로 가는 크롤 경로
-    hub_rows = [(label, ''.join(f'<a href="{prefix}-{slug}.html">{subj}</a>' for subj, slug in bd.SUBJECT_HUB_SLUG.items()))
-                for prefix, label in (('suneung', '수능·평가원'), ('hakpyeong', '학력평가'))]
-    hub_rows.append(('그 밖의 시험', '<a href="essay.html">대학별 논술</a><a href="ged.html">검정고시</a><a href="sets.html">전체 회차</a>'))
-    hubs_html = '      <div class="hub-links">\n' + '\n'.join(
-        f'        <div class="hub-links__row"><span class="hub-links__label">{label}</span>'
-        f'<nav class="subj-links" aria-label="{label} 과목별 기출">{links}</nav></div>'
-        for label, links in hub_rows) + '\n      </div>'
-
     posts = _blog_posts()
-    home_posts = '      <div class="post-cards" aria-labelledby="postsTitle">\n' + '\n'.join(
-        f'        <a class="card-box post-card" href="{p["file"]}"><span class="post-card__tag">{esc(p["tag"], quote=False)}</span>'
-        f'<span class="post-card__title">{esc(p["title"], quote=False)}</span><span class="post-card__desc">{esc(p["desc"], quote=False)}</span></a>'
-        for p in posts[:3]) + '\n      </div>'
     path = ROOT / 'index.html'
     html = _compose_index(path.read_text(encoding='utf-8'), (ROOT / 'archive.html').read_text(encoding='utf-8'))
-    html = _replace_block(html, 'latest-sets', latest_html)
-    html = _replace_block(html, 'categories', cat_html)
-    html = _replace_block(html, 'subject-hubs', hubs_html)
-    html = _replace_block(html, 'home-posts', home_posts)
     path.write_text(bd.public_files(html), encoding='utf-8')
     blog = ROOT / 'blog.html'
     blog.write_text(_replace_block(blog.read_text(encoding='utf-8'), 'blog-list', '\n'.join(
@@ -1247,44 +1146,17 @@ def render_home(items: list[dict]) -> None:
         f'          <h2 class="blog-card__title">{esc(p["title"], quote=False)}</h2>\n          <p class="blog-card__desc">{esc(p["desc"], quote=False)}</p>\n'
         f'          <time class="blog-card__date" datetime="{p["date"]}">{int(p["date"][:4])}년 {int(p["date"][5:7])}월 {int(p["date"][8:])}일</time>\n        </a>\n      </li>'
         for p in posts)), encoding='utf-8')
-    print(f'  + index.html (기출검색 + 최근 시험 {len(cards) + len(more)}개 · 시험 종류 {len(cats)}개)')
+    print('  + index.html (기출검색)')
 
 
 # 첫 화면(/) = 기출검색. index.html 은 archive.html 을 그대로 쓰되
-# 검색엔진용 머리글(제목·설명·canonical·구조화 데이터)은 index.html 에 있던 것을 유지하고,
-# 결과 아래에 정적 '최근 시험'·'시험 종류'(JS 없이도 크롤되는 링크)를 붙인다.
+# 검색엔진용 머리글(제목·설명·canonical·구조화 데이터)은 index.html 에 있던 것을 유지한다.
 _HOME_HEAD_TAGS = (
     r'<meta name="description"[^>]*>', r'<link rel="canonical"[^>]*>',
     r'<meta property="og:title"[^>]*>', r'<meta property="og:description"[^>]*>', r'<meta property="og:url"[^>]*>',
     r'<meta name="twitter:title"[^>]*>', r'<meta name="twitter:description"[^>]*>', r'<meta name="twitter:image:alt"[^>]*>',
     r'<script type="application/ld\+json">.*?</script>', r'<title>.*?</title>',
 )
-_HOME_MORE = """  <section class="container home-more" aria-label="최근 시험과 시험 종류">
-    <div class="home-sec">
-      <div class="sec-head"><h2 id="latestTitle">최근 시험</h2><a class="sec-head__more" href="sets.html">전체 회차 →</a></div>
-      <!-- latest-sets:start (render-site.py 가 채움) -->
-      <!-- latest-sets:end -->
-    </div>
-    <div class="ad-slot ad-slot--banner" data-ad-position="homeMid" data-ad-media="(max-width:700px)"></div>
-    <div class="home-sec">
-      <div class="sec-head"><h2 id="catTitle">시험 종류</h2></div>
-      <!-- categories:start (render-site.py 가 채움) -->
-      <!-- categories:end -->
-    </div>
-    <div class="home-sec">
-      <div class="sec-head"><h2 id="hubTitle">과목별 기출</h2></div>
-      <!-- subject-hubs:start (render-site.py 가 채움) -->
-      <!-- subject-hubs:end -->
-    </div>
-    <div class="ad-slot ad-slot--banner" data-ad-position="homeEnd" data-ad-media="(max-width:700px)"></div>
-    <div class="home-posts">
-      <div class="sec-head"><h2 id="postsTitle">블로그</h2><a class="sec-head__more" href="blog.html">전체 글</a></div>
-      <!-- home-posts:start (render-site.py 가 채움) -->
-      <!-- home-posts:end -->
-    </div>
-  </section>
-
-"""
 
 
 def _compose_index(home: str, archive: str) -> str:
@@ -1293,8 +1165,7 @@ def _compose_index(home: str, archive: str) -> str:
         m = re.search(pat, home, re.S)
         if m:
             html = re.sub(pat, lambda _m, v=m.group(0): v, html, count=1, flags=re.S)
-    footer = html.index('  <footer class="site-footer">')
-    return html[:footer] + _HOME_MORE + html[footer:]
+    return html
 
 
 def render_calendar() -> None:
