@@ -1081,55 +1081,26 @@ body[data-exam-tab="lec"] #main > :not(.exam__crumb):not(.exam__top):not(.exam__
   .exam-tabs::-webkit-scrollbar { display: none; }
   .exam-tabs__tab { flex: none; }
 }
-/* 해설강의 탭 — 과목별 묶음 → 강사 한 줄(기관·강의 이름), 바깥 사이트 링크(새 탭). 거르기는 lib/exam-lectures.js
-   카드 머리(제목줄 + 아래 선) · 검색 · 세그먼트 · 줄 사이 가는 선 — 상세 페이지 다른 카드·등급컷 표와 같은 결 */
-.lec-panel { padding: 0; overflow: hidden; }
-.lec-head { padding: 14px 18px 12px; border-bottom: 1px solid var(--line); }
-.lec-title { font-size: 15px; font-weight: var(--h2-weight); letter-spacing: var(--h2-track); color: var(--ink); }
-.lec-sub { margin-top: 2px; font-size: 13px; color: var(--ink-4); }
-.lec-tools { display: grid; gap: 8px; padding: 12px 18px 4px; }
-.lec-tools[hidden] { display: none; }
-.lec-q { width: 100%; height: 38px; padding: 0 12px; border: 0; border-radius: var(--r-md); background: var(--fill);
-  color: var(--ink); font: inherit; font-size: 14px; }
-.lec-q::placeholder { color: var(--ink-4); }
-.lec-q:focus { outline: 2px solid var(--line-strong); outline-offset: 0; background: var(--surface); }
-.lec-filters { display: flex; flex-wrap: wrap; gap: 8px; }
-.lec-seg { flex: 0 1 auto; }
-.lec-seg > .lec-chip { flex: 0 0 auto; gap: 5px; padding: 0 10px; border: 0; background: none; font: inherit; font-size: 13px; cursor: pointer; }
-.lec-seg > .lec-chip span { font-family: var(--mono); font-size: 11.5px; color: var(--ink-4); }
-.lec-groups { padding: 4px 0 2px; }
-.lec-group[hidden], .lec-row[hidden], .lec-empty[hidden] { display: none; }
-.lec-group__name { display: flex; align-items: baseline; gap: 6px; padding: 14px 18px 6px; font-size: 13px; font-weight: var(--ui-weight-strong); color: var(--ink-2); }
-.lec-group__n { font-size: 12px; font-weight: 400; color: var(--ink-4); }
-.lec-rows { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-soft); }
-.lec-row { border-bottom: 1px solid var(--line-soft); }
-.lec-row__a { display: grid; grid-template-columns: 150px minmax(0, 1fr) 16px; gap: 12px; align-items: center; min-height: 46px;
-  padding: 9px 18px; color: var(--ink); }
-.lec-row__a:hover { background: var(--surface-hover); }
-.lec-row__who { display: flex; flex-direction: column; min-width: 0; line-height: 1.3; }
-.lec-row__name { font-size: 14.5px; font-weight: var(--ui-weight-strong); }
-.lec-row__src { font-size: 12px; color: var(--ink-4); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.lec-row__items { display: flex; flex-wrap: wrap; gap: 2px 0; font-size: 13.5px; color: var(--ink-2); line-height: 1.45; }
-.lec-item + .lec-item::before { content: '·'; margin: 0 6px; color: var(--ink-4); }
-.lec-item.is-wait { color: var(--ink-4); }
-.lec-item em { margin-left: 4px; padding: 0 5px; border-radius: 4px; background: var(--fill); font-style: normal; font-size: 11px; color: var(--ink-4); }
-.lec-ext { flex: none; color: var(--ink-4); font-size: 13px; text-align: right; }
-.lec-empty { padding: 14px 18px; font-size: 14px; color: var(--ink-3); }
-.lec-more { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; padding: 14px 18px 0; font-size: 13px; color: var(--ink-4); }
-.lec-whole { display: inline-flex; align-items: center; gap: 3px; color: var(--ink-2); font-weight: var(--ui-weight); }
-.lec-whole:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
-.lec-note { padding: 6px 18px 14px; font-size: 12px; line-height: 1.6; color: var(--ink-4); }
-.lec-note a { color: var(--ink-2); text-decoration: underline; text-underline-offset: 2px; text-decoration-color: var(--line-strong); }
+/* 해설강의 탭 — 등급컷 표(grade-table)·세그먼트(seg)를 그대로 쓰고, 글자 칸이라 왼쪽 정렬만 바꾼다. 거르기는 lib/exam-lectures.js */
+.exam-section.lectures { margin-top: 0; }
+.lectures .exam-section__head { justify-content: flex-end; }
+.lec-seg { flex: none; }
+.lec-seg[hidden], .lec-table tr[hidden] { display: none; }
+.lec-seg > button { padding: 0 10px; }
+.grade-table.lec-table th, .grade-table.lec-table td { text-align: left; font-family: inherit; padding-right: 14px; vertical-align: top; }
+.grade-table.lec-table td { font-weight: 400; color: var(--ink-2); }
+.grade-table.lec-table { word-break: keep-all; }
+.lecfind .exam-card__body > .grade-table.lec-table { max-width: none; }
+.grade-table.lec-table td:first-child { color: var(--ink); font-weight: 600; }
+.grade-table.lec-table th:last-child, .grade-table.lec-table td:last-child { padding-right: 0; }
+.lec-table td a { font-weight: 600; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line-strong); white-space: nowrap; }
+.lec-table td a:hover { text-decoration-color: var(--ink); }
+.grade-table.lec-table td:not(:last-child) { white-space: nowrap; }
+.grade-table.lec-table th:last-child, .grade-table.lec-table td:last-child { width: 100%; }
+.lec-table.is-one .lec-c-subj { display: none; }
 @media (max-width: 640px) {
-  .lec-head, .lec-tools, .lec-more, .lec-note { padding-left: 14px; padding-right: 14px; }
-  .lec-group__name { padding-left: 14px; padding-right: 14px; }
-  .lec-row__a { grid-template-columns: minmax(0, 1fr) 14px; gap: 3px 10px; padding: 10px 14px; }
-  .lec-row__who { flex-direction: row; align-items: baseline; gap: 6px; }
-  .lec-row__items { grid-column: 1; font-size: 13px; }
-  .lec-row__a .lec-ext { grid-column: 2; grid-row: 1 / span 2; }
-  .lec-filters { gap: 6px; }
-  .lec-seg { flex: 1 1 auto; }
-  .lec-seg > .lec-chip { flex: 1 0 auto; }
+  .lec-table { font-size: 13.5px; }
+  .lectures .exam-section__head { justify-content: flex-start; }
 }
 
 /* 시험지 + 오른쪽 기둥 */
@@ -1937,27 +1908,13 @@ html:not(.is-ready-motion) .switch__knob, html:not(.is-ready-motion) .switch__kn
 .score-calc__msg { margin: 8px 0 0; font-size: 12.5px; color: var(--t5); }
 .score-calc__src { margin: 8px 0 0; font-size: 12px; color: var(--ink-4); }
 .score-calc__src a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
-/* 해설강의 찾기(lectures.html) — 회차마다 접히는 카드, 안쪽 줄 모양은 상세 해설강의 탭(.lec-row)과 같다 */
-.lf-tools { display: grid; gap: 8px; margin-top: 18px; }
+/* 해설강의 찾기(lectures.html) — 검색창(.search)·세그먼트(.seg)·회차별 표(.exam-section + .grade-table) 그대로 */
+.lf-tools { display: grid; gap: 10px; margin-top: 18px; }
 .lf-tools[hidden] { display: none; }
-.lf-tools .lec-q { height: 42px; font-size: 15px; }
-.lf-selects { display: flex; flex-wrap: wrap; gap: 6px; }
-.lf-selects select { height: 36px; padding: 0 28px 0 10px; border: 0; border-radius: var(--r-md); background-color: var(--fill);
-  color: var(--ink-2); font: inherit; font-size: 13.5px; font-weight: var(--ui-weight); }
-.lf-count { margin-top: 14px; font-size: 13.5px; color: var(--ink-4); }
-.lf-list { display: grid; gap: 10px; margin-top: 10px; }
-.lf-round { overflow: hidden; }
-.lf-round__head { display: flex; align-items: baseline; gap: 10px; padding: 14px 18px; cursor: pointer; list-style: none; }
-.lf-round__head::-webkit-details-marker { display: none; }
-.lf-round__head::before { content: '›'; align-self: center; color: var(--ink-4); transition: transform .15s; }
-.lf-round[open] > .lf-round__head { border-bottom: 1px solid var(--line); }
-.lf-round[open] > .lf-round__head::before { transform: rotate(90deg); }
-.lf-round__name { font-size: 15.5px; font-weight: var(--h2-weight); color: var(--ink); }
-.lf-round__meta { font-size: 12.5px; color: var(--ink-4); }
-.lf-round .lec-groups { padding-bottom: 6px; }
-.lf-exam { margin-left: auto; font-size: 12.5px; font-weight: var(--ui-weight); color: var(--ink-3); text-decoration: underline; text-underline-offset: 2px; text-decoration-color: var(--line-strong); }
-.lf-more { margin-top: 14px; height: 40px; padding: 0 16px; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--surface); cursor: pointer; font: inherit; }
-@media (max-width: 640px) {
-  .lf-round__head { padding: 12px 14px; }
-  .lf-selects select { flex: 1 1 calc(33% - 6px); min-width: 0; }
-}
+.lf-filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.lf-filters .seg > button { flex: none; padding: 0 10px; }
+.lf-filters select { height: 38px; padding: 0 8px; border: 0; border-radius: var(--r-md); background: var(--fill); color: var(--ink-2);
+  font: inherit; font-size: 13px; font-weight: var(--ui-weight); }
+.lf-empty { margin-top: 20px; font-size: 14px; color: var(--ink-4); }
+.lecfind .exam-section:first-child { margin-top: 20px; }
+.lf-more { margin-top: 16px; }

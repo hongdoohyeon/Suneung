@@ -16,21 +16,21 @@
   <link rel="canonical" href="https://kicegg.com/lectures.html" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="기출해체분석기" />
-  <meta property="og:title" content="해설강의 찾기 — 기출해체분석기" />
+  <meta property="og:title" content="해설강의 — 기출해체분석기" />
   <meta property="og:description" content="수능·모의평가·학력평가 무료 해설강의를 강사·과목·시험으로 찾는 페이지입니다. 대성마이맥·이투스가 공개한 회차별 해설강의 목록을 모아 기관 페이지로 연결합니다." />
   <meta property="og:url" content="https://kicegg.com/lectures.html" />
   <meta property="og:image" content="https://kicegg.com/og-image.png" />
   <meta property="og:locale" content="ko_KR" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="해설강의 찾기 — 기출해체분석기" />
+  <meta name="twitter:title" content="해설강의 — 기출해체분석기" />
   <meta name="twitter:description" content="수능·모의평가·학력평가 무료 해설강의를 강사·과목·시험으로 찾는 페이지입니다. 대성마이맥·이투스가 공개한 회차별 해설강의 목록을 모아 기관 페이지로 연결합니다." />
   <meta name="twitter:image" content="https://kicegg.com/og-image.png" />
 
-  <title>해설강의 찾기 — 기출해체분석기</title>
+  <title>해설강의 — 기출해체분석기</title>
   <noscript><link rel="stylesheet" href="lib/vendor/pretendard/pretendardvariable-dynamic-subset.css?v=28cfd8cd57bf631b3f3f" /></noscript>
   <link rel="stylesheet" href="style.css?v=28cfd8cd57bf631b3f3f" />
   <script src="lib/site-prefs.js?v=28cfd8cd57bf631b3f3f"></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","@id":"https://kicegg.com/lectures.html","url":"https://kicegg.com/lectures.html","name":"해설강의 찾기 — 기출해체분석기","inLanguage":"ko-KR","isPartOf":{"@id":"https://kicegg.com/#website"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","@id":"https://kicegg.com/lectures.html","url":"https://kicegg.com/lectures.html","name":"해설강의 — 기출해체분석기","inLanguage":"ko-KR","isPartOf":{"@id":"https://kicegg.com/#website"}}</script>
   <script src="lib/measure.js?v=28cfd8cd57bf631b3f3f" defer></script>
 </head>
 <body class="page-legal">
@@ -79,24 +79,26 @@
 
   <main id="main" class="container legal legal--wide lecfind">
     <header class="legal__head">
-      <h1 class="legal__title">해설강의 찾기</h1>
-      <p class="legal__sub">입시기관이 무료로 공개한 수능·모평·학평 해설강의를 강사·과목·시험으로 찾아요.</p>
+      <h1 class="legal__title">해설강의</h1>
     </header>
     <div class="lf-tools" id="lfTools" hidden>
-      <input type="search" id="lfQ" class="lec-q" placeholder="강사·과목·강의 이름 (예: 미적분, 권용기)" aria-label="해설강의 검색" autocomplete="off" />
-      <div class="lf-selects">
-        <select id="lfGrade" aria-label="학년"><option value="">전체 학년</option><option value="3">고3</option><option value="2">고2</option><option value="1">고1</option></select>
-        <select id="lfKind" aria-label="시험"><option value="">전체 시험</option><option value="수능">수능</option><option value="모평">모평</option><option value="학평">학평</option></select>
-        <select id="lfYear" aria-label="시행 연도"><option value="">전체 연도</option></select>
-        <select id="lfSubj" aria-label="과목"><option value="">전체 과목</option></select>
-        <select id="lfSrc" aria-label="기관"><option value="">전체 기관</option></select>
+      <div class="search">
+        <svg class="search__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="lfQ" type="text" aria-label="해설강의 검색" placeholder="강사, 과목, 강의 이름" autocomplete="off" inputmode="search" enterkeyhint="search" />
+      </div>
+      <div class="lf-filters">
+        <div class="seg" role="group" aria-label="학년" id="lfGrade"><button type="button" data-v="" aria-pressed="true">전체</button><button type="button" data-v="3" aria-pressed="false">고3</button><button type="button" data-v="2" aria-pressed="false">고2</button><button type="button" data-v="1" aria-pressed="false">고1</button></div>
+        <div class="seg" role="group" aria-label="시험" id="lfKind"><button type="button" data-v="" aria-pressed="true">전체</button><button type="button" data-v="수능" aria-pressed="false">수능</button><button type="button" data-v="모평" aria-pressed="false">모평</button><button type="button" data-v="학평" aria-pressed="false">학평</button></div>
+        <select id="lfYear" aria-label="시행 연도"><option value="">연도</option></select>
+        <select id="lfSubj" aria-label="과목"><option value="">과목</option></select>
+        <select id="lfSrc" aria-label="기관"><option value="">기관</option></select>
       </div>
     </div>
-    <p class="lf-count" id="lfCount" aria-live="polite">목록을 불러오는 중이에요.</p>
-    <div class="lf-list" id="lfList"></div>
-    <button type="button" class="lf-more" id="lfMore" hidden>더 보기</button>
-    <noscript><p class="lf-count">이 페이지는 자바스크립트가 켜져 있어야 보여요. 각 시험 페이지의 해설강의 탭에서도 같은 목록을 볼 수 있어요.</p></noscript>
-    <p class="lf-count" id="lfNote">강사를 누르면 그 기관의 회차 해설강의 페이지가 새 탭으로 열려요. 영상은 각 기관 사이트에서 재생돼요.</p>
+    <div id="lfList"></div>
+    <p class="lf-empty" id="lfEmpty" hidden>결과가 없습니다.</p>
+    <button type="button" class="btn lf-more" id="lfMore" hidden>더 보기</button>
+    <noscript><p class="lf-empty">자바스크립트를 켜야 보입니다. 각 시험 페이지의 해설강의 탭에서도 볼 수 있습니다.</p></noscript>
+    <p class="grade-table__src" id="lfSrcNote">출처: 대성마이맥, 이투스 해설강의 페이지</p>
   </main>
 
   <footer class="site-footer">
