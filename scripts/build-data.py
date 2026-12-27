@@ -2071,41 +2071,90 @@ def _lecture_links_for(it: dict) -> list[dict]:
 
 def lecture_tab_html(it: dict) -> tuple[str, str]:
     """상세 페이지 '해설강의' 탭 — (탭 버튼, 본문). 바깥 사이트 링크만(영상·이미지 없음), 새 탭.
-    본문: 기관별 카드. 과목 전용 링크가 있으면 카드 안 위쪽에, 회차 전체 목록은 아래."""
+    본문: 과목별 묶음 → 강사 한 줄(기관·강의 이름). 이 페이지 과목이 맨 위.
+    lib/exam-lectures.js 가 검색창·과목/기관 칩을 켠다(스크립트 없으면 전부 보임).
+    강사 목록이 없는 기관은 '이 회차 해설강의 목록' 링크만."""
     links = _lecture_links_for(it)
     if not links:
         return '', ''
     esc = lambda v: html_escape(str(v), quote=False)
-    by_src: dict = {}
-    for x in links:
-        by_src.setdefault(x['source'], []).append(x)
+    attr = lambda v: html_escape(str(v), quote=True)
     rank = lambda s: _LECTURE_ORDER.index(s) if s in _LECTURE_ORDER else len(_LECTURE_ORDER)
-    subj = esc(it.get('subSubject') or it.get('subject') or '')
-    cards = []
-    for src in sorted(by_src, key=rank):
-        own = [x for x in by_src[src] if x.get('subject')]
-        whole = [x for x in by_src[src] if not x.get('subject')]
-        rows = ''.join(
-            f'<li><a class="lec-link" href="{html_escape(str(x["url"]), quote=True)}" target="_blank" rel="noopener">'
-            f'{esc(x.get("label") or subj + " 해설강의")}<span class="lec-ext" aria-hidden="true">↗</span></a></li>'
-            for x in own)
-        rows += ''.join(
-            f'<li><a class="lec-link lec-link--all" href="{html_escape(str(x["url"]), quote=True)}" target="_blank" rel="noopener">'
-            f'{esc(x.get("label") or "이 회차 해설강의 목록")}<span class="lec-ext" aria-hidden="true">↗</span></a></li>'
-            for x in whole)
-        cards.append(f'<li class="lec-src"><h3 class="lec-src__name">{esc(src)}</h3><ul class="lec-links">{rows}</ul></li>')
+    links = sorted(links, key=lambda x: rank(x['source']))
+    mine = {re.sub(r'\s+', '', x) for x in (it.get('subject'), it.get('subSubject')) if x}
+    groups: dict = {}          # 과목 → [(기관, 주소, 줄)]
+    order: list = []
+    for x in links:
+        for r in x.get('lectures') or []:
+            subj = str(r.get('subject') or '')
+            if not subj or not r.get('teacher'):
+                continue
+            if subj not in groups:
+                groups[subj] = []
+                order.append(subj)
+            groups[subj].append((x['source'], x['url'], r))
+    page_subj = next((g for g in order if g in mine), None)
+    order = sorted(order, key=lambda g: g != page_subj)      # 안정 정렬: 이 페이지 과목만 앞으로
+    sections = []
+    for g in order:
+        rows = []
+        for src, url, r in groups[g]:
+            items = []
+            for t in r.get('items') or []:
+                title, ready = (t[0], t[1]) if isinstance(t, (list, tuple)) else (t, True)
+                items.append(f'<span class="lec-item">{esc(title)}</span>' if ready
+                             else f'<span class="lec-item is-wait">{esc(title)} 준비중</span>')
+            q = ' '.join([r['teacher'], src, g] + [str(t[0] if isinstance(t, (list, tuple)) else t) for t in r.get('items') or []])
+            rows.append(
+                f'<li class="lec-row" data-src="{attr(src)}" data-q="{attr(q)}">'
+                f'<a class="lec-row__a" href="{attr(url)}" target="_blank" rel="noopener">'
+                f'<span class="lec-row__who"><b class="lec-row__name">{esc(r["teacher"])}</b>'
+                f'<span class="lec-row__src">{esc(src)}</span></span>'
+                f'<span class="lec-row__items">{"".join(items)}</span>'
+                f'<span class="lec-ext" aria-hidden="true">↗</span></a></li>')
+        sections.append(
+            f'<section class="lec-group" data-subj="{attr(g)}"{" data-mine" if g == page_subj else ""}>'
+            f'<h3 class="lec-group__name">{esc(g)}<span class="lec-group__n">강사 {len(rows)}명</span></h3>'
+            f'<ul class="lec-rows">{"".join(rows)}</ul></section>')
+    total = sum(len(v) for v in groups.values())
+    srcs_all = [x['source'] for x in links]
+    whole = ''.join(
+        f'<a class="lec-whole" href="{attr(x["url"])}" target="_blank" rel="noopener">{esc(x["source"])}'
+        f'<span class="lec-ext" aria-hidden="true">↗</span></a>' for x in links)
     checked = _LECTURE_META.get('checked')
-    note = ('과목에 따라 강의가 아직 없거나 준비중일 수 있어요. 링크는 해당 사이트로 새 탭에서 열려요.'
-            + (f' 링크 확인 {esc(checked)}' if checked else ''))
-    n = len(by_src)
+    note = ('강사를 누르면 그 기관의 이 회차 해설강의 페이지가 새 탭으로 열려요. 준비중 표시와 강의 목록은 '
+            + (f'{esc(checked)}에 ' if checked else '') + '기관 페이지에서 확인한 내용이에요.')
+    tools = ''
+    if total:
+        chips_s = []
+        if page_subj:
+            chips_s.append(f'<button type="button" class="lec-chip" data-f-subj="{attr(page_subj)}" aria-pressed="true">'
+                           f'{esc(page_subj)}<span>{len(groups[page_subj])}</span></button>')
+        chips_s.append(f'<button type="button" class="lec-chip" data-f-subj="" aria-pressed="{"false" if page_subj else "true"}">'
+                       f'전체 과목<span>{total}</span></button>')
+        src_names = [s_ for s_ in dict.fromkeys(srcs_all) if any(src == s_ for v in groups.values() for src, _, _ in v)]
+        chips_o = ''
+        if len(src_names) > 1:
+            chips_o = ('<div class="lec-chips" role="group" aria-label="기관">'
+                       '<button type="button" class="lec-chip" data-f-src="" aria-pressed="true">전체 기관</button>'
+                       + ''.join(f'<button type="button" class="lec-chip" data-f-src="{attr(n)}" aria-pressed="false">{esc(n)}</button>'
+                                 for n in src_names) + '</div>')
+        tools = ('<div class="lec-tools" hidden>'
+                 '<input type="search" class="lec-q" placeholder="강사·과목·강의 이름으로 찾기" aria-label="해설강의 검색" autocomplete="off" />'
+                 f'<div class="lec-chips" role="group" aria-label="과목">{"".join(chips_s)}</div>{chips_o}</div>')
+    body = (f'{tools}<div class="lec-groups">{"".join(sections)}</div>'
+            '<p class="lec-empty" hidden>찾는 강의가 없어요. 검색어를 바꾸거나 전체 과목을 눌러 보세요.</p>') if total else ''
+    n = len(groups.get(page_subj, [])) if page_subj else total
+    badge = f'<span class="exam-tabs__n">{n}</span>' if n else ''
     tab = (f'<a class="exam-tabs__tab" role="tab" id="examTabLec" href="#lectures" data-exam-tab="lec" aria-selected="false">'
-           f'해설강의<span class="exam-tabs__n">{n}</span></a>')
+           f'해설강의{badge}</a>')
     panel = ('<section class="exam-section lectures" id="lectures" role="tabpanel" aria-labelledby="examTabLec">'
              '<div class="lec-panel card-box">'
              '<header class="lec-head"><h2 class="lec-title">무료 해설강의</h2>'
-             '<p class="lec-sub">입시기관이 무료로 공개한 이 시험의 해설강의예요.</p></header>'
-             f'<ul class="lec-srcs">{"".join(cards)}</ul>'
-             f'<p class="lec-note">{note}</p></div></section>')
+             '<p class="lec-sub">입시기관이 무료로 공개한 이 회차 해설강의예요.</p></header>'
+             f'{body}'
+             f'<p class="lec-more"><span>기관 페이지에서 전체 보기</span>{whole}</p>'
+             f'<p class="lec-note">{note} <a href="lectures.html">다른 시험 해설강의 찾기</a></p></div></section>')
     return tab, panel
 
 

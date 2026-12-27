@@ -1081,20 +1081,47 @@ body[data-exam-tab="lec"] #main > :not(.exam__crumb):not(.exam__top):not(.exam__
   .exam-tabs::-webkit-scrollbar { display: none; }
   .exam-tabs__tab { flex: none; }
 }
-/* 해설강의 탭 — 기관별 카드, 바깥 사이트 링크(새 탭) */
+/* 해설강의 탭 — 과목별 묶음 → 강사 한 줄(기관·강의 이름), 바깥 사이트 링크(새 탭). 칩·검색은 lib/exam-lectures.js */
 .lec-panel { padding: 18px; }
 .lec-title { font-size: 18px; font-weight: var(--h2-weight); letter-spacing: var(--h2-track); color: var(--ink); }
 .lec-sub { margin-top: 2px; font-size: 13.5px; color: var(--ink-4); }
-.lec-srcs { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 10px; }
-.lec-src { min-width: 0; padding: 14px; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--bg); }
-.lec-src__name { font-size: 15px; font-weight: var(--h2-weight); color: var(--ink); }
-.lec-links { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 6px; }
-.lec-link { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 44px; padding: 0 12px;
-  border: 1px solid var(--line); border-radius: var(--r-md); font-size: 14px; font-weight: var(--ui-weight); color: var(--ink); }
-.lec-link:hover { border-color: var(--ink-4); }
-.lec-link--all { color: var(--ink-2); }
+.lec-tools { display: grid; gap: 10px; margin-top: 14px; }
+.lec-tools[hidden] { display: none; }
+.lec-q { width: 100%; min-height: 44px; padding: 0 14px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: var(--bg); color: var(--ink); font: inherit; font-size: 15px; }
+.lec-q:focus { outline: 2px solid var(--ink-4); outline-offset: 1px; }
+.lec-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.lec-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 12px; border: 1px solid var(--line);
+  border-radius: 999px; background: var(--bg); color: var(--ink-2); font: inherit; font-size: 13.5px; font-weight: var(--ui-weight); cursor: pointer; }
+.lec-chip span { color: var(--ink-4); font-size: 12.5px; }
+.lec-chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--on-ink); }
+.lec-chip[aria-pressed="true"] span { color: inherit; opacity: .75; }
+.lec-groups { display: grid; gap: 18px; margin-top: 16px; }
+.lec-group[hidden], .lec-row[hidden], .lec-empty[hidden] { display: none; }
+.lec-group__name { display: flex; align-items: baseline; gap: 8px; font-size: 15px; font-weight: var(--h2-weight); color: var(--ink); }
+.lec-group__n { font-size: 12.5px; font-weight: 400; color: var(--ink-4); }
+.lec-rows { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 8px; }
+.lec-row__a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 10px; align-items: center; min-height: 44px; height: 100%;
+  padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--bg); color: var(--ink); }
+.lec-row__a:hover { border-color: var(--ink-4); }
+.lec-row__who { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+.lec-row__name { font-size: 15px; font-weight: var(--ui-weight-strong); }
+.lec-row__src { font-size: 12.5px; color: var(--ink-4); white-space: nowrap; }
+.lec-row__items { grid-column: 1; display: flex; flex-wrap: wrap; gap: 4px; }
+.lec-item { padding: 1px 7px; border-radius: 6px; background: var(--line-soft); font-size: 12.5px; color: var(--ink-2); }
+.lec-item.is-wait { background: none; border: 1px dashed var(--line); color: var(--ink-4); }
+.lec-row__a .lec-ext { grid-column: 2; grid-row: 1 / span 2; }
 .lec-ext { flex: none; color: var(--ink-4); font-size: 13px; }
+.lec-empty { margin-top: 14px; font-size: 14px; color: var(--ink-3); }
+.lec-more { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 16px; font-size: 13.5px; color: var(--ink-3); }
+.lec-whole { display: inline-flex; align-items: center; gap: 4px; min-height: 36px; padding: 0 10px; border: 1px solid var(--line);
+  border-radius: var(--r-md); color: var(--ink); font-weight: var(--ui-weight); }
 .lec-note { margin-top: 12px; font-size: 12.5px; line-height: 1.6; color: var(--ink-4); }
+.lec-note a { color: var(--ink-2); text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 640px) {
+  .lec-panel { padding: 14px; }
+  .lec-rows { grid-template-columns: minmax(0, 1fr); }
+}
 
 /* 시험지 + 오른쪽 기둥 */
 .exam__grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 20px; align-items: start; }
@@ -1901,3 +1928,14 @@ html:not(.is-ready-motion) .switch__knob, html:not(.is-ready-motion) .switch__kn
 .score-calc__msg { margin: 8px 0 0; font-size: 12.5px; color: var(--t5); }
 .score-calc__src { margin: 8px 0 0; font-size: 12px; color: var(--ink-4); }
 .score-calc__src a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+/* 해설강의 찾기(lectures.html) — 줄 모양은 상세 해설강의 탭(.lec-row)과 같다 */
+.lf-tools { display: grid; gap: 10px; margin-top: 18px; }
+.lf-tools[hidden] { display: none; }
+.lf-selects { display: flex; flex-wrap: wrap; gap: 6px; }
+.lf-selects select { min-height: 40px; padding: 0 10px; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--bg);
+  color: var(--ink); font: inherit; font-size: 14px; }
+.lf-count { margin-top: 14px; font-size: 14px; color: var(--ink-3); }
+.lf-list { display: grid; gap: 22px; margin-top: 12px; }
+.lf-round__name { display: flex; align-items: baseline; gap: 8px; font-size: 16px; font-weight: var(--h2-weight); color: var(--ink); }
+.lf-exam { display: inline-block; margin: 4px 2px 0; font-size: 12.5px; color: var(--ink-3); text-decoration: underline; text-underline-offset: 2px; }
+.lf-more { margin-top: 16px; cursor: pointer; background: var(--bg); font: inherit; }
