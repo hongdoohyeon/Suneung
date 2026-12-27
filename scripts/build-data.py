@@ -2030,16 +2030,20 @@ def credit_note_html(it: dict) -> str:
 
 
 _LECTURE_LINKS: dict | None = None
+_LECTURE_META: dict = {}
+# 기관 순서 — 표에 새 기관(EBSi·메가스터디 등)이 들어오면 여기 순서대로 보인다
+_LECTURE_ORDER = ('EBSi', '메가스터디', '대성마이맥', '이투스')
 
 
-def lecture_links_html(it: dict) -> str:
-    """받기 카드 아래 '무료 해설강의' 한 줄 — data/lecture-links.json(회차 단위, 링크만).
-    수능·모평은 학년 3, 학평은 studentGrade. 표에 없는 회차는 빈 문자열."""
-    global _LECTURE_LINKS
+def _lecture_links_for(it: dict) -> list[dict]:
+    """data/lecture-links.json 에서 이 시험 회차의 해설강의 링크. 수능·모평은 학년 3, 학평은 studentGrade.
+    항목 = {source, url, subject?, sub?, label?} — subject 가 있으면 그 과목 전용(없으면 회차 전체)."""
+    global _LECTURE_LINKS, _LECTURE_META
     if _LECTURE_LINKS is None:
         p = Path(__file__).resolve().parents[1] / 'data' / 'lecture-links.json'
         try:
-            _LECTURE_LINKS = json.loads(p.read_text(encoding='utf-8')).get('rounds', {})
+            raw = json.loads(p.read_text(encoding='utf-8'))
+            _LECTURE_LINKS, _LECTURE_META = raw.get('rounds', {}), raw.get('_meta', {})
         except (OSError, ValueError):
             _LECTURE_LINKS = {}
     tg = it.get('typeGroup')
@@ -2048,19 +2052,61 @@ def lecture_links_html(it: dict) -> str:
     elif tg == 'education' and it.get('studentGrade'):
         grade = it['studentGrade']
     else:
-        return ''
+        return []
     try:
         k = f'{int(it["examYear"])}-{int(it["month"]):02d}-g{int(grade)}'
     except (KeyError, TypeError, ValueError):
-        return ''
-    links = [x for x in _LECTURE_LINKS.get(k, [])
-             if re.match(r'^https://', str(x.get('url') or '')) and x.get('source')]
+        return []
+    out = []
+    for x in _LECTURE_LINKS.get(k, []):
+        if not (x.get('source') and re.match(r'^https://', str(x.get('url') or ''))):
+            continue
+        if x.get('subject') and x['subject'] != it.get('subject'):
+            continue      # 다른 과목 전용 링크는 이 페이지에 안 보임
+        if x.get('sub') and it.get('subSubject') and x['sub'] != it.get('subSubject'):
+            continue
+        out.append(x)
+    return out
+
+
+def lecture_tab_html(it: dict) -> tuple[str, str]:
+    """상세 페이지 '해설강의' 탭 — (탭 버튼, 본문). 바깥 사이트 링크만(영상·이미지 없음), 새 탭.
+    본문: 기관별 카드. 과목 전용 링크가 있으면 카드 안 위쪽에, 회차 전체 목록은 아래."""
+    links = _lecture_links_for(it)
     if not links:
-        return ''
-    a = ' · '.join(
-        f'<a href="{html_escape(str(x["url"]), quote=True)}" target="_blank" rel="noopener">'
-        f'{html_escape(str(x["source"]), quote=False)}</a>' for x in links)
-    return f'<p class="exam__lectures"><span class="exam__lectures-label">무료 해설강의</span> {a}</p>'
+        return '', ''
+    esc = lambda v: html_escape(str(v), quote=False)
+    by_src: dict = {}
+    for x in links:
+        by_src.setdefault(x['source'], []).append(x)
+    rank = lambda s: _LECTURE_ORDER.index(s) if s in _LECTURE_ORDER else len(_LECTURE_ORDER)
+    subj = esc(it.get('subSubject') or it.get('subject') or '')
+    cards = []
+    for src in sorted(by_src, key=rank):
+        own = [x for x in by_src[src] if x.get('subject')]
+        whole = [x for x in by_src[src] if not x.get('subject')]
+        rows = ''.join(
+            f'<li><a class="lec-link" href="{html_escape(str(x["url"]), quote=True)}" target="_blank" rel="noopener">'
+            f'{esc(x.get("label") or subj + " 해설강의")}<span class="lec-ext" aria-hidden="true">↗</span></a></li>'
+            for x in own)
+        rows += ''.join(
+            f'<li><a class="lec-link lec-link--all" href="{html_escape(str(x["url"]), quote=True)}" target="_blank" rel="noopener">'
+            f'{esc(x.get("label") or "이 회차 해설강의 목록")}<span class="lec-ext" aria-hidden="true">↗</span></a></li>'
+            for x in whole)
+        cards.append(f'<li class="lec-src"><h3 class="lec-src__name">{esc(src)}</h3><ul class="lec-links">{rows}</ul></li>')
+    checked = _LECTURE_META.get('checked')
+    note = ('과목에 따라 강의가 아직 없거나 준비중일 수 있어요. 링크는 해당 사이트로 새 탭에서 열려요.'
+            + (f' 링크 확인 {esc(checked)}' if checked else ''))
+    n = len(by_src)
+    tab = (f'<a class="exam-tabs__tab" role="tab" id="examTabLec" href="#lectures" data-exam-tab="lec" aria-selected="false">'
+           f'해설강의<span class="exam-tabs__n">{n}</span></a>')
+    panel = ('<section class="exam-section lectures" id="lectures" role="tabpanel" aria-labelledby="examTabLec">'
+             '<div class="lec-panel card-box">'
+             '<header class="lec-head"><h2 class="lec-title">무료 해설강의</h2>'
+             '<p class="lec-sub">입시기관이 무료로 공개한 이 시험의 해설강의예요.</p></header>'
+             f'<ul class="lec-srcs">{"".join(cards)}</ul>'
+             f'<p class="lec-note">{note}</p></div></section>')
+    return tab, panel
 
 
 def source_note_html(it: dict) -> str:
@@ -3081,7 +3127,7 @@ def build_static_exam_pages(items: list[dict], template_path: Path, out_root: Pa
             'stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>'
             '<span class="btn__label">공유</span></button>')
         btns_html = ''.join(b for b in btns if b) + credit_note_html(it) + ''.join(
-            f'<p class="exam__credit">{html_escape(str(x["note"]), quote=False)}</p>' for x in extras if x.get('note')) + lecture_links_html(it)
+            f'<p class="exam__credit">{html_escape(str(x["note"]), quote=False)}</p>' for x in extras if x.get('note'))
         html = re.sub(
             r'(<div class="exam__actions" id="examActions">)\s*(</div>)',
             lambda m: m.group(1) + btns_html + m.group(2),
@@ -3172,11 +3218,14 @@ def build_static_exam_pages(items: list[dict], template_path: Path, out_root: Pa
         # 2차 탭: 자료 · 등급컷 | 듣기(영어) | 이의신청 및 보도(평가원)
         _obj_tab, _obj = objection_html(it)
         _lis_tab, _lis = listening_tab_html(it)
-        if _obj or _lis:
+        _lec_tab, _lec = lecture_tab_html(it)
+        if _obj or _lis or _lec:
             html = html.replace('<!-- exam-tabs -->',
                 '<div class="exam-tabs" role="tablist" aria-label="보기 전환">'
                 '<a class="exam-tabs__tab" role="tab" id="examTabMain" href="#examMain" data-exam-tab="main" aria-selected="true">자료 · 등급컷</a>'
-                + _lis_tab + _obj_tab + '</div>', 1)
+                + _lis_tab + _lec_tab + _obj_tab + '</div>', 1)
+        if _lec:   # 해설강의 탭 본문 — #main 바로 아래(다른 탭과 같은 자리)
+            html = html.replace('<!-- exam-objections -->', _lec + '\n    <!-- exam-objections -->', 1)
         if _obj:
             html = html.replace('<!-- exam-objections -->', _obj, 1)
         if _lis:
