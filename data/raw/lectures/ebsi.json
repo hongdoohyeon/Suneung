@@ -2538,7 +2538,11 @@
    "teacher": "[연합]이현진",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "이현진",
+    "김진원"
+   ]
   },
   {
    "title": "[2026학년도 고2 10월 학력평가 해설] 수학",
@@ -2550,7 +2554,11 @@
    "teacher": "[연합]김다린",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김다린",
+    "배주영"
+   ]
   },
   {
    "title": "[2026학년도 고2 10월 학력평가 해설] 영어",
@@ -2562,7 +2570,12 @@
    "teacher": "[연합]김보라",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김보라",
+    "박재혁",
+    "박재창"
+   ]
   },
   {
    "title": "[2026학년도 고2 10월 학력평가 해설] 한국사",
@@ -2706,7 +2719,11 @@
    "teacher": "[연합]이현진",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "이현진",
+    "김상태"
+   ]
   },
   {
    "title": "[2026학년도 고2 9월 학력평가 해설] 수학",
@@ -2718,7 +2735,11 @@
    "teacher": "[연합]김다린",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김다린",
+    "배주영"
+   ]
   },
   {
    "title": "[2026학년도 고2 9월 학력평가 해설] 영어",
@@ -2730,7 +2751,12 @@
    "teacher": "[연합]김보라",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김보라",
+    "박재혁",
+    "박재창"
+   ]
   },
   {
    "title": "[2026학년도 고2 9월 학력평가 해설] 한국사",
@@ -2778,7 +2804,11 @@
    "teacher": "[연합]이현진",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "이현진",
+    "김상태"
+   ]
   },
   {
    "title": "[2026학년도 고2 6월 학력평가 해설] 수학",
@@ -2790,7 +2820,11 @@
    "teacher": "[연합]김다린",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김다린",
+    "배주영"
+   ]
   },
   {
    "title": "[2026학년도 고2 6월 학력평가 해설] 영어",
@@ -2802,7 +2836,12 @@
    "teacher": "[연합]김보라",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김보라",
+    "박재혁",
+    "박재창"
+   ]
   },
   {
    "title": "[2026학년도 고2 6월 학력평가 해설] 한국사",
@@ -2850,7 +2889,11 @@
    "teacher": "[연합]윤선영",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "윤선영",
+    "곽동훈"
+   ]
   },
   {
    "title": "[2026학년도 고2 3월 학력평가 해설] 수학",
@@ -2862,7 +2905,11 @@
    "teacher": "[연합]김다린",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김다린",
+    "배주영"
+   ]
   },
   {
    "title": "[2026학년도 고2 3월 학력평가 해설] 영어",
@@ -2874,7 +2921,12 @@
    "teacher": "[연합]김보라",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김보라",
+    "김제희",
+    "박재창"
+   ]
   },
   {
    "title": "[2026학년도 고2 3월 학력평가 해설] 한국사",
@@ -2922,7 +2974,11 @@
    "teacher": "[연합]김민정",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김민정",
+    "곽동훈"
+   ]
   },
   {
    "title": "[2026학년도 고1 10월 학력평가 해설] 수학",
@@ -2934,7 +2990,11 @@
    "teacher": "[연합]김현준",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김현준",
+    "서영란"
+   ]
   },
   {
    "title": "[2026학년도 고1 10월 학력평가 해설] 영어",
@@ -2946,7 +3006,12 @@
    "teacher": "[연합]김현진",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김현진",
+    "김예령",
+    "김희진"
+   ]
   },
   {
    "title": "[2026학년도 고1 10월 학력평가 해설] 한국사",
@@ -2994,7 +3059,11 @@
    "teacher": "[연합]김민정",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김민정",
+    "김진원"
+   ]
   },
   {
    "title": "[2026학년도 고1 9월 학력평가 해설] 수학",
@@ -3006,7 +3075,11 @@
    "teacher": "[연합]김현준",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김현준",
+    "최은진"
+   ]
   },
   {
    "title": "[2026학년도 고1 9월 학력평가 해설] 영어",
@@ -3018,7 +3091,12 @@
    "teacher": "[연합]김현진",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김현진",
+    "김예령",
+    "김희진"
+   ]
   },
   {
    "title": "[2026학년도 고1 9월 학력평가 해설] 한국사",
@@ -3066,7 +3144,11 @@
    "teacher": "[연합]김진원",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김진원",
+    "곽동훈"
+   ]
   },
   {
    "title": "[2026학년도 고1 6월 학력평가 해설] 수학",
@@ -3078,7 +3160,11 @@
    "teacher": "[연합]김현준",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김현준",
+    "서영란"
+   ]
   },
   {
    "title": "[2026학년도 고1 6월 학력평가 해설] 영어",
@@ -3090,7 +3176,12 @@
    "teacher": "[연합]김현진",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김현진",
+    "김예령",
+    "김희진"
+   ]
   },
   {
    "title": "[2026학년도 고1 6월 학력평가 해설] 한국사",
@@ -3138,7 +3229,11 @@
    "teacher": "[연합]이현진",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "이현진",
+    "김상태"
+   ]
   },
   {
    "title": "[2026학년도 고1 3월 학력평가 해설] 수학",
@@ -3150,7 +3245,11 @@
    "teacher": "[연합]김현준",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김현준",
+    "서영란"
+   ]
   },
   {
    "title": "[2026학년도 고1 3월 학력평가 해설] 영어",
@@ -3162,7 +3261,12 @@
    "teacher": "[연합]이자인",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "이자인",
+    "김예령",
+    "김희진"
+   ]
   },
   {
    "title": "[2026학년도 고1 3월 학력평가 해설] 한국사",
@@ -3210,7 +3314,11 @@
    "teacher": "[연합]남궁민",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "남궁민",
+    "김철회"
+   ]
   },
   {
    "title": "[2026학년도 대학수학능력시험 해설] 수학",
@@ -3222,7 +3330,14 @@
    "teacher": "[연합]정유빈",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "정유빈",
+    "이하영",
+    "이국희",
+    "차현우",
+    "안국선"
+   ]
   },
   {
    "title": "[2026학년도 대학수학능력시험 해설] 영어",
@@ -3234,7 +3349,12 @@
    "teacher": "[연합]김용지",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김용지",
+    "김수연",
+    "정승익"
+   ]
   },
   {
    "title": "[2026학년도 대학수학능력시험 해설] 한국사",
@@ -3642,7 +3762,11 @@
    "teacher": "[연합]남궁민",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "남궁민",
+    "김철회"
+   ]
   },
   {
    "title": "[2025학년도 고3 10월 학력평가 해설] 수학",
@@ -3654,7 +3778,13 @@
    "teacher": "[연합]정종영",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "정종영",
+    "정유빈",
+    "남치열",
+    "안국선"
+   ]
   },
   {
    "title": "[2025학년도 고3 10월 학력평가 해설] 영어",
@@ -3666,7 +3796,12 @@
    "teacher": "[연합]김용지",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김용지",
+    "김수연",
+    "정승익"
+   ]
   },
   {
    "title": "[2025학년도 고3 10월 학력평가 해설] 한국사",
@@ -4050,7 +4185,11 @@
    "teacher": "[연합]최서희",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "최서희",
+    "한병훈"
+   ]
   },
   {
    "title": "[2026학년도 고3 9월 모의평가 해설] 수학",
@@ -4062,7 +4201,14 @@
    "teacher": "[연합]정유빈",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "정유빈",
+    "이하영",
+    "이국희",
+    "차현우",
+    "안국선"
+   ]
   },
   {
    "title": "[2026학년도 고3 9월 모의평가 해설] 영어",
@@ -4074,7 +4220,12 @@
    "teacher": "[연합]김용지",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김용지",
+    "정승익",
+    "김수연"
+   ]
   },
   {
    "title": "[2026학년도 고3 9월 모의평가 해설] 한국사",
@@ -4482,7 +4633,11 @@
    "teacher": "[연합]김철회",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김철회",
+    "남궁민"
+   ]
   },
   {
    "title": "[2025학년도 고3 7월 학력평가 해설] 수학",
@@ -4494,7 +4649,14 @@
    "teacher": "[연합]정유빈",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "정유빈",
+    "이하영",
+    "이국희",
+    "남치열",
+    "김창재"
+   ]
   },
   {
    "title": "[2025학년도 고3 7월 학력평가 해설] 영어",
@@ -4506,7 +4668,12 @@
    "teacher": "[연합]김용지",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김용지",
+    "정승익",
+    "김수연"
+   ]
   },
   {
    "title": "[2025학년도 고3 7월 학력평가 해설] 한국사",
@@ -4734,7 +4901,11 @@
    "teacher": "[연합]최서희",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "최서희",
+    "한병훈"
+   ]
   },
   {
    "title": "[2026학년도 고3 6월 모의평가 해설] 수학",
@@ -4746,7 +4917,14 @@
    "teacher": "[연합]정유빈",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "정유빈",
+    "이하영",
+    "이국희",
+    "차현우",
+    "안국선"
+   ]
   },
   {
    "title": "[2026학년도 고3 6월 모의평가 해설] 영어",
@@ -4758,7 +4936,12 @@
    "teacher": "[연합]김용지",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김용지",
+    "정승익",
+    "김수연"
+   ]
   },
   {
    "title": "[2026학년도 고3 6월 모의평가 해설] 한국사",
@@ -5166,7 +5349,11 @@
    "teacher": "[연합]남궁민",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "남궁민",
+    "김철회"
+   ]
   },
   {
    "title": "[2025학년도 고3 5월 학력평가 해설] 수학",
@@ -5178,7 +5365,13 @@
    "teacher": "[연합]심주석",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "심주석",
+    "정유빈",
+    "남치열",
+    "김창재"
+   ]
   },
   {
    "title": "[2025학년도 고3 5월 학력평가 해설] 영어",
@@ -5190,7 +5383,12 @@
    "teacher": "[연합]김용지",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김용지",
+    "정승익",
+    "김수연"
+   ]
   },
   {
    "title": "[2025학년도 고3 5월 학력평가 해설] 한국사",
@@ -5418,7 +5616,11 @@
    "teacher": "[연합]남궁민",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "남궁민",
+    "김철회"
+   ]
   },
   {
    "title": "[2025학년도 고3 3월 학력평가 해설] 수학",
@@ -5430,7 +5632,14 @@
    "teacher": "[연합]이하영",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "이하영",
+    "정종영",
+    "정유빈",
+    "남치열",
+    "안국선"
+   ]
   },
   {
    "title": "[2025학년도 고3 3월 학력평가 해설] 영어",
@@ -5442,7 +5651,12 @@
    "teacher": "[연합]김용지",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김용지",
+    "정승익",
+    "김수연"
+   ]
   },
   {
    "title": "[2025학년도 고3 3월 학력평가 해설] 한국사",
@@ -5622,7 +5836,11 @@
    "teacher": "[연합]이현진",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "이현진",
+    "김상태"
+   ]
   },
   {
    "title": "[2025학년도 고2 10월 학력평가 해설] 수학",
@@ -5646,7 +5864,12 @@
    "teacher": "[연합]김보라",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김보라",
+    "이자인",
+    "김예령"
+   ]
   },
   {
    "title": "[2025학년도 고2 10월 학력평가 해설] 한국사",
@@ -5982,7 +6205,11 @@
    "teacher": "[연합]이현진",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "이현진",
+    "김상태"
+   ]
   },
   {
    "title": "[2025학년도 고2 9월 학력평가 해설] 수학",
@@ -5994,7 +6221,11 @@
    "teacher": "[연합]김지송",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김지송",
+    "최경훈"
+   ]
   },
   {
    "title": "[2025학년도 고2 9월 학력평가 해설] 영어",
@@ -6006,7 +6237,12 @@
    "teacher": "[연합]김보라",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김보라",
+    "김예령",
+    "이상미"
+   ]
   },
   {
    "title": "[2025학년도 고2 9월 학력평가 해설] 한국사",
@@ -6186,7 +6422,11 @@
    "teacher": "[연합]이현진",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "이현진",
+    "김상태"
+   ]
   },
   {
    "title": "[2025학년도 고2 6월 학력평가 해설] 수학",
@@ -6198,7 +6438,11 @@
    "teacher": "[연합]김지송",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김지송",
+    "최경훈"
+   ]
   },
   {
    "title": "[2025학년도 고2 6월 학력평가 해설] 영어",
@@ -6210,7 +6454,12 @@
    "teacher": "[연합]김제희",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김제희",
+    "김희진",
+    "이상미"
+   ]
   },
   {
    "title": "[2025학년도 고2 6월 학력평가 해설] 한국사",
@@ -6390,7 +6639,11 @@
    "teacher": "[연합]김상태",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김상태",
+    "김민정"
+   ]
   },
   {
    "title": "[2025학년도 고2 3월 학력평가 해설] 수학",
@@ -6402,7 +6655,11 @@
    "teacher": "[연합]김지송",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김지송",
+    "최경훈"
+   ]
   },
   {
    "title": "[2025학년도 고2 3월 학력평가 해설] 영어",
@@ -6414,7 +6671,12 @@
    "teacher": "[연합]김제희",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김제희",
+    "김희진",
+    "이상미"
+   ]
   },
   {
    "title": "[2025학년도 고2 3월 학력평가 해설] 한국사",
@@ -6594,7 +6856,11 @@
    "teacher": "[연합]김민정",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김민정",
+    "김진원"
+   ]
   },
   {
    "title": "[2025학년도 고1 10월 학력평가 해설] 수학",
@@ -6606,7 +6872,11 @@
    "teacher": "[연합]김다린",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김다린",
+    "배주영"
+   ]
   },
   {
    "title": "[2025학년도 고1 10월 학력평가 해설] 영어",
@@ -6618,7 +6888,12 @@
    "teacher": "[연합]김제희",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김제희",
+    "박재창",
+    "김희진"
+   ]
   },
   {
    "title": "[2025학년도 고1 10월 학력평가 해설] 한국사",
@@ -6666,7 +6941,11 @@
    "teacher": "[연합]김철회",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김철회",
+    "남궁민"
+   ]
   },
   {
    "title": "[2025학년도 고1 9월 학력평가 해설] 수학",
@@ -6678,7 +6957,11 @@
    "teacher": "[연합]김다린",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김다린",
+    "배주영"
+   ]
   },
   {
    "title": "[2025학년도 고1 9월 학력평가 해설] 영어",
@@ -6690,7 +6973,12 @@
    "teacher": "[연합]김제희",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김제희",
+    "이자인",
+    "김희진"
+   ]
   },
   {
    "title": "[2025학년도 고1 9월 학력평가 해설] 한국사",
@@ -6738,7 +7026,11 @@
    "teacher": "[연합]김철회",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김철회",
+    "남궁민"
+   ]
   },
   {
    "title": "[2025학년도 고1 6월 학력평가 해설] 수학",
@@ -6750,7 +7042,11 @@
    "teacher": "[연합]김다린",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김다린",
+    "배주영"
+   ]
   },
   {
    "title": "[2025학년도 고1 6월 학력평가 해설] 영어",
@@ -6762,7 +7058,12 @@
    "teacher": "[연합]이자인",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "이자인",
+    "김예령",
+    "김보라"
+   ]
   },
   {
    "title": "[2025학년도 고1 6월 학력평가 해설] 한국사",
@@ -6822,7 +7123,11 @@
    "teacher": "[연합]김다린",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김다린",
+    "배주영"
+   ]
   },
   {
    "title": "[2025학년도 고1 3월 학력평가 해설] 영어",
@@ -6834,7 +7139,12 @@
    "teacher": "[연합]이자인",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "이자인",
+    "김예령",
+    "김보라"
+   ]
   },
   {
    "title": "[2025학년도 고1 3월 학력평가 해설] 한국사",
@@ -6882,7 +7192,11 @@
    "teacher": "[연합]남궁민",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "남궁민",
+    "김철회"
+   ]
   },
   {
    "title": "[2024학년도 고3 10월 학력평가 해설] 수학",
@@ -6894,7 +7208,14 @@
    "teacher": "[연합]이하영",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "이하영",
+    "정종영",
+    "정유빈",
+    "남치열",
+    "안국선"
+   ]
   },
   {
    "title": "[2024학년도 고3 10월 학력평가 해설] 영어",
@@ -6906,7 +7227,12 @@
    "teacher": "[연합]김용지",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김용지",
+    "정승익",
+    "김보라"
+   ]
   },
   {
    "title": "[2024학년도 고3 10월 학력평가 해설] 한국사",
@@ -7290,7 +7616,11 @@
    "teacher": "[연합]남궁민",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "남궁민",
+    "김철회"
+   ]
   },
   {
    "title": "[2025학년도 대학수학능력시험 해설] 수학",
@@ -7302,7 +7632,14 @@
    "teacher": "[연합]정유빈",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "정유빈",
+    "이하영",
+    "이국희",
+    "김소연",
+    "안국선"
+   ]
   },
   {
    "title": "[2025학년도 대학수학능력시험 해설] 영어",
@@ -7314,7 +7651,12 @@
    "teacher": "[연합]김용지",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김용지",
+    "정승익",
+    "김보라"
+   ]
   },
   {
    "title": "[2025학년도 대학수학능력시험 해설] 한국사",
@@ -7722,7 +8064,11 @@
    "teacher": "[연합]남궁민",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "남궁민",
+    "한병훈"
+   ]
   },
   {
    "title": "[2025학년도 고3 9월 모의평가 해설] 수학",
@@ -7734,7 +8080,14 @@
    "teacher": "[연합]정유빈",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "정유빈",
+    "정종영",
+    "이국희",
+    "김민재",
+    "안국선"
+   ]
   },
   {
    "title": "[2025학년도 고3 9월 모의평가 해설] 영어",
@@ -7746,7 +8099,12 @@
    "teacher": "[연합]김용지",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김용지",
+    "정승익",
+    "김보라"
+   ]
   },
   {
    "title": "[2025학년도 고3 9월 모의평가 해설] 한국사",
@@ -8154,7 +8512,11 @@
    "teacher": "[연합]최서희",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "최서희",
+    "김철회"
+   ]
   },
   {
    "title": "[2024학년도 고3 7월 학력평가 해설] 수학",
@@ -8166,7 +8528,13 @@
    "teacher": "[연합]정종영",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "정종영",
+    "정유빈",
+    "남치열",
+    "안국선"
+   ]
   },
   {
    "title": "[2024학년도 고3 7월 학력평가 해설] 영어",
@@ -8178,7 +8546,12 @@
    "teacher": "[연합]김용지",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김용지",
+    "정승익",
+    "김보라"
+   ]
   },
   {
    "title": "[2024학년도 고3 7월 학력평가 해설] 한국사",
@@ -8406,7 +8779,11 @@
    "teacher": "[연합]남궁민",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "남궁민",
+    "김철회"
+   ]
   },
   {
    "title": "[2023학년도 고3 3월 학력평가 해설] 수학",
@@ -8418,7 +8795,14 @@
    "teacher": "[연합]이하영",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "이하영",
+    "정종영",
+    "정유빈",
+    "김민재",
+    "김소연"
+   ]
   },
   {
    "title": "[2023학년도 고3 3월 학력평가 해설] 영어",
@@ -8430,7 +8814,13 @@
    "teacher": "[연합]정승익",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "정승익",
+    "고연승",
+    "박재형",
+    "레이나"
+   ]
   },
   {
    "title": "[2023학년도 고3 3월 학력평가 해설] 한국사",
@@ -8610,7 +9000,11 @@
    "teacher": "[연합]최서희",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "최서희",
+    "명지희"
+   ]
   },
   {
    "title": "[2023학년도 고3 4월 학력평가 해설] 수학",
@@ -8622,7 +9016,13 @@
    "teacher": "[연합]서지나",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "서지나",
+    "최은진",
+    "김민재",
+    "안국선"
+   ]
   },
   {
    "title": "[2023학년도 고3 4월 학력평가 해설] 영어",
@@ -8634,7 +9034,12 @@
    "teacher": "[연합]정승익",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "정승익",
+    "고연승",
+    "레이나"
+   ]
   },
   {
    "title": "[2023학년도 고3 4월 학력평가 해설] 한국사",
@@ -8670,7 +9075,11 @@
    "teacher": "[연합]박봄",
    "lectures": "2/2",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "박봄",
+    "박민아"
+   ]
   },
   {
    "title": "[2023학년도 고3 4월 학력평가 해설] 정치와 법",
@@ -8862,7 +9271,11 @@
    "teacher": "[연합]남궁민",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "남궁민",
+    "김철회"
+   ]
   },
   {
    "title": "[2024학년도 고3 6월 모의평가 해설] 수학",
@@ -8874,7 +9287,14 @@
    "teacher": "[연합]정종영",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "정종영",
+    "심주석",
+    "정유빈",
+    "김민재",
+    "안국선"
+   ]
   },
   {
    "title": "[2024학년도 고3 6월 모의평가 해설] 영어",
@@ -8886,7 +9306,12 @@
    "teacher": "[연합]정승익",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "정승익",
+    "고연승",
+    "레이나"
+   ]
   },
   {
    "title": "[2024학년도 고3 6월 모의평가 해설] 한국사",
@@ -9294,7 +9719,11 @@
    "teacher": "[연합]최서희",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "최서희",
+    "명지희"
+   ]
   },
   {
    "title": "[2023학년도 고3 7월 학력평가 해설] 수학",
@@ -9306,7 +9735,14 @@
    "teacher": "[연합]최은진",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "최은진",
+    "이하영",
+    "이국희",
+    "남치열",
+    "김창재"
+   ]
   },
   {
    "title": "[2023학년도 고3 7월 학력평가 해설] 영어",
@@ -9318,7 +9754,12 @@
    "teacher": "[연합]정승익",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "정승익",
+    "고연승",
+    "레이나"
+   ]
   },
   {
    "title": "[2023학년도 고3 7월 학력평가 해설] 한국사",
@@ -9546,7 +9987,11 @@
    "teacher": "[연합]남궁민",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "남궁민",
+    "최서희"
+   ]
   },
   {
    "title": "[2024학년도 고3 9월 모의평가 해설] 수학",
@@ -9558,7 +10003,14 @@
    "teacher": "[연합]정종영",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "정종영",
+    "이하영",
+    "이국희",
+    "김민재",
+    "안국선"
+   ]
   },
   {
    "title": "[2024학년도 고3 9월 모의평가 해설] 영어",
@@ -9570,7 +10022,12 @@
    "teacher": "[연합]정승익",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "정승익",
+    "고연승",
+    "레이나"
+   ]
   },
   {
    "title": "[2024학년도 고3 9월 모의평가 해설] 한국사",
@@ -9978,7 +10435,11 @@
    "teacher": "[연합]남궁민",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "남궁민",
+    "김철회"
+   ]
   },
   {
    "title": "[2023학년도 고3 10월 학력평가 해설] 수학",
@@ -9990,7 +10451,13 @@
    "teacher": "[연합]정종영",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "정종영",
+    "심주석",
+    "김민재",
+    "안국선"
+   ]
   },
   {
    "title": "[2023학년도 고3 10월 학력평가 해설] 영어",
@@ -10002,7 +10469,13 @@
    "teacher": "[연합]정승익",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "정승익",
+    "고연승",
+    "김선구",
+    "레이나"
+   ]
   },
   {
    "title": "[2023학년도 고3 10월 학력평가 해설] 한국사",
@@ -10386,7 +10859,11 @@
    "teacher": "[연합]남궁민",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "남궁민",
+    "김철회"
+   ]
   },
   {
    "title": "[2024학년도 고3 대학수학능력시험 해설] 수학",
@@ -10398,7 +10875,14 @@
    "teacher": "[연합]이국희",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "이국희",
+    "이하영",
+    "정유빈",
+    "김창재",
+    "안국선"
+   ]
   },
   {
    "title": "[2024학년도 고3 대학수학능력시험 해설] 영어",
@@ -10410,7 +10894,12 @@
    "teacher": "[연합]정승익",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "정승익",
+    "고연승",
+    "레이나"
+   ]
   },
   {
    "title": "[2024학년도 고3 대학수학능력시험 해설] 한국사",
@@ -10818,7 +11307,11 @@
    "teacher": "[연합]남궁민",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "남궁민",
+    "김철회"
+   ]
   },
   {
    "title": "[2024학년도 고3 3월 학력평가 해설] 수학",
@@ -10830,7 +11323,14 @@
    "teacher": "[연합]이하영",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "이하영",
+    "정종영",
+    "정유빈",
+    "남치열",
+    "안국선"
+   ]
   },
   {
    "title": "[2024학년도 고3 3월 학력평가 해설] 영어",
@@ -10842,7 +11342,12 @@
    "teacher": "[연합]김용지",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김용지",
+    "정승익",
+    "고연승"
+   ]
   },
   {
    "title": "[2024학년도 고3 3월 학력평가 해설] 한국사",
@@ -11022,7 +11527,11 @@
    "teacher": "[연합]최서희",
    "lectures": "6/6",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "최서희",
+    "한병훈"
+   ]
   },
   {
    "title": "[2024학년도 고3 5월 학력평가 해설] 수학",
@@ -11034,7 +11543,13 @@
    "teacher": "[연합]최은진",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "최은진",
+    "정유빈",
+    "남치열",
+    "김창재"
+   ]
   },
   {
    "title": "[2024학년도 고3 5월 학력평가 해설] 영어",
@@ -11046,7 +11561,12 @@
    "teacher": "[연합]정승익",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "정승익",
+    "김보라",
+    "김용지"
+   ]
   },
   {
    "title": "[2024학년도 고3 5월 학력평가 해설] 한국사",
@@ -11290,7 +11810,14 @@
    "teacher": "[연합]최은진",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "최은진",
+    "정종영",
+    "정유빈",
+    "김소연",
+    "안국선"
+   ]
   },
   {
    "title": "[2025학년도 고3 6월 모의평가 해설] 영어",
@@ -11302,7 +11829,12 @@
    "teacher": "[연합]김용지",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김용지",
+    "정승익",
+    "김보라"
+   ]
   },
   {
    "title": "[2025학년도 고3 6월 모의평가 해설] 한국사",
@@ -11710,7 +12242,11 @@
    "teacher": "[연합]명지희",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "명지희",
+    "김상태"
+   ]
   },
   {
    "title": "[2024학년도 고2 10월 학력평가 해설] 수학",
@@ -11722,7 +12258,11 @@
    "teacher": "[연합]서영란",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "서영란",
+    "김현준"
+   ]
   },
   {
    "title": "[2024학년도 고2 10월 학력평가 해설] 영어",
@@ -11734,7 +12274,12 @@
    "teacher": "[연합]김제희",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김제희",
+    "김희진",
+    "김수연"
+   ]
   },
   {
    "title": "[2024학년도 고2 10월 학력평가 해설] 한국사",
@@ -12070,7 +12615,11 @@
    "teacher": "[연합]명지희",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "명지희",
+    "김상태"
+   ]
   },
   {
    "title": "[2024학년도 고2 9월 학력평가 해설] 수학",
@@ -12082,7 +12631,11 @@
    "teacher": "[연합]서영란",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "서영란",
+    "김현준"
+   ]
   },
   {
    "title": "[2024학년도 고2 9월 학력평가 해설] 영어",
@@ -12094,7 +12647,12 @@
    "teacher": "[연합]김제희",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김제희",
+    "김희진",
+    "김수연"
+   ]
   },
   {
    "title": "[2024학년도 고2 9월 학력평가 해설] 한국사",
@@ -12274,7 +12832,11 @@
    "teacher": "[연합]명지희",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "명지희",
+    "장재혁"
+   ]
   },
   {
    "title": "[2024학년도 고2 6월 학력평가 해설] 수학",
@@ -12286,7 +12848,11 @@
    "teacher": "[연합]서영란",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "서영란",
+    "김현준"
+   ]
   },
   {
    "title": "[2024학년도 고2 6월 학력평가 해설] 영어",
@@ -12298,7 +12864,12 @@
    "teacher": "[연합]김제희",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김제희",
+    "이상미",
+    "김수연"
+   ]
   },
   {
    "title": "[2024학년도 고2 6월 학력평가 해설] 한국사",
@@ -12478,7 +13049,11 @@
    "teacher": "[연합]이현진",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "이현진",
+    "이하늘"
+   ]
   },
   {
    "title": "[2024학년도 고2 3월 학력평가 해설] 수학",
@@ -12490,7 +13065,11 @@
    "teacher": "[연합]이민지",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "이민지",
+    "김현준"
+   ]
   },
   {
    "title": "[2024학년도 고2 3월 학력평가 해설] 영어",
@@ -12502,7 +13081,12 @@
    "teacher": "[연합]김보라",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김보라",
+    "원정의",
+    "김수연"
+   ]
   },
   {
    "title": "[2024학년도 고2 3월 학력평가 해설] 한국사",
@@ -12682,7 +13266,11 @@
    "teacher": "[연합]한병훈",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "한병훈",
+    "최서희"
+   ]
   },
   {
    "title": "[2023학년도 고2 11월 학력평가 해설] 수학",
@@ -12694,7 +13282,11 @@
    "teacher": "[연합]서영란",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "서영란",
+    "이국희"
+   ]
   },
   {
    "title": "[2023학년도 고2 11월 학력평가 해설] 영어",
@@ -12706,7 +13298,12 @@
    "teacher": "[연합]김보라",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김보라",
+    "조명훈",
+    "김수연"
+   ]
   },
   {
    "title": "[2023학년도 고2 11월 학력평가 해설] 한국사",
@@ -13042,7 +13639,11 @@
    "teacher": "[연합]장재혁",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "장재혁",
+    "명지희"
+   ]
   },
   {
    "title": "[2023학년도 고2 9월 학력평가 해설] 수학",
@@ -13054,7 +13655,11 @@
    "teacher": "[연합]서영란",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "서영란",
+    "최은진"
+   ]
   },
   {
    "title": "[2023학년도 고2 9월 학력평가 해설] 영어",
@@ -13066,7 +13671,12 @@
    "teacher": "[연합]김용지",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김용지",
+    "조명훈",
+    "이상미"
+   ]
   },
   {
    "title": "[2023학년도 고2 9월 학력평가 해설] 한국사",
@@ -13246,7 +13856,11 @@
    "teacher": "[연합]명지희",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "명지희",
+    "장동준"
+   ]
   },
   {
    "title": "[2023학년도 고2 6월 학력평가 해설] 수학",
@@ -13258,7 +13872,11 @@
    "teacher": "[연합]서영란",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "서영란",
+    "최은진"
+   ]
   },
   {
    "title": "[2023학년도 고2 6월 학력평가 해설] 영어",
@@ -13270,7 +13888,12 @@
    "teacher": "[연합]조명훈",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "조명훈",
+    "김수연",
+    "레이나"
+   ]
   },
   {
    "title": "[2023학년도 고2 6월 학력평가 해설] 한국사",
@@ -13450,7 +14073,11 @@
    "teacher": "[연합]명지희",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "명지희",
+    "장동준"
+   ]
   },
   {
    "title": "[2023학년도 고2 3월 학력평가 해설] 수학",
@@ -13462,7 +14089,11 @@
    "teacher": "[연합]서영란",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "서영란",
+    "최은진"
+   ]
   },
   {
    "title": "[2023학년도 고2 3월 학력평가 해설] 영어",
@@ -13474,7 +14105,12 @@
    "teacher": "[연합]조명훈",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "조명훈",
+    "김수연",
+    "김보라"
+   ]
   },
   {
    "title": "[2023학년도 고2 3월 학력평가 해설] 한국사",
@@ -13654,7 +14290,11 @@
    "teacher": "[연합]곽동훈",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "곽동훈",
+    "김상태"
+   ]
   },
   {
    "title": "[2024학년도 고1 10월 학력평가 해설] 수학",
@@ -13666,7 +14306,11 @@
    "teacher": "[연합]김지송",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김지송",
+    "최경훈"
+   ]
   },
   {
    "title": "[2024학년도 고1 10월 학력평가 해설] 영어",
@@ -13678,7 +14322,12 @@
    "teacher": "[연합]김예령",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김예령",
+    "박재혁",
+    "이자인"
+   ]
   },
   {
    "title": "[2024학년도 고1 10월 학력평가 해설] 한국사",
@@ -13726,7 +14375,11 @@
    "teacher": "[연합]이현진",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "이현진",
+    "김진원"
+   ]
   },
   {
    "title": "[2024학년도 고1 9월 학력평가 해설] 수학",
@@ -13738,7 +14391,11 @@
    "teacher": "[연합]김지송",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김지송",
+    "최경훈"
+   ]
   },
   {
    "title": "[2024학년도 고1 9월 학력평가 해설] 영어",
@@ -13750,7 +14407,12 @@
    "teacher": "[연합]김예령",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김예령",
+    "박재혁",
+    "이자인"
+   ]
   },
   {
    "title": "[2024학년도 고1 9월 학력평가 해설] 한국사",
@@ -13798,7 +14460,11 @@
    "teacher": "[연합]김상태",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김상태",
+    "김진원"
+   ]
   },
   {
    "title": "[2024학년도 고1 6월 학력평가 해설] 수학",
@@ -13810,7 +14476,11 @@
    "teacher": "[연합]김지송",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김지송",
+    "최경훈"
+   ]
   },
   {
    "title": "[2024학년도 고1 6월 학력평가 해설] 영어",
@@ -13822,7 +14492,12 @@
    "teacher": "[연합]김지우",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김지우",
+    "박재혁",
+    "이자인"
+   ]
   },
   {
    "title": "[2024학년도 고1 6월 학력평가 해설] 한국사",
@@ -13870,7 +14545,11 @@
    "teacher": "[연합]김상태",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김상태",
+    "김진원"
+   ]
   },
   {
    "title": "[2024학년도 고1 3월 학력평가 해설] 수학",
@@ -13882,7 +14561,11 @@
    "teacher": "[연합]최경훈",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "최경훈",
+    "김지송"
+   ]
   },
   {
    "title": "[2024학년도 고1 3월 학력평가 해설] 영어",
@@ -13894,7 +14577,12 @@
    "teacher": "[연합]김지우",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김지우",
+    "박재혁",
+    "이상미"
+   ]
   },
   {
    "title": "[2024학년도 고1 3월 학력평가 해설] 한국사",
@@ -13942,7 +14630,11 @@
    "teacher": "[연합]명지희",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "명지희",
+    "장동준"
+   ]
   },
   {
    "title": "[2023학년도 고1 11월 학력평가 해설] 수학",
@@ -13954,7 +14646,11 @@
    "teacher": "[연합]김현준",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김현준",
+    "이민지"
+   ]
   },
   {
    "title": "[2023학년도 고1 11월 학력평가 해설] 영어",
@@ -13966,7 +14662,12 @@
    "teacher": "[연합]김보라",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김보라",
+    "김용지",
+    "이상미"
+   ]
   },
   {
    "title": "[2023학년도 고1 11월 학력평가 해설] 한국사",
@@ -14014,7 +14715,11 @@
    "teacher": "[연합]한병훈",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "한병훈",
+    "장동준"
+   ]
   },
   {
    "title": "[2023학년도 고1 9월 학력평가 해설] 수학",
@@ -14038,7 +14743,12 @@
    "teacher": "[연합]김지우",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김지우",
+    "김수연",
+    "김보라"
+   ]
   },
   {
    "title": "[2023학년도 고1 9월 학력평가 해설] 한국사",
@@ -14086,7 +14796,11 @@
    "teacher": "[연합]한병훈",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "한병훈",
+    "최서희"
+   ]
   },
   {
    "title": "[2023학년도 고1 6월 학력평가 해설] 수학",
@@ -14098,7 +14812,11 @@
    "teacher": "[연합]이민지",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "이민지",
+    "김현준"
+   ]
   },
   {
    "title": "[2023학년도 고1 6월 학력평가 해설] 영어",
@@ -14110,7 +14828,12 @@
    "teacher": "[연합]김지우",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김지우",
+    "김용지",
+    "이상미"
+   ]
   },
   {
    "title": "[2023학년도 고1 6월 학력평가 해설] 한국사",
@@ -14158,7 +14881,11 @@
    "teacher": "[연합]한병훈",
    "lectures": "4/4",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "한병훈",
+    "최서희"
+   ]
   },
   {
    "title": "[2023학년도 고1 3월 학력평가 해설] 수학",
@@ -14170,7 +14897,11 @@
    "teacher": "[연합]김현준",
    "lectures": "3/3",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김현준",
+    "이민지"
+   ]
   },
   {
    "title": "[2023학년도 고1 3월 학력평가 해설] 영어",
@@ -14182,7 +14913,12 @@
    "teacher": "[연합]김지우",
    "lectures": "5/5",
    "status": "제작완료",
-   "found_on": "series"
+   "found_on": "series",
+   "teachers": [
+    "김지우",
+    "김용지",
+    "이상미"
+   ]
   },
   {
    "title": "[2023학년도 고1 3월 학력평가 해설] 한국사",
@@ -14216,6 +14952,449 @@
    "held": "2023-03",
    "subject": "통합과학",
    "teacher": "김청해",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 국어",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000619",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "국어",
+   "teacher": "[연합]남궁민",
+   "lectures": "6/6",
+   "status": "제작완료",
+   "found_on": "series",
+   "teachers": [
+    "남궁민",
+    "김철회"
+   ]
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 수학",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000620",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "수학",
+   "teacher": "[연합]정종영",
+   "lectures": "5/5",
+   "status": "제작완료",
+   "found_on": "series",
+   "teachers": [
+    "정종영",
+    "심주석",
+    "남치열",
+    "정유빈",
+    "김소연"
+   ]
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 영어",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000621",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "영어",
+   "teacher": "[연합]조명훈",
+   "lectures": "5/5",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 한국사",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000622",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "한국사",
+   "teacher": "최태성",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 생활과 윤리",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000623",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "생활과 윤리",
+   "teacher": "강승희",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 사회·문화",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000624",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "사회·문화",
+   "teacher": "박봄",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 정치와 법",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000625",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "정치와 법",
+   "teacher": "박민아",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 윤리와 사상",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000626",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "윤리와 사상",
+   "teacher": "한보라",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 한국지리",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000627",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "한국지리",
+   "teacher": "이진웅",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 세계지리",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000628",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "세계지리",
+   "teacher": "이다은",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 동아시아사",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000629",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "동아시아사",
+   "teacher": "정선아",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 세계사",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000630",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "세계사",
+   "teacher": "류성완",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 경제",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000631",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "경제",
+   "teacher": "문병일",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 물리학Ⅰ",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000632",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "물리학Ⅰ",
+   "teacher": "장동호",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 물리학Ⅱ",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000633",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "물리학Ⅱ",
+   "teacher": "장인수",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 화학Ⅰ",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000634",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "화학Ⅰ",
+   "teacher": "박주원",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 화학Ⅱ",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000635",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "화학Ⅱ",
+   "teacher": "손은정",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 생명과학Ⅰ",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000636",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "생명과학Ⅰ",
+   "teacher": "박소현",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 생명과학Ⅱ",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000637",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "생명과학Ⅱ",
+   "teacher": "이주연",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 지구과학Ⅰ",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000638",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "지구과학Ⅰ",
+   "teacher": "정영일",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 지구과학Ⅱ",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000639",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "지구과학Ⅱ",
+   "teacher": "한성헌",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 성공적인 직업생활",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000640",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "성공적인 직업생활",
+   "teacher": "고종남",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 농업기초기술",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000641",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "농업기초기술",
+   "teacher": "공현조",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 공업일반",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000642",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "공업일반",
+   "teacher": "최혜진",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 상업경제",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000643",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "상업경제",
+   "teacher": "강은정",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 수산해운산업기초",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000644",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "수산해운산업기초",
+   "teacher": "류대성",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 인간발달",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000645",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "인간발달",
+   "teacher": "류계라",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 독일어Ⅰ",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000646",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "독일어Ⅰ",
+   "teacher": "김은경",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 프랑스어Ⅰ",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000647",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "프랑스어Ⅰ",
+   "teacher": "한성진",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 스페인어Ⅰ",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000648",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "스페인어Ⅰ",
+   "teacher": "유수진",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 중국어Ⅰ",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000649",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "중국어Ⅰ",
+   "teacher": "이승해",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 일본어Ⅰ",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000650",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "일본어Ⅰ",
+   "teacher": "권혜영",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 러시아어Ⅰ",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000651",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "러시아어Ⅰ",
+   "teacher": "박소윤",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 아랍어Ⅰ",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000652",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "아랍어Ⅰ",
+   "teacher": "이인섭",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 베트남어Ⅰ",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000653",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "베트남어Ⅰ",
+   "teacher": "이강우",
+   "lectures": "1/1",
+   "status": "제작완료",
+   "found_on": "series"
+  },
+  {
+   "title": "[2023학년도 고3 대학수학능력시험 해설] 한문Ⅰ",
+   "course_url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000654",
+   "grade": 3,
+   "exam_label": "2023학년도 대학수학능력시험",
+   "held": "2022-11",
+   "subject": "한문Ⅰ",
+   "teacher": "김재호",
    "lectures": "1/1",
    "status": "제작완료",
    "found_on": "series"

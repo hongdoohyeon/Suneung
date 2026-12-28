@@ -2032,7 +2032,7 @@ def credit_note_html(it: dict) -> str:
 _LECTURE_LINKS: dict | None = None
 _LECTURE_META: dict = {}
 # 기관 순서 — 표에 새 기관(EBSi·메가스터디 등)이 들어오면 여기 순서대로 보인다
-_LECTURE_ORDER = ('EBSi', '메가스터디', '대성마이맥', '이투스')
+_LECTURE_ORDER = ('EBSi', '메가스터디', '대성마이맥', '이투스', '메가스터디 유튜브', '대성마이맥 유튜브', '이투스 유튜브', '종로학원 유튜브')
 
 
 def _lecture_links_for(it: dict) -> list[dict]:
@@ -2086,6 +2086,8 @@ def lecture_tab_html(it: dict) -> tuple[str, str]:
         for r in x.get('lectures') or []:
             if r.get('subject') and r.get('teacher'):
                 groups.setdefault(str(r['subject']), []).append((x['source'], x['url'], r))
+    # 기관 거르기 버튼: 유튜브 공식 채널들은 '유튜브' 하나로 묶는다(칸에는 채널 이름)
+    seg_of = lambda src: '유튜브' if src.endswith(' 유튜브') else src
     order = list(groups)
     page_subj = next((g for g in order if re.sub(r'\s+', '', g) in mine), None)
     order = sorted(order, key=lambda g: g != page_subj)      # 안정 정렬: 이 페이지 과목만 앞으로
@@ -2098,7 +2100,7 @@ def lecture_tab_html(it: dict) -> tuple[str, str]:
             if not items:
                 continue
             row_url = r.get('url') if re.match(r'^https://', str(r.get('url') or '')) else url
-            trs.append(f'<tr data-subj="{attr(g)}" data-src="{attr(src)}"><td class="lec-c-subj">{esc(g)}</td>'
+            trs.append(f'<tr data-subj="{attr(g)}" data-src="{attr(seg_of(src))}"><td class="lec-c-subj">{esc(g)}</td>'
                        f'<td><a href="{attr(row_url)}" target="_blank" rel="noopener">{esc(r["teacher"])}</a></td>'
                        f'<td class="is-muted">{esc(src)}</td><td>{", ".join(items)}</td></tr>')
     srcs = ', '.join(f'<a href="{attr(x["url"])}" target="_blank" rel="noopener">{esc(x["source"])}</a>' for x in links)
@@ -2106,7 +2108,8 @@ def lecture_tab_html(it: dict) -> tuple[str, str]:
     # 해설강의 페이지로 — 이 과목으로 걸러서 연다
     more = 'lectures.html' + (f'?subj={quote(page_subj)}' if page_subj else '')
     more_label = f'다른 시험 {page_subj} 해설강의' if page_subj else '다른 시험 해설강의'
-    src_line = (f'<p class="grade-table__src">출처: {srcs} 해설강의 페이지'
+    kinds = '해설강의 페이지·공식 유튜브 채널' if any(x['source'].endswith(' 유튜브') for x in links) else '해설강의 페이지'
+    src_line = (f'<p class="grade-table__src">출처: {srcs} {kinds}'
                 + (f' ({esc(checked)} 확인)' if checked else '') + '</p>'
                 f'<p class="grade-table__src"><a href="{attr(more)}">{esc(more_label)}</a></p>')
     segs = ''
@@ -2115,7 +2118,8 @@ def lecture_tab_html(it: dict) -> tuple[str, str]:
             segs += (f'<div class="seg lec-seg" role="group" aria-label="과목" hidden>'
                      f'<button type="button" data-f-subj="{attr(page_subj)}" aria-pressed="true">{esc(page_subj)}</button>'
                      '<button type="button" data-f-subj="" aria-pressed="false">전체</button></div>')
-        used = [s_ for s_ in dict.fromkeys(x['source'] for x in links) if any(src == s_ for v in groups.values() for src, _, _ in v)]
+        used = [s_ for s_ in dict.fromkeys(seg_of(x['source']) for x in links)
+                if any(seg_of(src) == s_ for v in groups.values() for src, _, _ in v)]
         if len(used) > 1:
             segs += ('<div class="seg lec-seg" role="group" aria-label="기관" hidden>'
                      '<button type="button" data-f-src="" aria-pressed="true">전체</button>'

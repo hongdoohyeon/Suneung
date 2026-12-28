@@ -47,6 +47,11 @@ OUT_INDEX = ROOT / 'data/lecture-index.json'
 RAW = {'대성마이맥': ROOT / 'data/raw/lectures/daesung.json', '이투스': ROOT / 'data/raw/lectures/etoos.json',
        '메가스터디': ROOT / 'data/raw/lectures/megastudy.json'}
 RAW_EBSI = ROOT / 'data/raw/lectures/ebsi.json'
+RAW_YT = ROOT / 'data/raw/lectures/youtube.json'
+# 유튜브는 기관 공식 채널만(재업로드·개인 채널 제외). 채널마다 기관 칸 이름
+YT_NAME = {'theMEGASTUDY': '메가스터디 유튜브', 'THE JONGRO': '종로학원 유튜브', '대성마이맥': '대성마이맥 유튜브', '이투스 채널': '이투스 유튜브'}
+YT_VIDEO = re.compile(r'^https://www\.youtube\.com/(watch\?v=[\w-]{11}|playlist\?list=[\w-]+)$')
+YT_CHANNEL = re.compile(r'^https://www\.youtube\.com/@[\w.-]+$')
 EBSI_LIST = 'https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D{g}00'   # 학년별 기출문제 목록(회차 전체 보기)
 EBSI_COURSE = re.compile(r'^https://www\.ebsi\.co\.kr/ebs/lms/lmsx/retrieveSbjtDtl\.ebs\?courseId=S\d+$')
 EXAMS = ROOT / 'data/exams.json'
@@ -170,6 +175,50 @@ def load_ebsi() -> dict:
     return out
 
 
+YT_PART = [('총평', r'총평'), ('전문항', r'전\s*문항'), ('주요문항', r'주요\s*문항'), ('공통', r'공통'),
+           ('미적분', r'미적분'), ('확률과 통계', r'확률과\s*통계'), ('기하', r'기하'),
+           ('언어와 매체', r'언어와\s*매체'), ('화법과 작문', r'화법과\s*작문'), ('독서', r'독서'), ('문학', r'문학'),
+           ('듣기', r'듣기'), ('독해', r'독해'), ('1교시', r'1\s*교시'), ('2교시', r'2\s*교시')]
+
+
+def yt_parts(title: str) -> str:
+    """영상 제목에서 다루는 부분(총평·공통·미적분·독서·21번 …)만 뽑아 '강의' 칸에 쓴다. 없으면 '해설강의'.
+    제목 단어를 그대로 쓰고 새로 지어내지 않는다."""
+    t = re.sub(r'^(\s*\[[^\]]*\]\s*)+', '', title)
+    parts = [name for name, pat in YT_PART if re.search(pat, t)]
+    parts += [m.group(0) for m in re.finditer(r'\d+(?:~\d+)?번', t)]
+    return ', '.join(parts) if parts else '해설강의'
+
+
+def load_youtube() -> dict:
+    """{(source, key): {'url': 채널 주소, 'rows': [row]}} — 영상마다 한 줄, 줄 주소 = 영상 주소.
+    과목이 하나로 정해지지 않는 영상(제목에 물리·지구과학만 있고 Ⅰ/Ⅱ 없음 등)은 넣지 않는다."""
+    out: dict = {}
+    if not RAW_YT.exists():
+        return out
+    for v in json.loads(RAW_YT.read_text(encoding='utf-8')).get('videos', []):
+        src = YT_NAME.get(v.get('channel'))
+        if not src or v.get('official') != 'institution' or not YT_VIDEO.match(v.get('url') or '') \
+                or not YT_CHANNEL.match(v.get('channel_url') or '') or not re.match(r'^\d{4}-\d{2}$', v.get('held') or ''):
+            continue
+        subj = norm_subject(re.sub(r'\(.*$', '', v.get('subject') or ''))
+        if subj not in AREA_ORDER:
+            continue
+        y, mo = map(int, v['held'].split('-'))
+        g = int(v.get('grade') or 3)
+        title = yt_parts(v.get('title') or '')
+        teacher = (v.get('teacher') or '').strip()
+        if not teacher or teacher == v.get('channel'):
+            teacher = src.replace(' 유튜브', '')
+        if not title:
+            continue
+        x = out.setdefault((src, key(y, mo, g)), {'url': v['channel_url'], 'rows': []})
+        x['rows'].append({'subject': subj, 'teacher': teacher, 'items': [title], 'url': v['url']})
+    for x in out.values():
+        x['rows'].sort(key=lambda r: subject_rank(r['subject']))
+    return out
+
+
 def round_label(it: dict) -> str:
     t, gy, ey, m = it.get('type'), it.get('gradeYear'), it.get('examYear'), it.get('month')
     if it.get('typeGroup') == 'suneung':
@@ -209,13 +258,17 @@ def main() -> None:
         if page.get('status') == 'ok':
             rounds.setdefault(page['key'], []).append({'source': '메가스터디', 'url': page['url']})
 
-    order = {'EBSi': 0, '메가스터디': 1, '대성마이맥': 2, '이투스': 3}
+    for (src, k), x in sorted(load_youtube().items()):
+        rounds.setdefault(k, []).append({'source': src, 'url': x['url'], 'lectures': x['rows']})
+
+    order = {'EBSi': 0, '메가스터디': 1, '대성마이맥': 2, '이투스': 3,
+             '메가스터디 유튜브': 4, '대성마이맥 유튜브': 5, '이투스 유튜브': 6, '종로학원 유튜브': 7}
     lectures = load_lectures()
     n_rows = 0
     for k, v in rounds.items():
         v.sort(key=lambda x: order.get(x['source'], 9))
         for x in v:
-            if x['source'] == 'EBSi':
+            if x['source'] == 'EBSi' or x['source'].endswith(' 유튜브'):
                 n_rows += len(x['lectures'])
                 continue
             got = lectures.get((x['source'], k))

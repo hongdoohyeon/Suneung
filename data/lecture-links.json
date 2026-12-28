@@ -6,6 +6,302 @@
   "note": "링크만 건다(영상·이미지 가져오지 않음). 확인한 날 올라와 있던 강의만 넣는다(준비중 제외)."
  },
  "rounds": {
+  "2022-11-g3": [
+   {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D300",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "남궁민, 김철회",
+      "items": [
+       "강의 6개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000619"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정종영, 심주석, 남치열, 정유빈, 김소연",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000620"
+     },
+     {
+      "subject": "영어",
+      "teacher": "조명훈 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000621"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "최태성",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000622"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000623"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000626"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000627"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000628"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000629"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000630"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000631"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000625"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000624"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "장동호",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000632"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000634"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "박소현",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000636"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000638"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000633"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "손은정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000635"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "이주연",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000637"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "한성헌",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000639"
+     },
+     {
+      "subject": "성공적인 직업생활",
+      "teacher": "고종남",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000640"
+     },
+     {
+      "subject": "농업 기초 기술",
+      "teacher": "공현조",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000641"
+     },
+     {
+      "subject": "공업 일반",
+      "teacher": "최혜진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000642"
+     },
+     {
+      "subject": "상업 경제",
+      "teacher": "강은정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000643"
+     },
+     {
+      "subject": "수산·해운 산업 기초",
+      "teacher": "류대성",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000644"
+     },
+     {
+      "subject": "인간 발달",
+      "teacher": "류계라",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000645"
+     },
+     {
+      "subject": "독일어",
+      "teacher": "김은경",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000646"
+     },
+     {
+      "subject": "프랑스어",
+      "teacher": "한성진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000647"
+     },
+     {
+      "subject": "스페인어",
+      "teacher": "유수진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000648"
+     },
+     {
+      "subject": "중국어",
+      "teacher": "이승해",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000649"
+     },
+     {
+      "subject": "일본어",
+      "teacher": "권혜영",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000650"
+     },
+     {
+      "subject": "러시아어",
+      "teacher": "박소윤",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000651"
+     },
+     {
+      "subject": "아랍어",
+      "teacher": "이인섭",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000652"
+     },
+     {
+      "subject": "베트남어",
+      "teacher": "이강우",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000653"
+     },
+     {
+      "subject": "한문",
+      "teacher": "김재호",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20220000654"
+     }
+    ]
+   }
+  ],
   "2023-03-g1": [
    {
     "source": "EBSi",
@@ -13,7 +309,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "한병훈 (연합 강좌)",
+      "teacher": "한병훈, 최서희",
       "items": [
        "강의 4개"
       ],
@@ -21,7 +317,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김현준 (연합 강좌)",
+      "teacher": "김현준, 이민지",
       "items": [
        "강의 3개"
       ],
@@ -29,7 +325,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김지우 (연합 강좌)",
+      "teacher": "김지우, 김용지, 이상미",
       "items": [
        "강의 5개"
       ],
@@ -89,7 +385,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "명지희 (연합 강좌)",
+      "teacher": "명지희, 장동준",
       "items": [
        "강의 4개"
       ],
@@ -97,7 +393,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "서영란 (연합 강좌)",
+      "teacher": "서영란, 최은진",
       "items": [
        "강의 3개"
       ],
@@ -105,7 +401,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "조명훈 (연합 강좌)",
+      "teacher": "조명훈, 김수연, 김보라",
       "items": [
        "강의 5개"
       ],
@@ -253,7 +549,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "남궁민 (연합 강좌)",
+      "teacher": "남궁민, 김철회",
       "items": [
        "강의 6개"
       ],
@@ -261,7 +557,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "이하영 (연합 강좌)",
+      "teacher": "이하영, 정종영, 정유빈, 김민재, 김소연",
       "items": [
        "강의 5개"
       ],
@@ -269,7 +565,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "정승익 (연합 강좌)",
+      "teacher": "정승익, 고연승, 박재형, 레이나",
       "items": [
        "강의 5개"
       ],
@@ -1047,7 +1343,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "최서희 (연합 강좌)",
+      "teacher": "최서희, 명지희",
       "items": [
        "강의 6개"
       ],
@@ -1055,7 +1351,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "서지나 (연합 강좌)",
+      "teacher": "서지나, 최은진, 김민재, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -1063,7 +1359,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "정승익 (연합 강좌)",
+      "teacher": "정승익, 고연승, 레이나",
       "items": [
        "강의 5개"
       ],
@@ -1143,7 +1439,7 @@
      },
      {
       "subject": "사회·문화",
-      "teacher": "박봄 (연합 강좌)",
+      "teacher": "박봄, 박민아",
       "items": [
        "강의 2개"
       ],
@@ -1591,7 +1887,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "한병훈 (연합 강좌)",
+      "teacher": "한병훈, 최서희",
       "items": [
        "강의 4개"
       ],
@@ -1599,7 +1895,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "이민지 (연합 강좌)",
+      "teacher": "이민지, 김현준",
       "items": [
        "강의 3개"
       ],
@@ -1607,7 +1903,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김지우 (연합 강좌)",
+      "teacher": "김지우, 김용지, 이상미",
       "items": [
        "강의 5개"
       ],
@@ -1674,7 +1970,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "명지희 (연합 강좌)",
+      "teacher": "명지희, 장동준",
       "items": [
        "강의 4개"
       ],
@@ -1682,7 +1978,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "서영란 (연합 강좌)",
+      "teacher": "서영란, 최은진",
       "items": [
        "강의 3개"
       ],
@@ -1690,7 +1986,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "조명훈 (연합 강좌)",
+      "teacher": "조명훈, 김수연, 레이나",
       "items": [
        "강의 5개"
       ],
@@ -1838,7 +2134,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "남궁민 (연합 강좌)",
+      "teacher": "남궁민, 김철회",
       "items": [
        "강의 6개"
       ],
@@ -1846,7 +2142,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "정종영 (연합 강좌)",
+      "teacher": "정종영, 심주석, 정유빈, 김민재, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -1854,7 +2150,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "정승익 (연합 강좌)",
+      "teacher": "정승익, 고연승, 레이나",
       "items": [
        "강의 5개"
       ],
@@ -2912,6 +3208,50 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200253"
      }
     ]
+   },
+   {
+    "source": "대성마이맥 유튜브",
+    "url": "https://www.youtube.com/@mimac_study",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "이미지",
+      "items": [
+       "미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=P8DQqEgFPvo"
+     }
+    ]
+   },
+   {
+    "source": "종로학원 유튜브",
+    "url": "https://www.youtube.com/@jongroacademy",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "종로학원",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=dDedCUzLrmI"
+     },
+     {
+      "subject": "수학",
+      "teacher": "종로학원",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZxGKkrmo3ws"
+     },
+     {
+      "subject": "영어",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=idDGGMPxTjI"
+     }
+    ]
    }
   ],
   "2023-07-g3": [
@@ -2921,7 +3261,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "최서희 (연합 강좌)",
+      "teacher": "최서희, 명지희",
       "items": [
        "강의 6개"
       ],
@@ -2929,7 +3269,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "최은진 (연합 강좌)",
+      "teacher": "최은진, 이하영, 이국희, 남치열, 김창재",
       "items": [
        "강의 5개"
       ],
@@ -2937,7 +3277,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "정승익 (연합 강좌)",
+      "teacher": "정승익, 고연승, 레이나",
       "items": [
        "강의 5개"
       ],
@@ -3432,7 +3772,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "한병훈 (연합 강좌)",
+      "teacher": "한병훈, 장동준",
       "items": [
        "강의 4개"
       ],
@@ -3448,7 +3788,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김지우 (연합 강좌)",
+      "teacher": "김지우, 김수연, 김보라",
       "items": [
        "강의 5개"
       ],
@@ -3522,7 +3862,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "장재혁 (연합 강좌)",
+      "teacher": "장재혁, 명지희",
       "items": [
        "강의 4개"
       ],
@@ -3530,7 +3870,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "서영란 (연합 강좌)",
+      "teacher": "서영란, 최은진",
       "items": [
        "강의 3개"
       ],
@@ -3538,7 +3878,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 조명훈, 이상미",
       "items": [
        "강의 5개"
       ],
@@ -3679,7 +4019,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "남궁민 (연합 강좌)",
+      "teacher": "남궁민, 최서희",
       "items": [
        "강의 6개"
       ],
@@ -3687,7 +4027,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "정종영 (연합 강좌)",
+      "teacher": "정종영, 이하영, 이국희, 김민재, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -3695,7 +4035,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "정승익 (연합 강좌)",
+      "teacher": "정승익, 고연승, 레이나",
       "items": [
        "강의 5개"
       ],
@@ -4754,6 +5094,36 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200253"
      }
     ]
+   },
+   {
+    "source": "종로학원 유튜브",
+    "url": "https://www.youtube.com/@jongroacademy",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "종로학원",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=F9TvMY8Nmnw"
+     },
+     {
+      "subject": "수학",
+      "teacher": "종로학원",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=r4CYDA5CpH0"
+     },
+     {
+      "subject": "영어",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=0o7vaZHBOEc"
+     }
+    ]
    }
   ],
   "2023-10-g3": [
@@ -4763,7 +5133,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "남궁민 (연합 강좌)",
+      "teacher": "남궁민, 김철회",
       "items": [
        "강의 6개"
       ],
@@ -4771,7 +5141,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "정종영 (연합 강좌)",
+      "teacher": "정종영, 심주석, 김민재, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -4779,7 +5149,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "정승익 (연합 강좌)",
+      "teacher": "정승익, 고연승, 김선구, 레이나",
       "items": [
        "강의 5개"
       ],
@@ -5348,7 +5718,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "명지희 (연합 강좌)",
+      "teacher": "명지희, 장동준",
       "items": [
        "강의 4개"
       ],
@@ -5356,7 +5726,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김현준 (연합 강좌)",
+      "teacher": "김현준, 이민지",
       "items": [
        "강의 3개"
       ],
@@ -5364,7 +5734,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김보라 (연합 강좌)",
+      "teacher": "김보라, 김용지, 이상미",
       "items": [
        "강의 5개"
       ],
@@ -5404,7 +5774,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "한병훈 (연합 강좌)",
+      "teacher": "한병훈, 최서희",
       "items": [
        "강의 4개"
       ],
@@ -5412,7 +5782,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "서영란 (연합 강좌)",
+      "teacher": "서영란, 이국희",
       "items": [
        "강의 3개"
       ],
@@ -5420,7 +5790,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김보라 (연합 강좌)",
+      "teacher": "김보라, 조명훈, 김수연",
       "items": [
        "강의 5개"
       ],
@@ -5652,7 +6022,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "남궁민 (연합 강좌)",
+      "teacher": "남궁민, 김철회",
       "items": [
        "강의 6개"
       ],
@@ -5660,7 +6030,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "이국희 (연합 강좌)",
+      "teacher": "이국희, 이하영, 정유빈, 김창재, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -5668,7 +6038,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "정승익 (연합 강좌)",
+      "teacher": "정승익, 고연승, 레이나",
       "items": [
        "강의 5개"
       ],
@@ -6375,6 +6745,50 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
      }
     ]
+   },
+   {
+    "source": "이투스 유튜브",
+    "url": "https://www.youtube.com/@ETOOS_edu",
+    "lectures": [
+     {
+      "subject": "영어",
+      "teacher": "김범구",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=a1b3F6d8XKM"
+     }
+    ]
+   },
+   {
+    "source": "종로학원 유튜브",
+    "url": "https://www.youtube.com/@jongroacademy",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=-IfklV5B5qQ"
+     },
+     {
+      "subject": "수학",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=JGya9wSykTw"
+     },
+     {
+      "subject": "영어",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=TT_ZNmBFEu0"
+     }
+    ]
    }
   ],
   "2024-03-g1": [
@@ -6384,7 +6798,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "김상태 (연합 강좌)",
+      "teacher": "김상태, 김진원",
       "items": [
        "강의 4개"
       ],
@@ -6392,7 +6806,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "최경훈 (연합 강좌)",
+      "teacher": "최경훈, 김지송",
       "items": [
        "강의 3개"
       ],
@@ -6400,7 +6814,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김지우 (연합 강좌)",
+      "teacher": "김지우, 박재혁, 이상미",
       "items": [
        "강의 5개"
       ],
@@ -6474,7 +6888,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "이현진 (연합 강좌)",
+      "teacher": "이현진, 이하늘",
       "items": [
        "강의 4개"
       ],
@@ -6482,7 +6896,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "이민지 (연합 강좌)",
+      "teacher": "이민지, 김현준",
       "items": [
        "강의 3개"
       ],
@@ -6490,7 +6904,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김보라 (연합 강좌)",
+      "teacher": "김보라, 원정의, 김수연",
       "items": [
        "강의 5개"
       ],
@@ -6646,7 +7060,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "남궁민 (연합 강좌)",
+      "teacher": "남궁민, 김철회",
       "items": [
        "강의 6개"
       ],
@@ -6654,7 +7068,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "이하영 (연합 강좌)",
+      "teacher": "이하영, 정종영, 정유빈, 남치열, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -6662,7 +7076,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 정승익, 고연승",
       "items": [
        "강의 5개"
       ],
@@ -7364,7 +7778,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "최서희 (연합 강좌)",
+      "teacher": "최서희, 한병훈",
       "items": [
        "강의 6개"
       ],
@@ -7372,7 +7786,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "최은진 (연합 강좌)",
+      "teacher": "최은진, 정유빈, 남치열, 김창재",
       "items": [
        "강의 5개"
       ],
@@ -7380,7 +7794,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "정승익 (연합 강좌)",
+      "teacher": "정승익, 김보라, 김용지",
       "items": [
        "강의 5개"
       ],
@@ -7898,7 +8312,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "김상태 (연합 강좌)",
+      "teacher": "김상태, 김진원",
       "items": [
        "강의 4개"
       ],
@@ -7906,7 +8320,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김지송 (연합 강좌)",
+      "teacher": "김지송, 최경훈",
       "items": [
        "강의 3개"
       ],
@@ -7914,7 +8328,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김지우 (연합 강좌)",
+      "teacher": "김지우, 박재혁, 이자인",
       "items": [
        "강의 5개"
       ],
@@ -7988,7 +8402,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "명지희 (연합 강좌)",
+      "teacher": "명지희, 장재혁",
       "items": [
        "강의 4개"
       ],
@@ -7996,7 +8410,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "서영란 (연합 강좌)",
+      "teacher": "서영란, 김현준",
       "items": [
        "강의 3개"
       ],
@@ -8004,7 +8418,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김제희 (연합 강좌)",
+      "teacher": "김제희, 이상미, 김수연",
       "items": [
        "강의 5개"
       ],
@@ -8160,7 +8574,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "최은진 (연합 강좌)",
+      "teacher": "최은진, 정종영, 정유빈, 김소연, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -8168,7 +8582,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 정승익, 김보라",
       "items": [
        "강의 5개"
       ],
@@ -9215,6 +9629,64 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
      }
     ]
+   },
+   {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "사회·문화",
+      "teacher": "윤성훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=YtS8RXV3sL0"
+     }
+    ]
+   },
+   {
+    "source": "대성마이맥 유튜브",
+    "url": "https://www.youtube.com/@mimac_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "유대종",
+      "items": [
+       "독서"
+      ],
+      "url": "https://www.youtube.com/watch?v=HNzEDh1Sxik"
+     }
+    ]
+   },
+   {
+    "source": "종로학원 유튜브",
+    "url": "https://www.youtube.com/@jongroacademy",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "종로학원",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=y5TSO0_efEg"
+     },
+     {
+      "subject": "수학",
+      "teacher": "종로학원",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=rTgYDsv92Wo"
+     },
+     {
+      "subject": "영어",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=2lsNJFmcKIU"
+     }
+    ]
    }
   ],
   "2024-07-g3": [
@@ -9224,7 +9696,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "최서희 (연합 강좌)",
+      "teacher": "최서희, 김철회",
       "items": [
        "강의 6개"
       ],
@@ -9232,7 +9704,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "정종영 (연합 강좌)",
+      "teacher": "정종영, 정유빈, 남치열, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -9240,7 +9712,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 정승익, 김보라",
       "items": [
        "강의 5개"
       ],
@@ -9699,7 +10171,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "이현진 (연합 강좌)",
+      "teacher": "이현진, 김진원",
       "items": [
        "강의 4개"
       ],
@@ -9707,7 +10179,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김지송 (연합 강좌)",
+      "teacher": "김지송, 최경훈",
       "items": [
        "강의 3개"
       ],
@@ -9715,7 +10187,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김예령 (연합 강좌)",
+      "teacher": "김예령, 박재혁, 이자인",
       "items": [
        "강의 5개"
       ],
@@ -9783,7 +10255,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "명지희 (연합 강좌)",
+      "teacher": "명지희, 김상태",
       "items": [
        "강의 4개"
       ],
@@ -9791,7 +10263,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "서영란 (연합 강좌)",
+      "teacher": "서영란, 김현준",
       "items": [
        "강의 3개"
       ],
@@ -9799,7 +10271,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김제희 (연합 강좌)",
+      "teacher": "김제희, 김희진, 김수연",
       "items": [
        "강의 5개"
       ],
@@ -9940,7 +10412,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "남궁민 (연합 강좌)",
+      "teacher": "남궁민, 한병훈",
       "items": [
        "강의 6개"
       ],
@@ -9948,7 +10420,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "정유빈 (연합 강좌)",
+      "teacher": "정유빈, 정종영, 이국희, 김민재, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -9956,7 +10428,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 정승익, 김보라",
       "items": [
        "강의 5개"
       ],
@@ -10985,6 +11457,88 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
      }
     ]
+   },
+   {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "세계지리",
+      "teacher": "이기상",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=gFDSf8PeZRI"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "최적",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=u5X7yp6HNis"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "윤성훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Qn0warHwHTw"
+     }
+    ]
+   },
+   {
+    "source": "이투스 유튜브",
+    "url": "https://www.youtube.com/@ETOOS_edu",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "신영균",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=UpCixnNnM04"
+     },
+     {
+      "subject": "국어",
+      "teacher": "신영균",
+      "items": [
+       "언어와 매체"
+      ],
+      "url": "https://www.youtube.com/watch?v=ni6c4gmKsMY"
+     }
+    ]
+   },
+   {
+    "source": "종로학원 유튜브",
+    "url": "https://www.youtube.com/@jongroacademy",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "종로학원",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZSrMFz5Ke2c"
+     },
+     {
+      "subject": "수학",
+      "teacher": "종로학원",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=1ZX5eO1mvSY"
+     },
+     {
+      "subject": "영어",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=6NTWXZfpHiY"
+     }
+    ]
    }
   ],
   "2024-10-g1": [
@@ -10994,7 +11548,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "곽동훈 (연합 강좌)",
+      "teacher": "곽동훈, 김상태",
       "items": [
        "강의 4개"
       ],
@@ -11002,7 +11556,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김지송 (연합 강좌)",
+      "teacher": "김지송, 최경훈",
       "items": [
        "강의 3개"
       ],
@@ -11010,7 +11564,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김예령 (연합 강좌)",
+      "teacher": "김예령, 박재혁, 이자인",
       "items": [
        "강의 5개"
       ],
@@ -11063,7 +11617,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "명지희 (연합 강좌)",
+      "teacher": "명지희, 김상태",
       "items": [
        "강의 4개"
       ],
@@ -11071,7 +11625,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "서영란 (연합 강좌)",
+      "teacher": "서영란, 김현준",
       "items": [
        "강의 3개"
       ],
@@ -11079,7 +11633,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김제희 (연합 강좌)",
+      "teacher": "김제희, 김희진, 김수연",
       "items": [
        "강의 5개"
       ],
@@ -11324,7 +11878,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "남궁민 (연합 강좌)",
+      "teacher": "남궁민, 김철회",
       "items": [
        "강의 6개"
       ],
@@ -11332,7 +11886,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "이하영 (연합 강좌)",
+      "teacher": "이하영, 정종영, 정유빈, 남치열, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -11340,7 +11894,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 정승익, 김보라",
       "items": [
        "강의 5개"
       ],
@@ -11891,7 +12445,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "남궁민 (연합 강좌)",
+      "teacher": "남궁민, 김철회",
       "items": [
        "강의 6개"
       ],
@@ -11899,7 +12453,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "정유빈 (연합 강좌)",
+      "teacher": "정유빈, 이하영, 이국희, 김소연, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -11907,7 +12461,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 정승익, 김보라",
       "items": [
        "강의 5개"
       ],
@@ -12661,6 +13215,96 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
      }
     ]
+   },
+   {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "배기범",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=39l74_6ThkI"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김성재",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=tXVfrtp2Aeg"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "박지향",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=XVlNq9dkRDQ"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "오지훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=my8KkKKPSL0"
+     }
+    ]
+   },
+   {
+    "source": "이투스 유튜브",
+    "url": "https://www.youtube.com/@ETOOS_edu",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "한정윤",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=b88sB7PzEDc"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김범구",
+      "items": [
+       "주요문항"
+      ],
+      "url": "https://www.youtube.com/watch?v=fSu2UyR2sUo"
+     }
+    ]
+   },
+   {
+    "source": "종로학원 유튜브",
+    "url": "https://www.youtube.com/@jongroacademy",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=dqDQpiFWAA0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=218vyevo5KA"
+     },
+     {
+      "subject": "영어",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Eew3nrYvIHQ"
+     }
+    ]
    }
   ],
   "2025-03-g1": [
@@ -12678,7 +13322,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김다린 (연합 강좌)",
+      "teacher": "김다린, 배주영",
       "items": [
        "강의 3개"
       ],
@@ -12686,7 +13330,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "이자인 (연합 강좌)",
+      "teacher": "이자인, 김예령, 김보라",
       "items": [
        "강의 5개"
       ],
@@ -12776,7 +13420,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "김상태 (연합 강좌)",
+      "teacher": "김상태, 김민정",
       "items": [
        "강의 4개"
       ],
@@ -12784,7 +13428,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김지송 (연합 강좌)",
+      "teacher": "김지송, 최경훈",
       "items": [
        "강의 3개"
       ],
@@ -12792,7 +13436,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김제희 (연합 강좌)",
+      "teacher": "김제희, 김희진, 이상미",
       "items": [
        "강의 5개"
       ],
@@ -12957,7 +13601,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "남궁민 (연합 강좌)",
+      "teacher": "남궁민, 김철회",
       "items": [
        "강의 6개"
       ],
@@ -12965,7 +13609,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "이하영 (연합 강좌)",
+      "teacher": "이하영, 정종영, 정유빈, 남치열, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -12973,7 +13617,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 정승익, 김수연",
       "items": [
        "강의 5개"
       ],
@@ -13719,7 +14363,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "남궁민 (연합 강좌)",
+      "teacher": "남궁민, 김철회",
       "items": [
        "강의 6개"
       ],
@@ -13727,7 +14371,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "심주석 (연합 강좌)",
+      "teacher": "심주석, 정유빈, 남치열, 김창재",
       "items": [
        "강의 5개"
       ],
@@ -13735,7 +14379,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 정승익, 김수연",
       "items": [
        "강의 5개"
       ],
@@ -14271,7 +14915,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "김철회 (연합 강좌)",
+      "teacher": "김철회, 남궁민",
       "items": [
        "강의 4개"
       ],
@@ -14279,7 +14923,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김다린 (연합 강좌)",
+      "teacher": "김다린, 배주영",
       "items": [
        "강의 3개"
       ],
@@ -14287,7 +14931,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "이자인 (연합 강좌)",
+      "teacher": "이자인, 김예령, 김보라",
       "items": [
        "강의 5개"
       ],
@@ -14383,7 +15027,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "이현진 (연합 강좌)",
+      "teacher": "이현진, 김상태",
       "items": [
        "강의 4개"
       ],
@@ -14391,7 +15035,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김지송 (연합 강좌)",
+      "teacher": "김지송, 최경훈",
       "items": [
        "강의 3개"
       ],
@@ -14399,7 +15043,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김제희 (연합 강좌)",
+      "teacher": "김제희, 김희진, 이상미",
       "items": [
        "강의 5개"
       ],
@@ -14572,7 +15216,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "최서희 (연합 강좌)",
+      "teacher": "최서희, 한병훈",
       "items": [
        "강의 6개"
       ],
@@ -14580,7 +15224,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "정유빈 (연합 강좌)",
+      "teacher": "정유빈, 이하영, 이국희, 차현우, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -14588,7 +15232,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 정승익, 김수연",
       "items": [
        "강의 5개"
       ],
@@ -15685,6 +16329,96 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
      }
     ]
+   },
+   {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "사회·문화",
+      "teacher": "윤성훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=UiyzlzxZelw"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "고석용",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=2JP79ReYlh0"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "오지훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=LCvWR3zmc9Q"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "백호",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Clmtt3pn4NU"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "오지훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=thbyf6Exl68"
+     }
+    ]
+   },
+   {
+    "source": "대성마이맥 유튜브",
+    "url": "https://www.youtube.com/@mimac_study",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "이미지",
+      "items": [
+       "공통, 1교시"
+      ],
+      "url": "https://www.youtube.com/watch?v=6XYaRG9FuZ8"
+     }
+    ]
+   },
+   {
+    "source": "종로학원 유튜브",
+    "url": "https://www.youtube.com/@jongroacademy",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "종로학원",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=z6jcZ_XSrtY"
+     },
+     {
+      "subject": "수학",
+      "teacher": "종로학원",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=iJTCMUb9RsQ"
+     },
+     {
+      "subject": "영어",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=OKTjQ9jq3ik"
+     }
+    ]
    }
   ],
   "2025-07-g3": [
@@ -15694,7 +16428,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "김철회 (연합 강좌)",
+      "teacher": "김철회, 남궁민",
       "items": [
        "강의 6개"
       ],
@@ -15702,7 +16436,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "정유빈 (연합 강좌)",
+      "teacher": "정유빈, 이하영, 이국희, 남치열, 김창재",
       "items": [
        "강의 5개"
       ],
@@ -15710,7 +16444,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 정승익, 김수연",
       "items": [
        "강의 5개"
       ],
@@ -16211,7 +16945,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "김철회 (연합 강좌)",
+      "teacher": "김철회, 남궁민",
       "items": [
        "강의 4개"
       ],
@@ -16219,7 +16953,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김다린 (연합 강좌)",
+      "teacher": "김다린, 배주영",
       "items": [
        "강의 3개"
       ],
@@ -16227,7 +16961,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김제희 (연합 강좌)",
+      "teacher": "김제희, 이자인, 김희진",
       "items": [
        "강의 5개"
       ],
@@ -16344,7 +17078,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "이현진 (연합 강좌)",
+      "teacher": "이현진, 김상태",
       "items": [
        "강의 4개"
       ],
@@ -16352,7 +17086,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김지송 (연합 강좌)",
+      "teacher": "김지송, 최경훈",
       "items": [
        "강의 3개"
       ],
@@ -16360,7 +17094,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김보라 (연합 강좌)",
+      "teacher": "김보라, 김예령, 이상미",
       "items": [
        "강의 5개"
       ],
@@ -16532,7 +17266,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "최서희 (연합 강좌)",
+      "teacher": "최서희, 한병훈",
       "items": [
        "강의 6개"
       ],
@@ -16540,7 +17274,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "정유빈 (연합 강좌)",
+      "teacher": "정유빈, 이하영, 이국희, 차현우, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -16548,7 +17282,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 정승익, 김수연",
       "items": [
        "강의 5개"
       ],
@@ -17647,6 +18381,50 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
      }
     ]
+   },
+   {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "백호",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=d96qXbP1JJM"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "백호",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=kHedAK3UXxk"
+     }
+    ]
+   },
+   {
+    "source": "대성마이맥 유튜브",
+    "url": "https://www.youtube.com/@mimac_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "김젬마",
+      "items": [
+       "문학"
+      ],
+      "url": "https://www.youtube.com/watch?v=DEBijtjOEF8"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이미지",
+      "items": [
+       "공통, 1교시"
+      ],
+      "url": "https://www.youtube.com/watch?v=Ybtx5_vMLUY"
+     }
+    ]
    }
   ],
   "2025-10-g1": [
@@ -17656,7 +18434,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "김민정 (연합 강좌)",
+      "teacher": "김민정, 김진원",
       "items": [
        "강의 4개"
       ],
@@ -17664,7 +18442,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김다린 (연합 강좌)",
+      "teacher": "김다린, 배주영",
       "items": [
        "강의 3개"
       ],
@@ -17672,7 +18450,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김제희 (연합 강좌)",
+      "teacher": "김제희, 박재창, 김희진",
       "items": [
        "강의 5개"
       ],
@@ -17770,7 +18548,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "이현진 (연합 강좌)",
+      "teacher": "이현진, 김상태",
       "items": [
        "강의 4개"
       ],
@@ -17778,7 +18556,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김보라 (연합 강좌)",
+      "teacher": "김보라, 이자인, 김예령",
       "items": [
        "강의 5개"
       ],
@@ -18045,7 +18823,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "남궁민 (연합 강좌)",
+      "teacher": "남궁민, 김철회",
       "items": [
        "강의 6개"
       ],
@@ -18053,7 +18831,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "정종영 (연합 강좌)",
+      "teacher": "정종영, 정유빈, 남치열, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -18061,7 +18839,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 김수연, 정승익",
       "items": [
        "강의 5개"
       ],
@@ -18672,7 +19450,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "남궁민 (연합 강좌)",
+      "teacher": "남궁민, 김철회",
       "items": [
        "강의 6개"
       ],
@@ -18680,7 +19458,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "정유빈 (연합 강좌)",
+      "teacher": "정유빈, 이하영, 이국희, 차현우, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -18688,7 +19466,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 김수연, 정승익",
       "items": [
        "강의 5개"
       ],
@@ -19413,6 +20191,98 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
      }
     ]
+   },
+   {
+    "source": "대성마이맥 유튜브",
+    "url": "https://www.youtube.com/@mimac_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "정석민",
+      "items": [
+       "14~17번"
+      ],
+      "url": "https://www.youtube.com/watch?v=bCeq__I-a1A"
+     },
+     {
+      "subject": "국어",
+      "teacher": "이정수",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=xESUjrqWyfw"
+     },
+     {
+      "subject": "국어",
+      "teacher": "신한종",
+      "items": [
+       "독서"
+      ],
+      "url": "https://www.youtube.com/watch?v=PZfAChXTgFU"
+     },
+     {
+      "subject": "국어",
+      "teacher": "신한종",
+      "items": [
+       "독서"
+      ],
+      "url": "https://www.youtube.com/watch?v=pskK7J9oKqg"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김젬마",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=35q4TjTIcP4"
+     },
+     {
+      "subject": "수학",
+      "teacher": "한석원",
+      "items": [
+       "21번"
+      ],
+      "url": "https://www.youtube.com/watch?v=cKf2vYXq7Uc"
+     },
+     {
+      "subject": "수학",
+      "teacher": "한석원",
+      "items": [
+       "22번"
+      ],
+      "url": "https://www.youtube.com/watch?v=F461QYYbb1Q"
+     }
+    ]
+   },
+   {
+    "source": "종로학원 유튜브",
+    "url": "https://www.youtube.com/@jongroacademy",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Z8VQ_8wqGek"
+     },
+     {
+      "subject": "수학",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=lVxqLDtGiso"
+     },
+     {
+      "subject": "영어",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=h5GddND_p8Q"
+     }
+    ]
    }
   ],
   "2026-03-g1": [
@@ -19422,7 +20292,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "이현진 (연합 강좌)",
+      "teacher": "이현진, 김상태",
       "items": [
        "강의 4개"
       ],
@@ -19430,7 +20300,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김현준 (연합 강좌)",
+      "teacher": "김현준, 서영란",
       "items": [
        "강의 3개"
       ],
@@ -19438,7 +20308,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "이자인 (연합 강좌)",
+      "teacher": "이자인, 김예령, 김희진",
       "items": [
        "강의 5개"
       ],
@@ -19706,7 +20576,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "윤선영 (연합 강좌)",
+      "teacher": "윤선영, 곽동훈",
       "items": [
        "강의 4개"
       ],
@@ -19714,7 +20584,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김다린 (연합 강좌)",
+      "teacher": "김다린, 배주영",
       "items": [
        "강의 3개"
       ],
@@ -19722,7 +20592,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김보라 (연합 강좌)",
+      "teacher": "김보라, 김제희, 박재창",
       "items": [
        "강의 5개"
       ],
@@ -21239,6 +22109,116 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200393"
      }
     ]
+   },
+   {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "정담온",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=Vcb7T7UsHNc"
+     },
+     {
+      "subject": "국어",
+      "teacher": "박석준",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=mvMcRs3h_O0"
+     },
+     {
+      "subject": "국어",
+      "teacher": "정담온",
+      "items": [
+       "언어와 매체"
+      ],
+      "url": "https://www.youtube.com/watch?v=BH8IoMBxXDU"
+     },
+     {
+      "subject": "수학",
+      "teacher": "현우진",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=wPbjYI0ViJU"
+     },
+     {
+      "subject": "수학",
+      "teacher": "현우진",
+      "items": [
+       "미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=qCUelN6xxAo"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김성은",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=8_BEQeOweUo"
+     },
+     {
+      "subject": "수학",
+      "teacher": "양승진",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=zgpYmXh8RIM"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=J_VbBZ7aqdU"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김기철",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=kqrBvFxLzss"
+     },
+     {
+      "subject": "영어",
+      "teacher": "또선생",
+      "items": [
+       "독해"
+      ],
+      "url": "https://www.youtube.com/watch?v=7YK66s_1WyU"
+     },
+     {
+      "subject": "영어",
+      "teacher": "킹콩",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=lIk6IJ-qjhY"
+     },
+     {
+      "subject": "영어",
+      "teacher": "고정재",
+      "items": [
+       "독해"
+      ],
+      "url": "https://www.youtube.com/watch?v=dNeShecQBY0"
+     },
+     {
+      "subject": "영어",
+      "teacher": "라라",
+      "items": [
+       "듣기"
+      ],
+      "url": "https://www.youtube.com/watch?v=tN0cJjn0ZfA"
+     }
+    ]
    }
   ],
   "2026-05-g3": [
@@ -21966,6 +22946,60 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200393"
      }
     ]
+   },
+   {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "정담온",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=PEd7hbuAd-Y"
+     },
+     {
+      "subject": "국어",
+      "teacher": "정담온",
+      "items": [
+       "언어와 매체"
+      ],
+      "url": "https://www.youtube.com/watch?v=5XzV3UIgKgc"
+     },
+     {
+      "subject": "국어",
+      "teacher": "박석준",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=aImQa8qehxY"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이승효",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=D0e7fGskRk0"
+     },
+     {
+      "subject": "영어",
+      "teacher": "킹콩",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=BjWPIaiLa44"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=xk_X53ijTBY"
+     }
+    ]
    }
   ],
   "2026-06-g1": [
@@ -21975,7 +23009,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "김진원 (연합 강좌)",
+      "teacher": "김진원, 곽동훈",
       "items": [
        "강의 4개"
       ],
@@ -21983,7 +23017,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김현준 (연합 강좌)",
+      "teacher": "김현준, 서영란",
       "items": [
        "강의 3개"
       ],
@@ -21991,7 +23025,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김현진 (연합 강좌)",
+      "teacher": "김현진, 김예령, 김희진",
       "items": [
        "강의 5개"
       ],
@@ -22303,7 +23337,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "이현진 (연합 강좌)",
+      "teacher": "이현진, 김상태",
       "items": [
        "강의 4개"
       ],
@@ -22311,7 +23345,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김다린 (연합 강좌)",
+      "teacher": "김다린, 배주영",
       "items": [
        "강의 3개"
       ],
@@ -22319,7 +23353,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김보라 (연합 강좌)",
+      "teacher": "김보라, 박재혁, 박재창",
       "items": [
        "강의 5개"
       ],
@@ -24283,6 +25317,80 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
      }
     ]
+   },
+   {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "사회·문화",
+      "teacher": "윤성훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=9pVEWjgKLzA"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "김용택",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=TlAxDIE4MbI"
+     }
+    ]
+   },
+   {
+    "source": "대성마이맥 유튜브",
+    "url": "https://www.youtube.com/@mimac_study",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "이미지",
+      "items": [
+       "공통, 1교시"
+      ],
+      "url": "https://www.youtube.com/watch?v=EocrnqQYLV8"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이미지",
+      "items": [
+       "미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=HHugKh-w3Y8"
+     }
+    ]
+   },
+   {
+    "source": "종로학원 유튜브",
+    "url": "https://www.youtube.com/@jongroacademy",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=LsLi2PuCQcw"
+     },
+     {
+      "subject": "수학",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=GKaOiJjl-Vc"
+     },
+     {
+      "subject": "영어",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=RyNWv3Q6tgI"
+     }
+    ]
    }
   ],
   "2026-07-g3": [
@@ -24903,6 +26011,28 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200393"
      }
     ]
+   },
+   {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "이승효",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=JcUgY5Bu9qA"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=YlFbrLoUUeI"
+     }
+    ]
    }
   ],
   "2026-09-g1": [
@@ -24912,7 +26042,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "김민정 (연합 강좌)",
+      "teacher": "김민정, 김진원",
       "items": [
        "강의 4개"
       ],
@@ -24920,7 +26050,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김현준 (연합 강좌)",
+      "teacher": "김현준, 최은진",
       "items": [
        "강의 3개"
       ],
@@ -24928,7 +26058,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김현진 (연합 강좌)",
+      "teacher": "김현진, 김예령, 김희진",
       "items": [
        "강의 5개"
       ],
@@ -25213,7 +26343,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "이현진 (연합 강좌)",
+      "teacher": "이현진, 김상태",
       "items": [
        "강의 4개"
       ],
@@ -25221,7 +26351,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김다린 (연합 강좌)",
+      "teacher": "김다린, 배주영",
       "items": [
        "강의 3개"
       ],
@@ -25229,7 +26359,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김보라 (연합 강좌)",
+      "teacher": "김보라, 박재혁, 박재창",
       "items": [
        "강의 5개"
       ],
@@ -27080,6 +28210,128 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
      }
     ]
+   },
+   {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "생활과윤리",
+      "teacher": "김종익",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=NiRrvG_rpnU"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "김종익",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=2Ayt6wPW5m8"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "이다지",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=7Xq2KuLgxvk"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "윤성훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=sfexYCPk0eo"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김성재",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=hHb5jddN4pc"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "오지훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=f4mepdvgkyA"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "배기범",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=IQQZos0wNEQ"
+     }
+    ]
+   },
+   {
+    "source": "대성마이맥 유튜브",
+    "url": "https://www.youtube.com/@mimac_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "정석민",
+      "items": [
+       "독서"
+      ],
+      "url": "https://www.youtube.com/watch?v=Pg4La8-azRw"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이미지",
+      "items": [
+       "공통, 1교시"
+      ],
+      "url": "https://www.youtube.com/watch?v=m-YMsUE2lv0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이미지",
+      "items": [
+       "공통, 2교시"
+      ],
+      "url": "https://www.youtube.com/watch?v=WrnJcVMAYa4"
+     }
+    ]
+   },
+   {
+    "source": "종로학원 유튜브",
+    "url": "https://www.youtube.com/@jongroacademy",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=xV6pbwJwfSI"
+     },
+     {
+      "subject": "수학",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=rqzIHBxsXJc"
+     },
+     {
+      "subject": "영어",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Z7DUoDut7MU"
+     }
+    ]
    }
   ],
   "2026-10-g1": [
@@ -27089,7 +28341,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "김민정 (연합 강좌)",
+      "teacher": "김민정, 곽동훈",
       "items": [
        "강의 4개"
       ],
@@ -27097,7 +28349,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김현준 (연합 강좌)",
+      "teacher": "김현준, 서영란",
       "items": [
        "강의 3개"
       ],
@@ -27105,7 +28357,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김현진 (연합 강좌)",
+      "teacher": "김현진, 김예령, 김희진",
       "items": [
        "강의 5개"
       ],
@@ -27289,7 +28541,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "이현진 (연합 강좌)",
+      "teacher": "이현진, 김진원",
       "items": [
        "강의 4개"
       ],
@@ -27297,7 +28549,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김다린 (연합 강좌)",
+      "teacher": "김다린, 배주영",
       "items": [
        "강의 3개"
       ],
@@ -27305,7 +28557,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김보라 (연합 강좌)",
+      "teacher": "김보라, 박재혁, 박재창",
       "items": [
        "강의 5개"
       ],
@@ -28298,6 +29550,28 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200530"
      }
     ]
+   },
+   {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "민동휘",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=bkAjj5Tiy8U"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=q5JIKEMwmlE"
+     }
+    ]
    }
   ],
   "2026-11-g3": [
@@ -29042,6 +30316,94 @@
        "전문항"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
+     }
+    ]
+   },
+   {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "생활과윤리",
+      "teacher": "김종익",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=beCgkDy9mSQ"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "김종익",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=yfnppyoM1os"
+     }
+    ]
+   },
+   {
+    "source": "대성마이맥 유튜브",
+    "url": "https://www.youtube.com/@mimac_study",
+    "lectures": [
+     {
+      "subject": "영어",
+      "teacher": "션티",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=7wPry3y5xtM"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "권용기",
+      "items": [
+       "전문항"
+      ],
+      "url": "https://www.youtube.com/watch?v=yhj8_0ueT5Q"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "연미정",
+      "items": [
+       "총평, 전문항"
+      ],
+      "url": "https://www.youtube.com/watch?v=twcwLSBdt6U"
+     }
+    ]
+   },
+   {
+    "source": "이투스 유튜브",
+    "url": "https://www.youtube.com/@ETOOS_edu",
+    "lectures": [
+     {
+      "subject": "영어",
+      "teacher": "김범구",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=lUQAiHvnEaM"
+     }
+    ]
+   },
+   {
+    "source": "종로학원 유튜브",
+    "url": "https://www.youtube.com/@jongroacademy",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "김한식",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=FdgMwXoSsyE"
+     },
+     {
+      "subject": "영어",
+      "teacher": "종로학원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=cZJJyHsdjFQ"
      }
     ]
    }
