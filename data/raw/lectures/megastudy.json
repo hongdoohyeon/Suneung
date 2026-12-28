@@ -1,0 +1,7013 @@
+{
+ "_meta": {
+  "source": "메가스터디",
+  "checked": "2026-12-28",
+  "how": "Read each round's Exam_main page in a cloud browser, followed its 해설강의 menu link, and recorded every subject heading, teacher block (name + 선생님 홈 link) and item link. Items whose link text starts with '추후 공개' are ready:false (prefix removed); all others ready:true. Read-only; no sign-in. Older-year probing: /Entinfo/2026_jiwon/.../Explain_ex.asp?seq=349 and /Entinfo/2026_jungsi/.../Explain_ex.asp?seq=348 redirected to the 입시정보 main page; /Entinfo/2027_jungsi/.../Explain_ex.asp?seq=349 rendered an empty shell titled '고3 수능 학력평가 풀서비스' with an alert and no teacher listing. No older page recorded. The selectors list only the 2027학년도 (고3) and 2026년 (고2/고1) rounds.",
+  "probes_failed": [
+   "https://www.megastudy.net/Entinfo/2026_jiwon/exam/exam_common_new/Explain/Explain_ex.asp?seq=349 (redirect to entinfo main)",
+   "https://www.megastudy.net/Entinfo/2026_jungsi/exam/exam_common_new/Explain/Explain_ex.asp?seq=348 (redirect to entinfo main)",
+   "https://www.megastudy.net/Entinfo/2027_jungsi/exam/exam_common_new/Explain/Explain_ex.asp?seq=349 (alert + empty listing)"
+  ],
+  "key_rule": "key = 시험 선택 목록 날짜(selector)의 연-월-학년. 고1·2 페이지 머리 그림 날짜(page_title)는 목록 날짜와 다르게 적혀 있어 쓰지 않는다."
+ },
+ "pages": [
+  {
+   "key": "2026-03-g1",
+   "url": "https://www.megastudy.net/Entinfo/exam/2026/exam_common_new/Explain/Explain_ex.asp?seq=350&grade=1",
+   "status": "ok",
+   "page_title": "고1 3.26 학력평가 풀서비스",
+   "selector": "2026.3.24",
+   "exam_main_url": "https://www.megastudy.net/Entinfo/exam/2026/go1/Exam_main.asp?seq=350",
+   "note": "Selector link text is 3.24 but the page heading image reads 3.26. Subject headings on this page are \"사회\"/\"과학\" (not 통합사회/통합과학).",
+   "subjects": [
+    {
+     "subject": "국어",
+     "teachers": [
+      {
+       "name": "권선경",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=ksk814&dom_cd=1",
+       "items": [
+        {
+         "title": "주요문항(문법)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "나연진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jinyssam22&dom_cd=1",
+       "items": [
+        {
+         "title": "후반부",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "수학",
+     "teachers": [
+      {
+       "name": "차수호",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=daniel0666&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김재은",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wildspore21&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김희창",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hckim0203&dom_cd=2",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이지훈",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=ezhunmath&dom_cd=2",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "영어",
+     "teachers": [
+      {
+       "name": "김범우",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kimbyumwoo3&dom_cd=2",
+       "items": [
+        {
+         "title": "후반부",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이정민",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=naampian1&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "민우",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=itisruud&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "라라",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=megalara&dom_cd=2",
+       "items": [
+        {
+         "title": "듣기",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김지영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=sayyeah97&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "한국사",
+     "teachers": [
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204&dom_cd=9",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회",
+     "teachers": [
+      {
+       "name": "이다지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hellohw2&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204&dom_cd=3",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "최적",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=deathology&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "윤재준(NEXtUS)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jaejun9906&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학",
+     "teachers": [
+      {
+       "name": "장풍",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wkdtjdrb&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "우마리아",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=woomaria&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "정우정",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wjddnwjd81&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "오준석",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=fithone&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이동휘",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=dlehdgnl0728&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-06-g1",
+   "url": "https://www.megastudy.net/Entinfo/exam/2026/exam_common_new/Explain/Explain_ex.asp?seq=354&grade=1",
+   "status": "ok",
+   "page_title": "고1 6.3 학력평가 풀서비스",
+   "selector": "2026.6.4",
+   "exam_main_url": "https://www.megastudy.net/Entinfo/exam/2026/go1/Exam_main.asp?seq=354",
+   "note": "Selector link text is 6.4 but the page heading image reads 6.3. 장미리 (수학) and 이정민 (영어) blocks show no item links.",
+   "subjects": [
+    {
+     "subject": "국어",
+     "teachers": [
+      {
+       "name": "권선경",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=ksk814&dom_cd=1",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항(문법)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "박지빈",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jibin7251&dom_cd=1",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "나연진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jinyssam22&dom_cd=1",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "후반부",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "주미선",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mihoot&dom_cd=1",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전반부",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "수학",
+     "teachers": [
+      {
+       "name": "장미리",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=missjang93&dom_cd=2",
+       "items": []
+      },
+      {
+       "name": "하정민",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jungmin8618&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "차수호",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=daniel0666&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김재은",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wildspore21&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김희창",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hckim0203&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이지훈",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=ezhunmath&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "영어",
+     "teachers": [
+      {
+       "name": "김엄지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kimumji1203&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김범우",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kimbyumwoo3&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "후반부",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이정민",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=naampian1&dom_cd=2",
+       "items": []
+      },
+      {
+       "name": "민우",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=itisruud&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이혜승",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hyelloitsme&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "라라",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=megalara&dom_cd=2",
+       "items": [
+        {
+         "title": "듣기",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김지영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=sayyeah97&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "한국사",
+     "teachers": [
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204&dom_cd=9",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "통합사회",
+     "teachers": [
+      {
+       "name": "이다지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hellohw2&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "최적",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=deathology&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "윤재준(NEXtUS)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jaejun9906&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "통합과학",
+     "teachers": [
+      {
+       "name": "장풍",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wkdtjdrb&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "우마리아",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=woomaria&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "오준석",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=fithone&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이동휘",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=dlehdgnl0728&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-09-g1",
+   "url": "https://www.megastudy.net/Entinfo/exam/2026/exam_common_new/Explain/Explain_ex.asp?seq=358&grade=1",
+   "status": "ok",
+   "page_title": "고1 8.31 학력평가 풀서비스",
+   "selector": "2026.9.2",
+   "exam_main_url": "https://www.megastudy.net/Entinfo/exam/2026/go1/Exam_main.asp?seq=358",
+   "note": "Selector link text is 9.2 but the page heading image reads 8.31. One item (이정민 주요문항) is labelled \"9월 중순 공개\" instead of \"추후 공개\"; recorded as ready:false.",
+   "subjects": [
+    {
+     "subject": "국어",
+     "teachers": [
+      {
+       "name": "권선경",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=ksk814&dom_cd=1",
+       "items": [
+        {
+         "title": "주요문항(문법)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "나연진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jinyssam22&dom_cd=1",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "후반부",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "수학",
+     "teachers": [
+      {
+       "name": "장미리",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=missjang93&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "하정민",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jungmin8618&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "차수호",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=daniel0666&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김희창",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hckim0203&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "남혜영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=nhy0308&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "영어",
+     "teachers": [
+      {
+       "name": "김엄지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kimumji1203&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김범우",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kimbyumwoo3&dom_cd=2",
+       "items": [
+        {
+         "title": "후반부",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이정민",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=naampian1&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": false,
+         "pending_label": "9월 중순 공개"
+        }
+       ]
+      },
+      {
+       "name": "민우",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=itisruud&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        },
+        {
+         "title": "전반부",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이혜승",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hyelloitsme&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "라라",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=megalara&dom_cd=2",
+       "items": [
+        {
+         "title": "듣기",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김지영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=sayyeah97&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "한국사",
+     "teachers": [
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204&dom_cd=9",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "통합사회",
+     "teachers": [
+      {
+       "name": "이다지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hellohw2&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204&dom_cd=3",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307&dom_cd=3",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      },
+      {
+       "name": "최적",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=deathology&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이한아",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=minoeblli&dom_cd=3",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "윤재준(NEXtUS)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jaejun9906&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "통합과학",
+     "teachers": [
+      {
+       "name": "장풍",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wkdtjdrb&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "우마리아",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=woomaria&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "오준석",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=fithone&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이동휘",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=dlehdgnl0728&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-10-g1",
+   "url": "https://www.megastudy.net/Entinfo/exam/2026/exam_common_new/Explain/Explain_ex.asp?seq=361&grade=1",
+   "status": "ok",
+   "page_title": "고1 10.14 학력평가 풀서비스",
+   "selector": "2026.10.20",
+   "exam_main_url": "https://www.megastudy.net/Entinfo/exam/2026/go1/Exam_main.asp?seq=361",
+   "note": "Selector link text is 10.20 but the page heading image reads 10.14.",
+   "subjects": [
+    {
+     "subject": "국어",
+     "teachers": [
+      {
+       "name": "권선경",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=ksk814&dom_cd=1",
+       "items": [
+        {
+         "title": "주요문항(문법)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "나연진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jinyssam22&dom_cd=1",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "후반부",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "수학",
+     "teachers": [
+      {
+       "name": "장미리",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=missjang93&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      },
+      {
+       "name": "차수호",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=daniel0666&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김희창",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hckim0203&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "남혜영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=nhy0308&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "영어",
+     "teachers": [
+      {
+       "name": "김범우",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kimbyumwoo3&dom_cd=2",
+       "items": [
+        {
+         "title": "후반부",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      },
+      {
+       "name": "이정민",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=naampian1&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      },
+      {
+       "name": "민우",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=itisruud&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        },
+        {
+         "title": "전반부",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김지영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=sayyeah97&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "한국사",
+     "teachers": [
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204&dom_cd=9",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "통합사회",
+     "teachers": [
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204&dom_cd=3",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307&dom_cd=3",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      },
+      {
+       "name": "이한아",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=minoeblli&dom_cd=3",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "윤재준(NEXtUS)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jaejun9906&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "통합과학",
+     "teachers": [
+      {
+       "name": "장풍",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wkdtjdrb&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "우마리아",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=woomaria&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "강민웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=vudda77&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      },
+      {
+       "name": "오준석",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=fithone&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이동휘",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=dlehdgnl0728&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-03-g2",
+   "url": "https://www.megastudy.net/Entinfo/exam/2026/exam_common_new/Explain/Explain_ex.asp?seq=351&grade=2",
+   "status": "ok",
+   "page_title": "고2 3.26 학력평가 풀서비스",
+   "selector": "2026.3.24",
+   "exam_main_url": "https://www.megastudy.net/Entinfo/exam/2026/go2/Exam_main.asp?seq=351",
+   "note": "Selector link text is 3.24 but the page heading image reads 3.26.",
+   "subjects": [
+    {
+     "subject": "국어",
+     "teachers": [
+      {
+       "name": "박지빈",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jibin7251&dom_cd=1",
+       "items": [
+        {
+         "title": "후반부",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "주미선",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mihoot&dom_cd=1",
+       "items": [
+        {
+         "title": "전반부",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "수학",
+     "teachers": [
+      {
+       "name": "장미리",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=missjang93&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "차수호",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=daniel0666&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김재은",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wildspore21&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김희창",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hckim0203&dom_cd=2",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이지훈",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=ezhunmath&dom_cd=2",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "영어",
+     "teachers": [
+      {
+       "name": "김엄지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kimumji1203&dom_cd=2",
+       "items": [
+        {
+         "title": "후반부",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "민우",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=itisruud&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "라라",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=megalara&dom_cd=2",
+       "items": [
+        {
+         "title": "듣기",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이혜승",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hyelloitsme&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김지영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=sayyeah97&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "한국사",
+     "teachers": [
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204&dom_cd=9",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "통합사회",
+     "teachers": [
+      {
+       "name": "이다지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hellohw2&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204&dom_cd=3",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "최적",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=deathology&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "윤재준(NEXtUS)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jaejun9906&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "통합과학",
+     "teachers": [
+      {
+       "name": "장풍",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wkdtjdrb&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "배기범",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=goodwill96&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "고석용",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kodori15th&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "우마리아",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=woomaria&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "J&B",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jnbsci&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "총평+전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "한종철",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=gkswhdcjf&dom_cd=4",
+       "items": [
+        {
+         "title": "총평+전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "강민웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=vudda77&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "신승환",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=gch99709&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "정우정",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wjddnwjd81&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "오준석",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=fithone&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이동휘",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=dlehdgnl0728&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-06-g2",
+   "url": "https://www.megastudy.net/Entinfo/exam/2026/exam_common_new/Explain/Explain_ex.asp?seq=355&grade=2",
+   "status": "ok",
+   "page_title": "고2 6.3 학력평가 풀서비스",
+   "selector": "2026.6.4",
+   "exam_main_url": "https://www.megastudy.net/Entinfo/exam/2026/go2/Exam_main.asp?seq=355",
+   "note": "Selector link text is 6.4 but the page heading image reads 6.3. 장미리 (수학) block shows no item links.",
+   "subjects": [
+    {
+     "subject": "국어",
+     "teachers": [
+      {
+       "name": "박지빈",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jibin7251&dom_cd=1",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "후반부",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "나연진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jinyssam22&dom_cd=1",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "주미선",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mihoot&dom_cd=1",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전반부",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "수학",
+     "teachers": [
+      {
+       "name": "장미리",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=missjang93&dom_cd=2",
+       "items": []
+      },
+      {
+       "name": "하정민",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jungmin8618&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "차수호",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=daniel0666&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김재은",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wildspore21&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김희창",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hckim0203&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이지훈",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=ezhunmath&dom_cd=2",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "영어",
+     "teachers": [
+      {
+       "name": "김엄지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kimumji1203&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "후반부",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김범우",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kimbyumwoo3&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "민우",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=itisruud&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        },
+        {
+         "title": "전반부",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이혜승",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hyelloitsme&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "라라",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=megalara&dom_cd=2",
+       "items": [
+        {
+         "title": "듣기",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김지영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=sayyeah97&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김선덕",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=thedeok&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "한국사",
+     "teachers": [
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204&dom_cd=9",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "통합사회",
+     "teachers": [
+      {
+       "name": "이다지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hellohw2&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "최적",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=deathology&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "윤재준(NEXtUS)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jaejun9906&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "통합과학",
+     "teachers": [
+      {
+       "name": "장풍",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wkdtjdrb&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "J&B",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jnbsci&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "총평+전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "우마리아",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=woomaria&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "한종철",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=gkswhdcjf&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "박지향",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=pooh8190&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "강민웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=vudda77&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "오준석",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=fithone&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이동휘",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=dlehdgnl0728&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "신승환",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=gch99709&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-09-g2",
+   "url": "https://www.megastudy.net/Entinfo/exam/2026/exam_common_new/Explain/Explain_ex.asp?seq=359&grade=2",
+   "status": "ok",
+   "page_title": "고2 8.31 학력평가 풀서비스",
+   "selector": "2026.9.2",
+   "exam_main_url": "https://www.megastudy.net/Entinfo/exam/2026/go2/Exam_main.asp?seq=359",
+   "note": "Selector link text is 9.2 but the page heading image reads 8.31.",
+   "subjects": [
+    {
+     "subject": "국어",
+     "teachers": [
+      {
+       "name": "박지빈",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jibin7251&dom_cd=1",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "후반부",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "박리나",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=rinassam1108&dom_cd=1",
+       "items": [
+        {
+         "title": "주요문항(문법)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "주미선",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mihoot&dom_cd=1",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전반부",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "수학",
+     "teachers": [
+      {
+       "name": "장미리",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=missjang93&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "하정민",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jungmin8618&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "차수호",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=daniel0666&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김희창",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hckim0203&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "남혜영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=nhy0308&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "영어",
+     "teachers": [
+      {
+       "name": "김엄지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kimumji1203&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "후반부",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "민우",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=itisruud&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이혜승",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hyelloitsme&dom_cd=2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전반부",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "라라",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=megalara&dom_cd=2",
+       "items": [
+        {
+         "title": "듣기",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김지영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=sayyeah97&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김선덕",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=thedeok&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "한국사",
+     "teachers": [
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204&dom_cd=9",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "통합사회",
+     "teachers": [
+      {
+       "name": "이다지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hellohw2&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204&dom_cd=3",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307&dom_cd=3",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "최적",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=deathology&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이한아",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=minoeblli&dom_cd=3",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "윤재준(NEXtUS)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jaejun9906&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "통합과학",
+     "teachers": [
+      {
+       "name": "장풍",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wkdtjdrb&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "배기범",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=goodwill96&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "J&B",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jnbsci&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "고석용",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kodori15th&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      },
+      {
+       "name": "우마리아",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=woomaria&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "한종철",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=gkswhdcjf&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "박지향",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=pooh8190&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      },
+      {
+       "name": "강민웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=vudda77&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "오준석",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=fithone&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이동휘",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=dlehdgnl0728&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-10-g2",
+   "url": "https://www.megastudy.net/Entinfo/exam/2026/exam_common_new/Explain/Explain_ex.asp?seq=362&grade=2",
+   "status": "ok",
+   "page_title": "고2 10.14 학력평가 풀서비스",
+   "selector": "2026.10.20",
+   "exam_main_url": "https://www.megastudy.net/Entinfo/exam/2026/go2/Exam_main.asp?seq=362",
+   "note": "Selector link text is 10.20 but the page heading image reads 10.14.",
+   "subjects": [
+    {
+     "subject": "국어",
+     "teachers": [
+      {
+       "name": "박지빈",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jibin7251&dom_cd=1",
+       "items": [
+        {
+         "title": "후반부",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "나연진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jinyssam22&dom_cd=1",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "박리나",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=rinassam1108&dom_cd=1",
+       "items": [
+        {
+         "title": "주요문항(문법)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "주미선",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mihoot&dom_cd=1",
+       "items": [
+        {
+         "title": "전반부",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "수학",
+     "teachers": [
+      {
+       "name": "장미리",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=missjang93&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      },
+      {
+       "name": "차수호",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=daniel0666&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김희창",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hckim0203&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "남혜영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=nhy0308&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "영어",
+     "teachers": [
+      {
+       "name": "김엄지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kimumji1203&dom_cd=2",
+       "items": [
+        {
+         "title": "후반부",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "민우",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=itisruud&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이혜승",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hyelloitsme&dom_cd=2",
+       "items": [
+        {
+         "title": "전반부",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김지영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=sayyeah97&dom_cd=2",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "한국사",
+     "teachers": [
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204&dom_cd=9",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "통합사회",
+     "teachers": [
+      {
+       "name": "이다지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hellohw2&dom_cd=3",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      },
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204&dom_cd=3",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307&dom_cd=3",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이한아",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=minoeblli&dom_cd=3",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "윤재준(NEXtUS)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jaejun9906&dom_cd=3",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "통합과학",
+     "teachers": [
+      {
+       "name": "장풍",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wkdtjdrb&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "배기범",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=goodwill96&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "고석용",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kodori15th&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      },
+      {
+       "name": "우마리아",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=woomaria&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "강민웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=vudda77&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "오준석",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=fithone&dom_cd=4",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이동휘",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=dlehdgnl0728&dom_cd=4",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "독일어",
+     "teachers": [
+      {
+       "name": "민병필",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=minhur2003&dom_cd=6",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "일본어",
+     "teachers": [
+      {
+       "name": "이선옥",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=nogizzang&dom_cd=6",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-03-g3",
+   "url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/exam_common_new/Explain/Explain_ex.asp?seq=352",
+   "status": "ok",
+   "page_title": "고3 3.24 학력평가 풀서비스",
+   "selector": "2026.3.24",
+   "exam_main_url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/Exam_main.asp?seq=352",
+   "note": null,
+   "subjects": [
+    {
+     "subject": "국어",
+     "teachers": [
+      {
+       "name": "강민철",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=megabori",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "박석준",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=pysyh0425",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독서+문학 (공통)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김상훈",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kingofmega",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "정담온",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=giftedkor",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독서+문학 (공통)",
+         "ready": true
+        },
+        {
+         "title": "언어와 매체 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "최인호",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=memgacih",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "윤지영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=asblock",
+       "items": [
+        {
+         "title": "독서+문학 (공통)",
+         "ready": true
+        },
+        {
+         "title": "화법과 작문 (선택)",
+         "ready": true
+        },
+        {
+         "title": "언어와 매체 (선택)",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "수학",
+     "teachers": [
+      {
+       "name": "현우진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=woojinmath",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        },
+        {
+         "title": "미적분 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김기현",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kihyun6",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        },
+        {
+         "title": "미적분 (선택)",
+         "ready": true
+        },
+        {
+         "title": "기하 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김성은",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=megakse",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "양승진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=bulbaiyang1",
+       "items": [
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "강영찬",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=ycmath",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        },
+        {
+         "title": "미적분 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이승효",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=triptych",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        },
+        {
+         "title": "미적분 (선택)",
+         "ready": true
+        },
+        {
+         "title": "기하 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "민동휘",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mdhmathlab",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        },
+        {
+         "title": "미적분 (선택)",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "영어",
+     "teachers": [
+      {
+       "name": "김지영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=sayyeah97",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "또선생",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=megatddo",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김기철",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kichery",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김선덕",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=thedeok",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "고수현",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=suhyuneda3657",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김동영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=secondsense",
+       "items": [
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "라라",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=megalara",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "듣기",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "한국사",
+     "teachers": [
+      {
+       "name": "이다지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hellohw2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 생활과윤리",
+     "teachers": [
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "어준규",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=djwnsrb",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 윤리와사상",
+     "teachers": [
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "어준규",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=djwnsrb",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 한국지리",
+     "teachers": [
+      {
+       "name": "이기상",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=lksbutt",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 세계지리",
+     "teachers": [
+      {
+       "name": "이기상",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=lksbutt",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 동아시아사",
+     "teachers": [
+      {
+       "name": "이다지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hellohw2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 세계사",
+     "teachers": [
+      {
+       "name": "이다지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hellohw2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 정치와법",
+     "teachers": [
+      {
+       "name": "최적",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=deathology",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 사회문화",
+     "teachers": [
+      {
+       "name": "윤성훈",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kasuwon2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "최적",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=deathology",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "어준규",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=djwnsrb",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 물리학 I",
+     "teachers": [
+      {
+       "name": "배기범",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=goodwill96",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "강민웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=vudda77",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 화학 I",
+     "teachers": [
+      {
+       "name": "고석용",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kodori15th",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "정우정",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wjddnwjd81",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "우마리아",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=woomaria",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 생명과학 I",
+     "teachers": [
+      {
+       "name": "백호(J&B)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=bis100",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "총평+주요 문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "한종철",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=gkswhdcjf",
+       "items": [
+        {
+         "title": "총평+주요 문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "박지향",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=pooh8190",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "황민준",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hwssam",
+       "items": [
+        {
+         "title": "주요 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 지구과학 I",
+     "teachers": [
+      {
+       "name": "함석진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=cs6425",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-05-g3",
+   "url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/exam_common_new/Explain/Explain_ex.asp?seq=353",
+   "status": "ok",
+   "page_title": "고3 5.7 학력평가 풀서비스",
+   "selector": "2026.5.7",
+   "exam_main_url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/Exam_main.asp?seq=353",
+   "note": null,
+   "subjects": [
+    {
+     "subject": "국어",
+     "teachers": [
+      {
+       "name": "박석준",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=pysyh0425",
+       "items": [
+        {
+         "title": "독서+문학 (공통)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "정담온",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=giftedkor",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독서+문학 (공통)",
+         "ready": true
+        },
+        {
+         "title": "언어와 매체 (선택)",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "수학",
+     "teachers": [
+      {
+       "name": "이승효",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=triptych",
+       "items": [
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "민동휘",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mdhmathlab",
+       "items": [
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        },
+        {
+         "title": "미적분 (선택)",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "영어",
+     "teachers": [
+      {
+       "name": "김지영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=sayyeah97",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "한국사",
+     "teachers": [
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204",
+       "items": [
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 생활과윤리",
+     "teachers": [
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "어준규",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=djwnsrb",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 윤리와사상",
+     "teachers": [
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "어준규",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=djwnsrb",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 한국지리",
+     "teachers": [
+      {
+       "name": "이기상",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=lksbutt",
+       "items": [
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 세계지리",
+     "teachers": [
+      {
+       "name": "이기상",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=lksbutt",
+       "items": [
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 동아시아사",
+     "teachers": [
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204",
+       "items": [
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 세계사",
+     "teachers": [
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204",
+       "items": [
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 경제",
+     "teachers": [
+      {
+       "name": "우영호(NEXtUS)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=smartwyh",
+       "items": [
+        {
+         "title": "주요 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 물리학 I",
+     "teachers": [
+      {
+       "name": "강민웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=vudda77",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김성재",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kimsj01",
+       "items": [
+        {
+         "title": "주요 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 화학 I",
+     "teachers": [
+      {
+       "name": "고석용",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kodori15th",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "정우정",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wjddnwjd81",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "우마리아",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=woomaria",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 생명과학 I",
+     "teachers": [
+      {
+       "name": "백호(J&B)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=bis100",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "총평+주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 지구과학 I",
+     "teachers": [
+      {
+       "name": "함석진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=cs6425",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 화학 II",
+     "teachers": [
+      {
+       "name": "정우정",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wjddnwjd81",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-06-g3",
+   "url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/exam_common_new/Explain/Explain_ex.asp?seq=356",
+   "status": "ok",
+   "page_title": "고3 6.04 학력평가 풀서비스",
+   "selector": "2026.6.4",
+   "exam_main_url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/Exam_main.asp?seq=356",
+   "note": null,
+   "subjects": [
+    {
+     "subject": "국어",
+     "teachers": [
+      {
+       "name": "강민철",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=megabori",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이원준",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mysig21",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "박석준",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=pysyh0425",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독서+문학 (공통)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김상훈",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kingofmega",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "정담온",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=giftedkor",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독서+문학 (공통)",
+         "ready": true
+        },
+        {
+         "title": "화법과 작문 (선택)",
+         "ready": true
+        },
+        {
+         "title": "언어와 매체 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "최인호",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=memgacih",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독서+문학 (공통)",
+         "ready": true
+        },
+        {
+         "title": "언어와 매체 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "윤지영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=asblock",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독서+문학 (공통)",
+         "ready": true
+        },
+        {
+         "title": "화법과 작문 (선택)",
+         "ready": true
+        },
+        {
+         "title": "언어와 매체 (선택)",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "수학",
+     "teachers": [
+      {
+       "name": "현우진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=woojinmath",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        },
+        {
+         "title": "미적분 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김기현",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kihyun6",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        },
+        {
+         "title": "미적분 (선택)",
+         "ready": true
+        },
+        {
+         "title": "기하 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김성은",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=megakse",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "양승진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=bulbaiyang1",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        },
+        {
+         "title": "미적분 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "강영찬",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=ycmath",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        },
+        {
+         "title": "미적분 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "민동휘",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mdhmathlab",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        },
+        {
+         "title": "미적분 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이승효",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=triptych",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        },
+        {
+         "title": "미적분 (선택)",
+         "ready": true
+        },
+        {
+         "title": "기하 (선택)",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "영어",
+     "teachers": [
+      {
+       "name": "김지영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=sayyeah97",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "또선생",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=megatddo",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김기철",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kichery",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김선덕",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=thedeok",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "고수현",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=suhyuneda3657",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "라라",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=megalara",
+       "items": [
+        {
+         "title": "듣기",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "한국사",
+     "teachers": [
+      {
+       "name": "이다지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hellohw2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전 범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 생활과윤리",
+     "teachers": [
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "어준규",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=djwnsrb",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 윤리와사상",
+     "teachers": [
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "어준규",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=djwnsrb",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 한국지리",
+     "teachers": [
+      {
+       "name": "이기상",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=lksbutt",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전 범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "민정(NEXtUS)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=ringmj",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전 범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 세계지리",
+     "teachers": [
+      {
+       "name": "이기상",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=lksbutt",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전 범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "민정(NEXtUS)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=ringmj",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전 범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 동아시아사",
+     "teachers": [
+      {
+       "name": "이다지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hellohw2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 세계사",
+     "teachers": [
+      {
+       "name": "이다지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hellohw2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 경제",
+     "teachers": [
+      {
+       "name": "우영호(NEXtUS)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=smartwyh",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 정치와법",
+     "teachers": [
+      {
+       "name": "최적",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=deathology",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김용택",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hnp42w",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 사회문화",
+     "teachers": [
+      {
+       "name": "윤성훈",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kasuwon2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "최적",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=deathology",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "어준규",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=djwnsrb",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김용택",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hnp42w",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 물리학 I",
+     "teachers": [
+      {
+       "name": "배기범",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=goodwill96",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "강민웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=vudda77",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김성재",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kimsj01",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 화학 I",
+     "teachers": [
+      {
+       "name": "고석용",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kodori15th",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "정훈구(J&B)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjungu76",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "정우정",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wjddnwjd81",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "우마리아",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=woomaria",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 생명과학 I",
+     "teachers": [
+      {
+       "name": "백호(J&B)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=bis100",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "총평+전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "한종철",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=gkswhdcjf",
+       "items": [
+        {
+         "title": "총평+주요 문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "박지향",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=pooh8190",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "황민준",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hwssam",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 지구과학 I",
+     "teachers": [
+      {
+       "name": "장풍",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wkdtjdrb",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "함석진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=cs6425",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "총평+전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 화학 II",
+     "teachers": [
+      {
+       "name": "정우정",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wjddnwjd81",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 생명과학 II",
+     "teachers": [
+      {
+       "name": "백호(J&B)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=bis100",
+       "items": [
+        {
+         "title": "총평+전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "독일어 I",
+     "teachers": [
+      {
+       "name": "민병필",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=minhur2003",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "프랑스어 I",
+     "teachers": [
+      {
+       "name": "정수린",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jsl9202",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "스페인어 I",
+     "teachers": [
+      {
+       "name": "천예솔",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=chunyesol",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "중국어 I",
+     "teachers": [
+      {
+       "name": "박수진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=21cholic",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "일본어 I",
+     "teachers": [
+      {
+       "name": "이선옥",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=nogizzang",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "러시아어 I",
+     "teachers": [
+      {
+       "name": "빠샤",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=pashawhite",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "베트남어 I",
+     "teachers": [
+      {
+       "name": "홍빛나",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=qlcsk9581",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "한문 I",
+     "teachers": [
+      {
+       "name": "양훈식",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=shy3080",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-07-g3",
+   "url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/exam_common_new/Explain/Explain_ex.asp?seq=357",
+   "status": "ok",
+   "page_title": "고3 7.8 학력평가 풀서비스",
+   "selector": "2026.7.8",
+   "exam_main_url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/Exam_main.asp?seq=357",
+   "note": null,
+   "subjects": [
+    {
+     "subject": "국어",
+     "teachers": [
+      {
+       "name": "박석준",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=pysyh0425",
+       "items": [
+        {
+         "title": "독서+문학 (공통)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "정담온",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=giftedkor",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독서+문학 (공통)",
+         "ready": true
+        },
+        {
+         "title": "화법과 작문 (선택)",
+         "ready": true
+        },
+        {
+         "title": "언어와 매체 (선택)",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "수학",
+     "teachers": [
+      {
+       "name": "민동휘",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mdhmathlab",
+       "items": [
+        {
+         "title": "공통(수학I+수학II)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이승효",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=triptych",
+       "items": [
+        {
+         "title": "공통(수학I+수학II)",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "영어",
+     "teachers": [
+      {
+       "name": "김지영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=sayyeah97",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "한국사",
+     "teachers": [
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204",
+       "items": [
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 생활과윤리",
+     "teachers": [
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요 문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "어준규",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=djwnsrb",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 윤리와사상",
+     "teachers": [
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요 문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "어준규",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=djwnsrb",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 한국지리",
+     "teachers": [
+      {
+       "name": "이기상",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=lksbutt",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 세계지리",
+     "teachers": [
+      {
+       "name": "이기상",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=lksbutt",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 동아시아사",
+     "teachers": [
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204",
+       "items": [
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 세계사",
+     "teachers": [
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204",
+       "items": [
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 경제",
+     "teachers": [
+      {
+       "name": "우영호(NEXtUS)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=smartwyh",
+       "items": [
+        {
+         "title": "전 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 물리학 I",
+     "teachers": [
+      {
+       "name": "강민웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=vudda77",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전 범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 화학 I",
+     "teachers": [
+      {
+       "name": "정우정",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wjddnwjd81",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 생명과학 I",
+     "teachers": [
+      {
+       "name": "백호(J&B)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=bis100",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "총평+주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 지구과학 I",
+     "teachers": [
+      {
+       "name": "함석진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=cs6425",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "총평+전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 화학 II",
+     "teachers": [
+      {
+       "name": "정우정",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wjddnwjd81",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 생명과학 II",
+     "teachers": [
+      {
+       "name": "백호(J&B)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=bis100",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "총평+주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-09-g3",
+   "url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/exam_common_new/Explain/Explain_ex.asp?seq=360",
+   "status": "ok",
+   "page_title": "고3 9.02 학력평가 풀서비스",
+   "selector": "2026.9.2",
+   "exam_main_url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/Exam_main.asp?seq=360",
+   "note": null,
+   "subjects": [
+    {
+     "subject": "국어",
+     "teachers": [
+      {
+       "name": "강민철",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=megabori",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이원준",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mysig21",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "박석준",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=pysyh0425",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독서+문학 (공통)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "정담온",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=giftedkor",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독서+문학 (공통)",
+         "ready": true
+        },
+        {
+         "title": "화법과 작문 (선택)",
+         "ready": true
+        },
+        {
+         "title": "언어와 매체 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "최인호",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=memgacih",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독서+문학 (공통)",
+         "ready": true
+        },
+        {
+         "title": "언어와 매체 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "윤지영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=asblock",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독서+문학 (공통)",
+         "ready": true
+        },
+        {
+         "title": "화법과 작문 (선택)",
+         "ready": true
+        },
+        {
+         "title": "언어와 매체 (선택)",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "수학",
+     "teachers": [
+      {
+       "name": "김기현",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kihyun6",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        },
+        {
+         "title": "미적분 (선택)",
+         "ready": true
+        },
+        {
+         "title": "기하 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김성은",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=megakse",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        },
+        {
+         "title": "미적분 (선택)",
+         "ready": true
+        },
+        {
+         "title": "기하 (선택)",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      },
+      {
+       "name": "양승진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=bulbaiyang1",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        },
+        {
+         "title": "미적분 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "강영찬",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=ycmath",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        },
+        {
+         "title": "미적분 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "민동휘",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mdhmathlab",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이승효",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=triptych",
+       "items": [
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "영어",
+     "teachers": [
+      {
+       "name": "김지영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=sayyeah97",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "또선생",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=megatddo",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김기철",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kichery",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김선덕",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=thedeok",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "고수현",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=suhyuneda3657",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김동영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=secondsense",
+       "items": [
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "라라",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=megalara",
+       "items": [
+        {
+         "title": "듣기",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "한국사",
+     "teachers": [
+      {
+       "name": "이다지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hellohw2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 생활과윤리",
+     "teachers": [
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전 문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "어준규",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=djwnsrb",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 윤리와사상",
+     "teachers": [
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전 문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "어준규",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=djwnsrb",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 한국지리",
+     "teachers": [
+      {
+       "name": "이기상",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=lksbutt",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "민정(NEXtUS)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=ringmj",
+       "items": [
+        {
+         "title": "전 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 세계지리",
+     "teachers": [
+      {
+       "name": "이기상",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=lksbutt",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "민정(NEXtUS)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=ringmj",
+       "items": [
+        {
+         "title": "전 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 동아시아사",
+     "teachers": [
+      {
+       "name": "이다지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hellohw2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 세계사",
+     "teachers": [
+      {
+       "name": "이다지",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hellohw2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 경제",
+     "teachers": [
+      {
+       "name": "우영호(NEXtUS)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=smartwyh",
+       "items": [
+        {
+         "title": "주요 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 정치와법",
+     "teachers": [
+      {
+       "name": "최적",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=deathology",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김용택",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hnp42w",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 사회문화",
+     "teachers": [
+      {
+       "name": "윤성훈",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kasuwon2",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "최적",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=deathology",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "어준규",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=djwnsrb",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김용택",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hnp42w",
+       "items": [
+        {
+         "title": "전 문항",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 물리학 I",
+     "teachers": [
+      {
+       "name": "배기범",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=goodwill96",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요 문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "강민웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=vudda77",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김성재",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kimsj01",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 화학 I",
+     "teachers": [
+      {
+       "name": "고석용",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kodori15th",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "정훈구(J&B)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjungu76",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "정우정",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wjddnwjd81",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 생명과학 I",
+     "teachers": [
+      {
+       "name": "백호(J&B)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=bis100",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "박지향",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=pooh8190",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "황민준",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=hwssam",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "주요 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 지구과학 I",
+     "teachers": [
+      {
+       "name": "함석진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=cs6425",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "총평+전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 물리학 II",
+     "teachers": [
+      {
+       "name": "배기범",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=goodwill96",
+       "items": [
+        {
+         "title": "주요 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 화학 II",
+     "teachers": [
+      {
+       "name": "정우정",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wjddnwjd81",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 생명과학 II",
+     "teachers": [
+      {
+       "name": "백호(J&B)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=bis100",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "독일어 I",
+     "teachers": [
+      {
+       "name": "민병필",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=minhur2003",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "프랑스어 I",
+     "teachers": [
+      {
+       "name": "정수린",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jsl9202",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "스페인어 I",
+     "teachers": [
+      {
+       "name": "천예솔",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=chunyesol",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "중국어 I",
+     "teachers": [
+      {
+       "name": "박수진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=21cholic",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "일본어 I",
+     "teachers": [
+      {
+       "name": "이선옥",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=nogizzang",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "베트남어 I",
+     "teachers": [
+      {
+       "name": "홍빛나",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=qlcsk9581",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "한문 I",
+     "teachers": [
+      {
+       "name": "양훈식",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=shy3080",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-10-g3",
+   "url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/exam_common_new/Explain/Explain_ex.asp?seq=363",
+   "status": "ok",
+   "page_title": "고3 10.20 학력평가 풀서비스",
+   "selector": "2026.10.20",
+   "exam_main_url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/Exam_main.asp?seq=363",
+   "note": null,
+   "subjects": [
+    {
+     "subject": "국어",
+     "teachers": [
+      {
+       "name": "정담온",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=giftedkor",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독서+문학 (공통)",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "수학",
+     "teachers": [
+      {
+       "name": "민동휘",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mdhmathlab",
+       "items": [
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "영어",
+     "teachers": [
+      {
+       "name": "김지영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=sayyeah97",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "한국사",
+     "teachers": [
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204",
+       "items": [
+        {
+         "title": "전 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 생활과윤리",
+     "teachers": [
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307",
+       "items": [
+        {
+         "title": "주요 문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "어준규",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=djwnsrb",
+       "items": [
+        {
+         "title": "주요 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 윤리와사상",
+     "teachers": [
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307",
+       "items": [
+        {
+         "title": "주요 문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "어준규",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=djwnsrb",
+       "items": [
+        {
+         "title": "주요 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 한국지리",
+     "teachers": [
+      {
+       "name": "이기상",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=lksbutt",
+       "items": [
+        {
+         "title": "주요 문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "민정(NEXtUS)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=ringmj",
+       "items": [
+        {
+         "title": "주요 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 세계지리",
+     "teachers": [
+      {
+       "name": "이기상",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=lksbutt",
+       "items": [
+        {
+         "title": "주요 문항",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "민정(NEXtUS)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=ringmj",
+       "items": [
+        {
+         "title": "주요 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 동아시아사",
+     "teachers": [
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204",
+       "items": [
+        {
+         "title": "전 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 세계사",
+     "teachers": [
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204",
+       "items": [
+        {
+         "title": "전 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 경제",
+     "teachers": [
+      {
+       "name": "우영호(NEXtUS)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=smartwyh",
+       "items": [
+        {
+         "title": "전 문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 물리학 I",
+     "teachers": [
+      {
+       "name": "강민웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=vudda77",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 화학 I",
+     "teachers": [
+      {
+       "name": "정우정",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wjddnwjd81",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 지구과학 I",
+     "teachers": [
+      {
+       "name": "함석진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=cs6425",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 화학 II",
+     "teachers": [
+      {
+       "name": "정우정",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wjddnwjd81",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "독일어 I",
+     "teachers": [
+      {
+       "name": "민병필",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=minhur2003",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "스페인어 I",
+     "teachers": [
+      {
+       "name": "천예솔",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=chunyesol",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "일본어 I",
+     "teachers": [
+      {
+       "name": "이선옥",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=nogizzang",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "한문 I",
+     "teachers": [
+      {
+       "name": "양훈식",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=shy3080",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "2026-11-g3",
+   "url": "https://www.megastudy.net/Entinfo/2027_jiwon/exam/exam_common_new/Explain/Explain_ex.asp?seq=364",
+   "status": "ok",
+   "page_title": "고3 2027학년도 수능 풀서비스",
+   "selector": "2026-11-19",
+   "exam_main_url": "https://www.megastudy.net/Entinfo/2027_jiwon/exam/Exam_main.asp?seq=364",
+   "note": null,
+   "subjects": [
+    {
+     "subject": "국어",
+     "teachers": [
+      {
+       "name": "박석준",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=pysyh0425",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "정담온",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=giftedkor",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독서+문학 (공통)",
+         "ready": true
+        },
+        {
+         "title": "언어와 매체 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "최인호",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=memgacih",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독서+문학 (공통)",
+         "ready": true
+        },
+        {
+         "title": "언어와 매체 (선택)",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      },
+      {
+       "name": "윤지영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=asblock",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "독서+문학 (공통)",
+         "ready": true
+        },
+        {
+         "title": "화법과 작문 (선택)",
+         "ready": true
+        },
+        {
+         "title": "언어와 매체 (선택)",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "수학",
+     "teachers": [
+      {
+       "name": "김성은",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=megakse",
+       "items": [
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "이승효",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=triptych",
+       "items": [
+        {
+         "title": "수학I+수학II (공통)",
+         "ready": false,
+         "pending_label": "추후 공개"
+        },
+        {
+         "title": "확률과 통계 (선택)",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "영어",
+     "teachers": [
+      {
+       "name": "김지영",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=sayyeah97",
+       "items": [
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김기철",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=kichery",
+       "items": [
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      },
+      {
+       "name": "김선덕",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=thedeok",
+       "items": [
+        {
+         "title": "독해",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      },
+      {
+       "name": "고수현",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=suhyuneda3657",
+       "items": [
+        {
+         "title": "독해",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "한국사",
+     "teachers": [
+      {
+       "name": "김종웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=mp1204",
+       "items": [
+        {
+         "title": "전문항",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 생활과윤리",
+     "teachers": [
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307",
+       "items": [
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "사회 > 윤리와사상",
+     "teachers": [
+      {
+       "name": "김종익",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jjong3307",
+       "items": [
+        {
+         "title": "전문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 물리학 I",
+     "teachers": [
+      {
+       "name": "강민웅",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=vudda77",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 화학 I",
+     "teachers": [
+      {
+       "name": "정우정",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wjddnwjd81",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 생명과학 I",
+     "teachers": [
+      {
+       "name": "백호(J&B)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=bis100",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "공개 총평",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 화학 II",
+     "teachers": [
+      {
+       "name": "정우정",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=wjddnwjd81",
+       "items": [
+        {
+         "title": "주요문항",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "과학 > 생명과학 II",
+     "teachers": [
+      {
+       "name": "백호(J&B)",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=bis100",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "공개 총평",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "독일어 I",
+     "teachers": [
+      {
+       "name": "민병필",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=minhur2003",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "프랑스어 I",
+     "teachers": [
+      {
+       "name": "정수린",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=jsl9202",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "스페인어 I",
+     "teachers": [
+      {
+       "name": "천예솔",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=chunyesol",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "중국어 I",
+     "teachers": [
+      {
+       "name": "박수진",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=21cholic",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "일본어 I",
+     "teachers": [
+      {
+       "name": "이선옥",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=nogizzang",
+       "items": [
+        {
+         "title": "총평",
+         "ready": true
+        },
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "러시아어 I",
+     "teachers": [
+      {
+       "name": "빠샤",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=pashawhite",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "베트남어 I",
+     "teachers": [
+      {
+       "name": "홍빛나",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=qlcsk9581",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": false,
+         "pending_label": "추후 공개"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "subject": "한문 I",
+     "teachers": [
+      {
+       "name": "양훈식",
+       "teacher_url": "https://www.megastudy.net/teacher_v2/main.asp?tec_cd=shy3080",
+       "items": [
+        {
+         "title": "전범위",
+         "ready": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

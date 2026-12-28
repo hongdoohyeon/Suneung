@@ -13,6 +13,11 @@
   시행일은 이투스 풀서비스 '시험 선택' 목록에서 2026-12-27 확인한 값(아래 ETOOS_DATES).
   고1·2 는 같은 주소에 Grd=1 을 넣어도 고3 화면이 떠서 넣지 않는다.
 
+- 메가스터디: 회차별 해설강의 페이지(/Entinfo/.../Explain/Explain_ex.asp?seq=N). 메가스터디는 올해 회차만
+  남겨 둔다(2026-12-28 확인: 고3 2027학년도 7회, 고1·2 2026년 4회씩). data/raw/lectures/megastudy.json.
+  키는 '시험 선택' 목록 날짜로 정한다('추후 공개'·'9월 중순 공개'는 준비중으로 뺀다).
+- EBSi: 시험·과목마다 강좌 페이지(data/raw/lectures/ebsi.json). 학평은 시험 이름의 월로 맞춘다.
+
 매칭 키 = (시행연도 examYear, 월 month, 학년). 수능·모평(typeGroup suneung)은 학년 3.
 사이트 회차와 월이 다르면(예: 2023 고3 'apr' vs 기관 5월) 링크를 만들지 않는다.
 
@@ -39,7 +44,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DAESUNG = ROOT / 'data/raw/academy-cuts/daesung.json'
 OUT = ROOT / 'data/lecture-links.json'
 OUT_INDEX = ROOT / 'data/lecture-index.json'
-RAW = {'대성마이맥': ROOT / 'data/raw/lectures/daesung.json', '이투스': ROOT / 'data/raw/lectures/etoos.json'}
+RAW = {'대성마이맥': ROOT / 'data/raw/lectures/daesung.json', '이투스': ROOT / 'data/raw/lectures/etoos.json',
+       '메가스터디': ROOT / 'data/raw/lectures/megastudy.json'}
 RAW_EBSI = ROOT / 'data/raw/lectures/ebsi.json'
 EBSI_LIST = 'https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D{g}00'   # 학년별 기출문제 목록(회차 전체 보기)
 EBSI_COURSE = re.compile(r'^https://www\.ebsi\.co\.kr/ebs/lms/lmsx/retrieveSbjtDtl\.ebs\?courseId=S\d+$')
@@ -55,7 +61,11 @@ ETOOS_DATES = {
     2025: {3: '0326', 5: '0508', 6: '0604', 7: '0710', 9: '0903', 10: '1014', 11: '1113'},
     2026: {3: '0324', 5: '0507', 6: '0604', 7: '0708', 9: '0902', 10: '1020', 11: '1119'},
 }
-CHECKED = '2026-12-27'
+CHECKED = '2026-12-28'
+
+# 사이트 회차 키와 기관 시행월이 다른 회차. 2023 고3 '4월 학력평가'는 2023-05-10 에 시행됐다
+# (EBSi 시리즈 목록 '2023학년도 고3 4월 학력평가' 시행 2023-05, 대성·이투스 5.10). 사이트는 2023-04-g3 로 둔다.
+KEY_ALIAS = {'2023-05-g3': '2023-04-g3'}
 
 
 _ROMAN = {'I': 'Ⅰ', 'II': 'Ⅱ', '1': 'Ⅰ', '2': 'Ⅱ', 'Ⅰ': 'Ⅰ', 'Ⅱ': 'Ⅱ'}
@@ -73,6 +83,7 @@ AREA_ORDER = ['국어', '수학', '영어', '한국사', '통합사회', '통합
 def norm_subject(raw: str) -> str:
     """기관 페이지 과목 이름 → 사이트 표기. 모르는 이름은 공백만 빼고 그대로."""
     s = re.sub(r'\s+', '', raw or '')
+    s = re.sub(r'^(사회|과학)>', '', s)          # 메가스터디 표기 예: 사회 > 생활과윤리
     for sci in _SCI:
         m = re.fullmatch(sci + r'(I|II|1|2|Ⅰ|Ⅱ)', s)
         if m:
@@ -111,6 +122,8 @@ def load_lectures() -> dict:
             rows = []
             for subj in page.get('subjects') or []:
                 name = norm_subject(subj.get('subject'))
+                if src == '메가스터디' and name in ('사회', '과학') and not page['key'].endswith('g3'):
+                    name = '통합' + name            # 고1·2 메가스터디 3월 화면은 통합사회·통합과학을 '사회'·'과학'으로 적는다
                 for t in subj.get('teachers') or []:
                     if not t.get('name'):
                         continue
@@ -141,8 +154,14 @@ def load_ebsi() -> dict:
         if not m or int(m.group(1)) == 0 or not c.get('held') or not c.get('teacher'):
             continue
         y, mo = map(int, c['held'].split('-'))
-        t = c['teacher'].strip()
-        t = re.sub(r'^\[연합\]\s*(.+)$', r'\1 (연합 강좌)', t)
+        lm = re.search(r'고\d\s*(\d{1,2})월\s*학력평가', c.get('exam_label') or '')
+        if lm:      # 학평은 시험 이름의 월로 맞춘다(2023 고3 4월 학평은 5월, 고1·2 11월 학평은 12월에 시행)
+            mo = int(lm.group(1))
+        names = [n.strip() for n in c.get('teachers') or [] if n and n.strip()]
+        if names:   # 연합 강좌 중 강좌 페이지에서 강사 목록을 읽은 것은 모두 적는다
+            t = ', '.join(names)
+        else:
+            t = re.sub(r'^\[연합\]\s*(.+)$', r'\1 (연합 강좌)', c['teacher'].strip())
         row = {'subject': norm_subject(c.get('subject')), 'teacher': t, 'items': [f'강의 {int(m.group(1))}개'],
                'url': c['course_url']}
         out.setdefault(key(y, mo, int(c['grade'])), []).append(row)
@@ -185,7 +204,12 @@ def main() -> None:
     for k, rows in load_ebsi().items():
         rounds.setdefault(k, []).append({'source': 'EBSi', 'url': EBSI_LIST.format(g=k[-1]), 'lectures': rows})
 
-    order = {'EBSi': 0, '대성마이맥': 1, '이투스': 2}
+    mega = json.loads(RAW['메가스터디'].read_text(encoding='utf-8')) if RAW['메가스터디'].exists() else {'pages': []}
+    for page in mega['pages']:
+        if page.get('status') == 'ok':
+            rounds.setdefault(page['key'], []).append({'source': '메가스터디', 'url': page['url']})
+
+    order = {'EBSi': 0, '메가스터디': 1, '대성마이맥': 2, '이투스': 3}
     lectures = load_lectures()
     n_rows = 0
     for k, v in rounds.items():
@@ -198,6 +222,12 @@ def main() -> None:
             if got and got['url'] == x['url'] and got['rows']:      # 같은 주소를 연 기록만 붙인다
                 x['lectures'] = got['rows']
                 n_rows += len(got['rows'])
+    for a, b in KEY_ALIAS.items():
+        if a in rounds:
+            rounds.setdefault(b, [])
+            have = {x['source'] for x in rounds[b]}
+            rounds[b] += [x for x in rounds.pop(a) if x['source'] not in have]
+            rounds[b].sort(key=lambda x: order.get(x['source'], 9))
     out = {
         '_meta': {
             'description': '상세 페이지 해설강의 탭(회차 단위). 키 = 시행연도-월-g학년. lectures = 그 회차 페이지에 보인 과목·강사·강의.',

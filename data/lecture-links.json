@@ -1,12 +1,66 @@
 {
  "_meta": {
   "description": "상세 페이지 해설강의 탭(회차 단위). 키 = 시행연도-월-g학년. lectures = 그 회차 페이지에 보인 과목·강사·강의.",
-  "checked": "2026-12-27",
+  "checked": "2026-12-28",
   "build": "python3 scripts/build-lecture-links.py",
   "note": "링크만 건다(영상·이미지 가져오지 않음). 확인한 날 올라와 있던 강의만 넣는다(준비중 제외)."
  },
  "rounds": {
   "2023-03-g1": [
+   {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D100",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "한병훈 (연합 강좌)",
+      "items": [
+       "강의 4개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000036"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김현준 (연합 강좌)",
+      "items": [
+       "강의 3개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000037"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지우 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000038"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "이충모",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000039"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "권윤복",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000040"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김청해",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000041"
+     }
+    ]
+   },
    {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=364&gtab=1",
@@ -30,6 +84,148 @@
   ],
   "2023-03-g2": [
    {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D200",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "명지희 (연합 강좌)",
+      "items": [
+       "강의 4개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000042"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란 (연합 강좌)",
+      "items": [
+       "강의 3개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000043"
+     },
+     {
+      "subject": "영어",
+      "teacher": "조명훈 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000044"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김준우",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000045"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김상권",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000046"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "최양진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000047"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "민병권",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000048"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이진웅",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000049"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이충모",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000053"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "박세훈",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000054"
+     },
+     {
+      "subject": "경제",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000051"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "김민정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000050"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박민아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000052"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김유경",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000055"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "김진희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000056"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "나빛나",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000057"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "양은혜",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000058"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=363&gtab=1",
     "lectures": [
@@ -51,6 +247,148 @@
    }
   ],
   "2023-03-g3": [
+   {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D300",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "남궁민 (연합 강좌)",
+      "items": [
+       "강의 6개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000059"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이하영 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000060"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000061"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "최태성",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000062"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김상권",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000063"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000066"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000067"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000068"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000069"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000070"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000071"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000065"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000064"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "차영",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000072"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000073"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "박소현",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000074"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000075"
+     }
+    ]
+   },
    {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=362&gtab=1",
@@ -702,7 +1040,181 @@
     ]
    }
   ],
-  "2023-05-g3": [
+  "2023-04-g3": [
+   {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D300",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "최서희 (연합 강좌)",
+      "items": [
+       "강의 6개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000145"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서지나 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000146"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000147"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "이충모",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000148"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김상권",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000149"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "최양진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000152"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이다은",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000153"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이진웅",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000154"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이충모",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000155"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "박세훈",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000156"
+     },
+     {
+      "subject": "경제",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000157"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "김민정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000151"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄 (연합 강좌)",
+      "items": [
+       "강의 2개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000150"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "차영",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000158"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000160"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강예람",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000162"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000164"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000159"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "손은정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000161"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "변춘수",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000163"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "한성헌",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000165"
+     }
+    ]
+   },
    {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=366&gtab=1",
@@ -1074,6 +1586,60 @@
   ],
   "2023-06-g1": [
    {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D100",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "한병훈 (연합 강좌)",
+      "items": [
+       "강의 4개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000273"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이민지 (연합 강좌)",
+      "items": [
+       "강의 3개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000274"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지우 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000275"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "이충모",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000276"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000277"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김청해",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000278"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=372&gtab=1",
     "lectures": [
@@ -1103,6 +1669,148 @@
   ],
   "2023-06-g2": [
    {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D200",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "명지희 (연합 강좌)",
+      "items": [
+       "강의 4개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000279"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란 (연합 강좌)",
+      "items": [
+       "강의 3개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000280"
+     },
+     {
+      "subject": "영어",
+      "teacher": "조명훈 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000281"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김준우",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000282"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김상권",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000283"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "최양진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000286"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "민병권",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000287"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000288"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이충모",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000289"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "박세훈",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000290"
+     },
+     {
+      "subject": "경제",
+      "teacher": "최영희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000291"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "김민정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000285"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박민아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000284"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김유경",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000292"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "김청해",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000293"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강예람",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000294"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "서인혜",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000295"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=371&gtab=1",
     "lectures": [
@@ -1124,6 +1832,300 @@
    }
   ],
   "2023-06-g3": [
+   {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D300",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "남궁민 (연합 강좌)",
+      "items": [
+       "강의 6개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000296"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정종영 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000297"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000298"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "최태성",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000299"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000300"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000303"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000304"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000305"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000306"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000307"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000308"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000302"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000301"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "차영",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000309"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000311"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "박소현",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000313"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000315"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000310"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "손은정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000312"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "변춘수",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000314"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "한성헌",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000316"
+     },
+     {
+      "subject": "성공적인 직업생활",
+      "teacher": "고종남",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000317"
+     },
+     {
+      "subject": "농업 기초 기술",
+      "teacher": "공현조",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000318"
+     },
+     {
+      "subject": "공업 일반",
+      "teacher": "최혜진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000319"
+     },
+     {
+      "subject": "상업 경제",
+      "teacher": "강은정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000320"
+     },
+     {
+      "subject": "수산·해운 산업 기초",
+      "teacher": "이영후",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000321"
+     },
+     {
+      "subject": "인간 발달",
+      "teacher": "류계라",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000322"
+     },
+     {
+      "subject": "독일어",
+      "teacher": "김은경",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000323"
+     },
+     {
+      "subject": "프랑스어",
+      "teacher": "한성진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000324"
+     },
+     {
+      "subject": "스페인어",
+      "teacher": "안주희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000325"
+     },
+     {
+      "subject": "중국어",
+      "teacher": "이승해",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000326"
+     },
+     {
+      "subject": "일본어",
+      "teacher": "권혜영",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000327"
+     },
+     {
+      "subject": "러시아어",
+      "teacher": "박소윤",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000328"
+     },
+     {
+      "subject": "아랍어",
+      "teacher": "이인섭",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000329"
+     },
+     {
+      "subject": "베트남어",
+      "teacher": "이강우",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000330"
+     },
+     {
+      "subject": "한문",
+      "teacher": "김재호",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000331"
+     }
+    ]
+   },
    {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=370&gtab=1",
@@ -1914,6 +2916,180 @@
   ],
   "2023-07-g3": [
    {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D300",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "최서희 (연합 강좌)",
+      "items": [
+       "강의 6개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000354"
+     },
+     {
+      "subject": "수학",
+      "teacher": "최은진 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000355"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000356"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김준우",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000357"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000358"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000361"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000362"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000363"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000364"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000365"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000366"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000360"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000359"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김유경",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000367"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000369"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "조은희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000371"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "양은혜",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000373"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장동호",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000368"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "양진석",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000370"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "이주연",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000372"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "한성헌",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000374"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=373&gtab=1",
     "lectures": [
@@ -2251,6 +3427,60 @@
   ],
   "2023-09-g1": [
    {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D100",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "한병훈 (연합 강좌)",
+      "items": [
+       "강의 4개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000467"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이민지",
+      "items": [
+       "강의 3개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000468"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지우 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000469"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "이충모",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000470"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000471"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김청해",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000472"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=376&gtab=1",
     "lectures": [
@@ -2287,6 +3517,148 @@
   ],
   "2023-09-g2": [
    {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D200",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "장재혁 (연합 강좌)",
+      "items": [
+       "강의 4개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000473"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란 (연합 강좌)",
+      "items": [
+       "강의 3개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000474"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김용지 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000475"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김준우",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000476"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김상권",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000477"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "최양진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000480"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "민병권",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000481"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000482"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이충모",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000483"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "박세훈",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000484"
+     },
+     {
+      "subject": "경제",
+      "teacher": "최영희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000485"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "김민정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000479"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박민아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000478"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김유경",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000486"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "김청해",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000487"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "조은희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000488"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "양은혜",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000489"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=375&gtab=1",
     "lectures": [
@@ -2301,6 +3673,300 @@
    }
   ],
   "2023-09-g3": [
+   {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D300",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "남궁민 (연합 강좌)",
+      "items": [
+       "강의 6개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000490"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정종영 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000491"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000492"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김준우",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000493"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000494"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000497"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000498"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000499"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000500"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000501"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000502"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000496"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000495"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "차영",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000503"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000505"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "박소현",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000507"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000509"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000504"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "손은정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000506"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "이주연",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000508"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "한성헌",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000510"
+     },
+     {
+      "subject": "성공적인 직업생활",
+      "teacher": "고종남",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000511"
+     },
+     {
+      "subject": "농업 기초 기술",
+      "teacher": "공현조",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000512"
+     },
+     {
+      "subject": "공업 일반",
+      "teacher": "최혜진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000513"
+     },
+     {
+      "subject": "상업 경제",
+      "teacher": "강은정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000514"
+     },
+     {
+      "subject": "수산·해운 산업 기초",
+      "teacher": "이영후",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000515"
+     },
+     {
+      "subject": "인간 발달",
+      "teacher": "류계라",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000516"
+     },
+     {
+      "subject": "독일어",
+      "teacher": "김은경",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000517"
+     },
+     {
+      "subject": "프랑스어",
+      "teacher": "한성진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000518"
+     },
+     {
+      "subject": "스페인어",
+      "teacher": "안주희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000519"
+     },
+     {
+      "subject": "중국어",
+      "teacher": "이승해",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000520"
+     },
+     {
+      "subject": "일본어",
+      "teacher": "권혜영",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000521"
+     },
+     {
+      "subject": "러시아어",
+      "teacher": "박소윤",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000522"
+     },
+     {
+      "subject": "아랍어",
+      "teacher": "이인섭",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000523"
+     },
+     {
+      "subject": "베트남어",
+      "teacher": "이강우",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000524"
+     },
+     {
+      "subject": "한문",
+      "teacher": "김재호",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000525"
+     }
+    ]
+   },
    {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=374&gtab=1",
@@ -3092,6 +4758,284 @@
   ],
   "2023-10-g3": [
    {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D300",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "남궁민 (연합 강좌)",
+      "items": [
+       "강의 6개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000567"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정종영 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000568"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000569"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김준우",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000570"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000571"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000574"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000575"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000576"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000577"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000578"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000579"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000573"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000572"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김유경",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000580"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "김진희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000582"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "조은희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000584"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000586"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000581"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "손은정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000583"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "이주연",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000585"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "한성헌",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000587"
+     },
+     {
+      "subject": "성공적인 직업생활",
+      "teacher": "고종남",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000588"
+     },
+     {
+      "subject": "농업 기초 기술",
+      "teacher": "공현조",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000589"
+     },
+     {
+      "subject": "공업 일반",
+      "teacher": "최혜진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000590"
+     },
+     {
+      "subject": "상업 경제",
+      "teacher": "강은정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000591"
+     },
+     {
+      "subject": "수산·해운 산업 기초",
+      "teacher": "이영후",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000592"
+     },
+     {
+      "subject": "인간 발달",
+      "teacher": "류계라",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000593"
+     },
+     {
+      "subject": "독일어",
+      "teacher": "김은경",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000594"
+     },
+     {
+      "subject": "프랑스어",
+      "teacher": "한성진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000595"
+     },
+     {
+      "subject": "스페인어",
+      "teacher": "안주희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000596"
+     },
+     {
+      "subject": "중국어",
+      "teacher": "이승해",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000597"
+     },
+     {
+      "subject": "일본어",
+      "teacher": "권혜영",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000598"
+     },
+     {
+      "subject": "러시아어",
+      "teacher": "박소윤",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000599"
+     },
+     {
+      "subject": "한문",
+      "teacher": "김재호",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000600"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=377&gtab=1",
     "lectures": [
@@ -3397,7 +5341,605 @@
     ]
    }
   ],
+  "2023-11-g1": [
+   {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D100",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "명지희 (연합 강좌)",
+      "items": [
+       "강의 4개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000754"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김현준 (연합 강좌)",
+      "items": [
+       "강의 3개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000755"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김보라 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000756"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "정선아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000757"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000758"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김청해",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000759"
+     }
+    ]
+   }
+  ],
+  "2023-11-g2": [
+   {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D200",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "한병훈 (연합 강좌)",
+      "items": [
+       "강의 4개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000760"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란 (연합 강좌)",
+      "items": [
+       "강의 3개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000761"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김보라 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000762"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김준우",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000763"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김상권",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000764"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "강승희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000767"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "민병권",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000768"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000769"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이충모",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000770"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "박세훈",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000771"
+     },
+     {
+      "subject": "경제",
+      "teacher": "최영희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000772"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "김민정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000766"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "권윤복",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000765"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "조현식",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000773"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "정유니",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000774"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "나빛나",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000775"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "박용",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000776"
+     },
+     {
+      "subject": "성공적인 직업생활",
+      "teacher": "최서희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000777"
+     },
+     {
+      "subject": "농업 기초 기술",
+      "teacher": "공현조",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000778"
+     },
+     {
+      "subject": "공업 일반",
+      "teacher": "최혜진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000779"
+     },
+     {
+      "subject": "상업 경제",
+      "teacher": "강은정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000780"
+     },
+     {
+      "subject": "수산·해운 산업 기초",
+      "teacher": "이영후",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000781"
+     },
+     {
+      "subject": "인간 발달",
+      "teacher": "류계라",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000782"
+     },
+     {
+      "subject": "독일어",
+      "teacher": "김은경",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000783"
+     },
+     {
+      "subject": "프랑스어",
+      "teacher": "한성진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000784"
+     },
+     {
+      "subject": "스페인어",
+      "teacher": "안주희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000785"
+     },
+     {
+      "subject": "중국어",
+      "teacher": "이승해",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000786"
+     },
+     {
+      "subject": "일본어",
+      "teacher": "권혜영",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000787"
+     },
+     {
+      "subject": "러시아어",
+      "teacher": "박소윤",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000788"
+     },
+     {
+      "subject": "한문",
+      "teacher": "김재호",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000789"
+     }
+    ]
+   }
+  ],
   "2023-11-g3": [
+   {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D300",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "남궁민 (연합 강좌)",
+      "items": [
+       "강의 6개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000615"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이국희 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000616"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000617"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "최태성",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000618"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000619"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000622"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000623"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000624"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000625"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000626"
+     },
+     {
+      "subject": "경제",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000627"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000621"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000620"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "차영",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000628"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000630"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "박소현",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000632"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000634"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000629"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "손은정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000631"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "이주연",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000633"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "한성헌",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000635"
+     },
+     {
+      "subject": "성공적인 직업생활",
+      "teacher": "고종남",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000636"
+     },
+     {
+      "subject": "농업 기초 기술",
+      "teacher": "공현조",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000637"
+     },
+     {
+      "subject": "공업 일반",
+      "teacher": "최혜진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000638"
+     },
+     {
+      "subject": "상업 경제",
+      "teacher": "강은정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000639"
+     },
+     {
+      "subject": "수산·해운 산업 기초",
+      "teacher": "이영후",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000640"
+     },
+     {
+      "subject": "인간 발달",
+      "teacher": "류계라",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000641"
+     },
+     {
+      "subject": "독일어",
+      "teacher": "김은경",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000642"
+     },
+     {
+      "subject": "프랑스어",
+      "teacher": "한성진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000643"
+     },
+     {
+      "subject": "스페인어",
+      "teacher": "안주희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000644"
+     },
+     {
+      "subject": "중국어",
+      "teacher": "이승해",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000645"
+     },
+     {
+      "subject": "일본어",
+      "teacher": "권혜영",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000646"
+     },
+     {
+      "subject": "러시아어",
+      "teacher": "박소윤",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000647"
+     },
+     {
+      "subject": "아랍어",
+      "teacher": "이인섭",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000648"
+     },
+     {
+      "subject": "베트남어",
+      "teacher": "이강우",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000649"
+     },
+     {
+      "subject": "한문",
+      "teacher": "김재호",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20230000650"
+     }
+    ]
+   },
    {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=378&gtab=1",
@@ -3837,6 +6379,60 @@
   ],
   "2024-03-g1": [
    {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D100",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "김상태 (연합 강좌)",
+      "items": [
+       "강의 4개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000141"
+     },
+     {
+      "subject": "수학",
+      "teacher": "최경훈 (연합 강좌)",
+      "items": [
+       "강의 3개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000142"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지우 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000143"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "이충모",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000144"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000145"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김청해",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000146"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=390&gtab=1",
     "lectures": [
@@ -3873,6 +6469,148 @@
   ],
   "2024-03-g2": [
    {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D200",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "이현진 (연합 강좌)",
+      "items": [
+       "강의 4개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000147"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이민지 (연합 강좌)",
+      "items": [
+       "강의 3개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000148"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김보라 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000149"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김준우",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000150"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김상권",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000151"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000152"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이다은",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000153"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이진웅",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000154"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이충모",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000158"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "박세훈",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000159"
+     },
+     {
+      "subject": "경제",
+      "teacher": "소성욱",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000156"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "김민정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000155"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "권윤복",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000157"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "조현식",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000160"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "정유니",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000161"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강예람",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000162"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "박용",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000163"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=389&gtab=1",
     "lectures": [
@@ -3902,6 +6640,148 @@
    }
   ],
   "2024-03-g3": [
+   {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D300",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "남궁민 (연합 강좌)",
+      "items": [
+       "강의 6개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000164"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이하영 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000165"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김용지 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000166"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "정선아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000167"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000168"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "강승희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000171"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000172"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000173"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000174"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000175"
+     },
+     {
+      "subject": "경제",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000176"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000170"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000169"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "차영",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000177"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000178"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "박소현",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000179"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000180"
+     }
+    ]
+   },
    {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=388&gtab=1",
@@ -4479,6 +7359,180 @@
   ],
   "2024-05-g3": [
    {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D300",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "최서희 (연합 강좌)",
+      "items": [
+       "강의 6개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000206"
+     },
+     {
+      "subject": "수학",
+      "teacher": "최은진 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000207"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000208"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "정선아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000209"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000210"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000213"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000214"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000215"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000216"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000217"
+     },
+     {
+      "subject": "경제",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000218"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000212"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000211"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김유경",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000219"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "김청해",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000221"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "박소현",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000223"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000225"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000220"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "신영철",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000222"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "나빛나",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000224"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "한성헌",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000226"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=391&gtab=1",
     "lectures": [
@@ -4839,6 +7893,60 @@
   ],
   "2024-06-g1": [
    {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D100",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "김상태 (연합 강좌)",
+      "items": [
+       "강의 4개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000236"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김지송 (연합 강좌)",
+      "items": [
+       "강의 3개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000237"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지우 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000238"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "정선아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000239"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000240"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "정유니",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000241"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=394&gtab=1",
     "lectures": [
@@ -4875,6 +7983,148 @@
   ],
   "2024-06-g2": [
    {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D200",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "명지희 (연합 강좌)",
+      "items": [
+       "강의 4개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000242"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란 (연합 강좌)",
+      "items": [
+       "강의 3개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000243"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김제희 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000244"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김준우",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000245"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김상권",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000246"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000249"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이다은",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000250"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이진웅",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000251"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이충모",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000252"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "박세훈",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000253"
+     },
+     {
+      "subject": "경제",
+      "teacher": "소성욱",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000254"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "김민정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000248"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "권윤복",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000247"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "조현식",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000255"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "김성은",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000256"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "조은희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000257"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "박용",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000258"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=393&gtab=1",
     "lectures": [
@@ -4896,6 +8146,300 @@
    }
   ],
   "2024-06-g3": [
+   {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D300",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "최서희, 김철회",
+      "items": [
+       "강의 6개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000259"
+     },
+     {
+      "subject": "수학",
+      "teacher": "최은진 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000260"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김용지 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000261"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김준우",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000262"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000263"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "강승희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000266"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000267"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000268"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000269"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000270"
+     },
+     {
+      "subject": "경제",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000271"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000265"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000264"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "차영",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000272"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "김청해",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000274"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "박소현",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000276"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000278"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000273"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "양진석",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000275"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "나빛나",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000277"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "한성헌",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000279"
+     },
+     {
+      "subject": "성공적인 직업생활",
+      "teacher": "고종남",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000280"
+     },
+     {
+      "subject": "농업 기초 기술",
+      "teacher": "공현조",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000281"
+     },
+     {
+      "subject": "공업 일반",
+      "teacher": "최혜진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000282"
+     },
+     {
+      "subject": "상업 경제",
+      "teacher": "강은정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000283"
+     },
+     {
+      "subject": "수산·해운 산업 기초",
+      "teacher": "이영후",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000284"
+     },
+     {
+      "subject": "인간 발달",
+      "teacher": "류계라",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000285"
+     },
+     {
+      "subject": "독일어",
+      "teacher": "김은경",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000286"
+     },
+     {
+      "subject": "프랑스어",
+      "teacher": "한성진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000287"
+     },
+     {
+      "subject": "스페인어",
+      "teacher": "안주희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000288"
+     },
+     {
+      "subject": "중국어",
+      "teacher": "노혜원",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000289"
+     },
+     {
+      "subject": "일본어",
+      "teacher": "권혜영",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000290"
+     },
+     {
+      "subject": "러시아어",
+      "teacher": "박소윤",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000291"
+     },
+     {
+      "subject": "아랍어",
+      "teacher": "이인섭",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000292"
+     },
+     {
+      "subject": "베트남어",
+      "teacher": "이강우",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000293"
+     },
+     {
+      "subject": "한문",
+      "teacher": "김재호",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000294"
+     }
+    ]
+   },
    {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=392&gtab=1",
@@ -6150,6 +9694,60 @@
   ],
   "2024-09-g1": [
    {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D100",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "이현진 (연합 강좌)",
+      "items": [
+       "강의 4개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000504"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김지송 (연합 강좌)",
+      "items": [
+       "강의 3개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000505"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김예령 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000506"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "정선아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000507"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000508"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "정유니",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000509"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=398&gtab=1",
     "lectures": [
@@ -6179,6 +9777,148 @@
    }
   ],
   "2024-09-g2": [
+   {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D200",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "명지희 (연합 강좌)",
+      "items": [
+       "강의 4개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000510"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란 (연합 강좌)",
+      "items": [
+       "강의 3개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000511"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김제희 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000512"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김준우",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000513"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김상권",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000514"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "강승희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000517"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이종원",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000518"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이윤지",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000519"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이충모",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000520"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "박세훈",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000521"
+     },
+     {
+      "subject": "경제",
+      "teacher": "소성욱",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000522"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "김민정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000516"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "권윤복",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000515"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "장동호",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000523"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "김청해",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000524"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "조은희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000525"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "양은혜",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000526"
+     }
+    ]
+   },
    {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=397&gtab=1",
@@ -7249,6 +10989,60 @@
   ],
   "2024-10-g1": [
    {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D100",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "곽동훈 (연합 강좌)",
+      "items": [
+       "강의 4개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000652"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김지송 (연합 강좌)",
+      "items": [
+       "강의 3개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000653"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김예령 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000654"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "정선아",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000655"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "박봄",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000656"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "정유니",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000657"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=401&gtab=1",
     "lectures": [
@@ -7263,6 +11057,252 @@
    }
   ],
   "2024-10-g2": [
+   {
+    "source": "EBSi",
+    "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D200",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "명지희 (연합 강좌)",
+      "items": [
+       "강의 4개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000658"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란 (연합 강좌)",
+      "items": [
+       "강의 3개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000659"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김제희 (연합 강좌)",
+      "items": [
+       "강의 5개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000660"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김준우",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000661"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김상권",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000662"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "강승희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000665"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이종원",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000666"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이윤지",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000667"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이충모",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000668"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "박세훈",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000669"
+     },
+     {
+      "subject": "경제",
+      "teacher": "소성욱",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000670"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "김민정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000664"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "권윤복",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000663"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "조현식",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000671"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "김청해",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000672"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "조은희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000673"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "박용",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000674"
+     },
+     {
+      "subject": "성공적인 직업생활",
+      "teacher": "고종남",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000675"
+     },
+     {
+      "subject": "농업 기초 기술",
+      "teacher": "오미종",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000676"
+     },
+     {
+      "subject": "공업 일반",
+      "teacher": "최혜진",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000677"
+     },
+     {
+      "subject": "상업 경제",
+      "teacher": "강은정",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000678"
+     },
+     {
+      "subject": "수산·해운 산업 기초",
+      "teacher": "이영후",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000679"
+     },
+     {
+      "subject": "인간 발달",
+      "teacher": "류계라",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000680"
+     },
+     {
+      "subject": "독일어",
+      "teacher": "정해영",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000681"
+     },
+     {
+      "subject": "프랑스어",
+      "teacher": "박소현",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000682"
+     },
+     {
+      "subject": "스페인어",
+      "teacher": "안주희",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000683"
+     },
+     {
+      "subject": "중국어",
+      "teacher": "노혜원",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000684"
+     },
+     {
+      "subject": "일본어",
+      "teacher": "권혜영",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000685"
+     },
+     {
+      "subject": "러시아어",
+      "teacher": "박소윤",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000686"
+     },
+     {
+      "subject": "한문",
+      "teacher": "김재호",
+      "items": [
+       "강의 1개"
+      ],
+      "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20240000687"
+     }
+    ]
+   },
    {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=400&gtab=1",
@@ -15431,6 +19471,171 @@
     ]
    },
    {
+    "source": "메가스터디",
+    "url": "https://www.megastudy.net/Entinfo/exam/2026/exam_common_new/Explain/Explain_ex.asp?seq=350&grade=1",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "권선경",
+      "items": [
+       "주요문항(문법)"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "나연진",
+      "items": [
+       "후반부"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "차수호",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "김재은",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "김희창",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "이지훈",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김범우",
+      "items": [
+       "후반부"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "이정민",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "민우",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "라라",
+      "items": [
+       "듣기"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김종웅",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "이다지",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김종웅",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "최적",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "윤재준(NEXtUS)",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김종익",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "장풍",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "우마리아",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "정우정",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "오준석",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "이동휘",
+      "items": [
+       "전범위"
+      ]
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=440&gtab=1",
     "lectures": [
@@ -15550,6 +19755,224 @@
     ]
    },
    {
+    "source": "메가스터디",
+    "url": "https://www.megastudy.net/Entinfo/exam/2026/exam_common_new/Explain/Explain_ex.asp?seq=351&grade=2",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "박지빈",
+      "items": [
+       "후반부"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "주미선",
+      "items": [
+       "전반부"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "장미리",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "차수호",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "김재은",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "김희창",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "이지훈",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김엄지",
+      "items": [
+       "후반부"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "민우",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "라라",
+      "items": [
+       "듣기"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "이혜승",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김종웅",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "이다지",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김종웅",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "최적",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "윤재준(NEXtUS)",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김종익",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "장풍",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "배기범",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "고석용",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "우마리아",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "J&B",
+      "items": [
+       "총평",
+       "총평+전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "한종철",
+      "items": [
+       "총평+전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "강민웅",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "신승환",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "정우정",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "오준석",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "이동휘",
+      "items": [
+       "전범위"
+      ]
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=439&gtab=1",
     "lectures": [
@@ -15649,7 +20072,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "최서희 (연합 강좌)",
+      "teacher": "최서희, 한병훈",
       "items": [
        "강의 6개"
       ],
@@ -15657,7 +20080,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "정종영 (연합 강좌)",
+      "teacher": "정종영, 김지송, 정유빈, 남치열, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -15665,7 +20088,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 김수연, 이자인",
       "items": [
        "강의 5개"
       ],
@@ -15782,6 +20205,378 @@
        "강의 1개"
       ],
       "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20260000063"
+     }
+    ]
+   },
+   {
+    "source": "메가스터디",
+    "url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/exam_common_new/Explain/Explain_ex.asp?seq=352",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "강민철",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "박석준",
+      "items": [
+       "총평",
+       "독서+문학 (공통)"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "김상훈",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "정담온",
+      "items": [
+       "총평",
+       "독서+문학 (공통)",
+       "언어와 매체 (선택)"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "최인호",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "윤지영",
+      "items": [
+       "독서+문학 (공통)",
+       "화법과 작문 (선택)",
+       "언어와 매체 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "현우진",
+      "items": [
+       "총평",
+       "수학I+수학II (공통)",
+       "확률과 통계 (선택)",
+       "미적분 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "김기현",
+      "items": [
+       "총평",
+       "수학I+수학II (공통)",
+       "확률과 통계 (선택)",
+       "미적분 (선택)",
+       "기하 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "김성은",
+      "items": [
+       "총평",
+       "수학I+수학II (공통)",
+       "확률과 통계 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "양승진",
+      "items": [
+       "수학I+수학II (공통)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "강영찬",
+      "items": [
+       "총평",
+       "수학I+수학II (공통)",
+       "확률과 통계 (선택)",
+       "미적분 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "이승효",
+      "items": [
+       "총평",
+       "수학I+수학II (공통)",
+       "확률과 통계 (선택)",
+       "미적분 (선택)",
+       "기하 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "민동휘",
+      "items": [
+       "총평",
+       "수학I+수학II (공통)",
+       "확률과 통계 (선택)",
+       "미적분 (선택)"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "총평",
+       "독해"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "또선생",
+      "items": [
+       "총평",
+       "독해"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김기철",
+      "items": [
+       "총평",
+       "독해"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김선덕",
+      "items": [
+       "총평",
+       "독해"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "고수현",
+      "items": [
+       "총평",
+       "독해"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김동영",
+      "items": [
+       "독해"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "라라",
+      "items": [
+       "총평",
+       "듣기"
+      ]
+     },
+     {
+      "subject": "한국사",
+      "teacher": "이다지",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김종웅",
+      "items": [
+       "총평",
+       "전문항"
+      ]
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김종익",
+      "items": [
+       "총평",
+       "전문항"
+      ]
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "어준규",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "김종익",
+      "items": [
+       "총평",
+       "전문항"
+      ]
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "어준규",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이기상",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이기상",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이다지",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "김종웅",
+      "items": [
+       "총평",
+       "전문항"
+      ]
+     },
+     {
+      "subject": "세계사",
+      "teacher": "이다지",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "세계사",
+      "teacher": "김종웅",
+      "items": [
+       "총평",
+       "전문항"
+      ]
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "최적",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "윤성훈",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "최적",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "어준규",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "배기범",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "강민웅",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "고석용",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "정우정",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "우마리아",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "백호(J&B)",
+      "items": [
+       "총평",
+       "총평+주요 문항"
+      ]
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "한종철",
+      "items": [
+       "총평+주요 문항"
+      ]
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "박지향",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "황민준",
+      "items": [
+       "주요 문항"
+      ]
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "함석진",
+      "items": [
+       "전범위"
+      ]
      }
     ]
    },
@@ -16453,7 +21248,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "한병훈 (연합 강좌)",
+      "teacher": "한병훈, 최서희",
       "items": [
        "강의 6개"
       ],
@@ -16461,7 +21256,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "김지송 (연합 강좌)",
+      "teacher": "김지송, 최경훈, 이국희, 남치열, 김창재",
       "items": [
        "강의 5개"
       ],
@@ -16469,7 +21264,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 정승익",
       "items": [
        "강의 5개"
       ],
@@ -16618,6 +21413,182 @@
        "강의 1개"
       ],
       "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20260000110"
+     }
+    ]
+   },
+   {
+    "source": "메가스터디",
+    "url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/exam_common_new/Explain/Explain_ex.asp?seq=353",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "박석준",
+      "items": [
+       "독서+문학 (공통)"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "정담온",
+      "items": [
+       "총평",
+       "독서+문학 (공통)",
+       "언어와 매체 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "이승효",
+      "items": [
+       "수학I+수학II (공통)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "민동휘",
+      "items": [
+       "수학I+수학II (공통)",
+       "확률과 통계 (선택)",
+       "미적분 (선택)"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "총평",
+       "독해"
+      ]
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김종웅",
+      "items": [
+       "전문항"
+      ]
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김종익",
+      "items": [
+       "총평",
+       "전문항"
+      ]
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "어준규",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "김종익",
+      "items": [
+       "총평",
+       "전문항"
+      ]
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "어준규",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이기상",
+      "items": [
+       "전문항"
+      ]
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이기상",
+      "items": [
+       "전문항"
+      ]
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "김종웅",
+      "items": [
+       "전문항"
+      ]
+     },
+     {
+      "subject": "세계사",
+      "teacher": "김종웅",
+      "items": [
+       "전문항"
+      ]
+     },
+     {
+      "subject": "경제",
+      "teacher": "우영호(NEXtUS)",
+      "items": [
+       "주요 문항"
+      ]
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "강민웅",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김성재",
+      "items": [
+       "주요 문항"
+      ]
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "고석용",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "정우정",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "우마리아",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "백호(J&B)",
+      "items": [
+       "총평",
+       "총평+주요문항"
+      ]
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "함석진",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "정우정",
+      "items": [
+       "전범위"
+      ]
      }
     ]
    },
@@ -17053,6 +22024,201 @@
     ]
    },
    {
+    "source": "메가스터디",
+    "url": "https://www.megastudy.net/Entinfo/exam/2026/exam_common_new/Explain/Explain_ex.asp?seq=354&grade=1",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "권선경",
+      "items": [
+       "총평",
+       "주요문항(문법)"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "박지빈",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "나연진",
+      "items": [
+       "총평",
+       "후반부"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "주미선",
+      "items": [
+       "총평",
+       "전반부"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "하정민",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "차수호",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "김재은",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "김희창",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "이지훈",
+      "items": [
+       "총평",
+       "전문항"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김엄지",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김범우",
+      "items": [
+       "총평",
+       "후반부"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "민우",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "이혜승",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "라라",
+      "items": [
+       "듣기"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김종웅",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "이다지",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김종웅",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김종익",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "최적",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "윤재준(NEXtUS)",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "장풍",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "우마리아",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "오준석",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "이동휘",
+      "items": [
+       "전범위"
+      ]
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=444&gtab=1",
     "lectures": [
@@ -17186,6 +22352,242 @@
     ]
    },
    {
+    "source": "메가스터디",
+    "url": "https://www.megastudy.net/Entinfo/exam/2026/exam_common_new/Explain/Explain_ex.asp?seq=355&grade=2",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "박지빈",
+      "items": [
+       "총평",
+       "후반부"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "나연진",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "주미선",
+      "items": [
+       "총평",
+       "전반부"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "하정민",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "차수호",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "김재은",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "김희창",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "이지훈",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김엄지",
+      "items": [
+       "총평",
+       "후반부"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김범우",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "민우",
+      "items": [
+       "총평",
+       "주요문항",
+       "전반부"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "이혜승",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "라라",
+      "items": [
+       "듣기"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김선덕",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김종웅",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "이다지",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김종웅",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김종익",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "최적",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "윤재준(NEXtUS)",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "장풍",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "J&B",
+      "items": [
+       "총평",
+       "총평+전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "우마리아",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "한종철",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "박지향",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "강민웅",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "오준석",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "이동휘",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "신승환",
+      "items": [
+       "전범위"
+      ]
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=443&gtab=1",
     "lectures": [
@@ -17257,7 +22659,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "최서희 (연합 강좌)",
+      "teacher": "최서희, 한병훈",
       "items": [
        "강의 6개"
       ],
@@ -17265,7 +22667,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "이하영 (연합 강좌)",
+      "teacher": "이하영, 정종영, 정유빈, 김민재, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -17273,7 +22675,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 김제희, 이자인",
       "items": [
        "강의 5개"
       ],
@@ -17542,6 +22944,524 @@
        "강의 1개"
       ],
       "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20260000160"
+     }
+    ]
+   },
+   {
+    "source": "메가스터디",
+    "url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/exam_common_new/Explain/Explain_ex.asp?seq=356",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "강민철",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "이원준",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "박석준",
+      "items": [
+       "총평",
+       "독서+문학 (공통)"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "김상훈",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "정담온",
+      "items": [
+       "총평",
+       "독서+문학 (공통)",
+       "화법과 작문 (선택)",
+       "언어와 매체 (선택)"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "최인호",
+      "items": [
+       "총평",
+       "독서+문학 (공통)",
+       "언어와 매체 (선택)"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "윤지영",
+      "items": [
+       "총평",
+       "독서+문학 (공통)",
+       "화법과 작문 (선택)",
+       "언어와 매체 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "현우진",
+      "items": [
+       "총평",
+       "수학I+수학II (공통)",
+       "확률과 통계 (선택)",
+       "미적분 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "김기현",
+      "items": [
+       "총평",
+       "수학I+수학II (공통)",
+       "확률과 통계 (선택)",
+       "미적분 (선택)",
+       "기하 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "김성은",
+      "items": [
+       "총평",
+       "수학I+수학II (공통)",
+       "확률과 통계 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "양승진",
+      "items": [
+       "총평",
+       "수학I+수학II (공통)",
+       "확률과 통계 (선택)",
+       "미적분 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "강영찬",
+      "items": [
+       "총평",
+       "수학I+수학II (공통)",
+       "확률과 통계 (선택)",
+       "미적분 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "민동휘",
+      "items": [
+       "총평",
+       "수학I+수학II (공통)",
+       "확률과 통계 (선택)",
+       "미적분 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "이승효",
+      "items": [
+       "총평",
+       "수학I+수학II (공통)",
+       "확률과 통계 (선택)",
+       "미적분 (선택)",
+       "기하 (선택)"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "총평",
+       "독해"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "또선생",
+      "items": [
+       "총평",
+       "독해"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김기철",
+      "items": [
+       "총평",
+       "독해"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김선덕",
+      "items": [
+       "총평",
+       "독해"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "고수현",
+      "items": [
+       "총평",
+       "독해"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "라라",
+      "items": [
+       "듣기"
+      ]
+     },
+     {
+      "subject": "한국사",
+      "teacher": "이다지",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김종웅",
+      "items": [
+       "총평",
+       "전 범위"
+      ]
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김종익",
+      "items": [
+       "총평",
+       "전문항"
+      ]
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "어준규",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "김종익",
+      "items": [
+       "총평",
+       "전문항"
+      ]
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "어준규",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이기상",
+      "items": [
+       "총평",
+       "전 범위"
+      ]
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "민정(NEXtUS)",
+      "items": [
+       "총평",
+       "전 범위"
+      ]
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이기상",
+      "items": [
+       "총평",
+       "전 범위"
+      ]
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "민정(NEXtUS)",
+      "items": [
+       "총평",
+       "전 범위"
+      ]
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이다지",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "김종웅",
+      "items": [
+       "총평",
+       "전문항"
+      ]
+     },
+     {
+      "subject": "세계사",
+      "teacher": "이다지",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "세계사",
+      "teacher": "김종웅",
+      "items": [
+       "총평",
+       "전문항"
+      ]
+     },
+     {
+      "subject": "경제",
+      "teacher": "우영호(NEXtUS)",
+      "items": [
+       "총평",
+       "전 문항"
+      ]
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "최적",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "김용택",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "윤성훈",
+      "items": [
+       "총평",
+       "전문항"
+      ]
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "최적",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "어준규",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "김용택",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "배기범",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "강민웅",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김성재",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "고석용",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "정훈구(J&B)",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "정우정",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "우마리아",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "백호(J&B)",
+      "items": [
+       "총평",
+       "총평+전범위"
+      ]
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "한종철",
+      "items": [
+       "총평+주요 문항"
+      ]
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "박지향",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "황민준",
+      "items": [
+       "총평",
+       "주요 문항"
+      ]
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "장풍",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "함석진",
+      "items": [
+       "총평",
+       "총평+전범위"
+      ]
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "정우정",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "백호(J&B)",
+      "items": [
+       "총평+전범위"
+      ]
+     },
+     {
+      "subject": "독일어",
+      "teacher": "민병필",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "프랑스어",
+      "teacher": "정수린",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "스페인어",
+      "teacher": "천예솔",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "중국어",
+      "teacher": "박수진",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "일본어",
+      "teacher": "이선옥",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "러시아어",
+      "teacher": "빠샤",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "베트남어",
+      "teacher": "홍빛나",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "한문",
+      "teacher": "양훈식",
+      "items": [
+       "전범위"
+      ]
      }
     ]
    },
@@ -18372,7 +24292,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "남궁민 (연합 강좌)",
+      "teacher": "남궁민, 김상태",
       "items": [
        "강의 6개"
       ],
@@ -18380,7 +24300,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "최경훈 (연합 강좌)",
+      "teacher": "최경훈, 정종영, 이국희, 남치열, 김창재",
       "items": [
        "강의 5개"
       ],
@@ -18388,7 +24308,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 김제희, 이자인",
       "items": [
        "강의 5개"
       ],
@@ -18537,6 +24457,169 @@
        "강의 1개"
       ],
       "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20260000316"
+     }
+    ]
+   },
+   {
+    "source": "메가스터디",
+    "url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/exam_common_new/Explain/Explain_ex.asp?seq=357",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "박석준",
+      "items": [
+       "독서+문학 (공통)"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "정담온",
+      "items": [
+       "총평",
+       "독서+문학 (공통)",
+       "화법과 작문 (선택)",
+       "언어와 매체 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "민동휘",
+      "items": [
+       "공통(수학I+수학II)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "이승효",
+      "items": [
+       "공통(수학I+수학II)"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "총평",
+       "독해"
+      ]
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김종웅",
+      "items": [
+       "전문항"
+      ]
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김종익",
+      "items": [
+       "총평",
+       "주요 문항"
+      ]
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "어준규",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "김종익",
+      "items": [
+       "총평",
+       "주요 문항"
+      ]
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "어준규",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이기상",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이기상",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "김종웅",
+      "items": [
+       "전문항"
+      ]
+     },
+     {
+      "subject": "세계사",
+      "teacher": "김종웅",
+      "items": [
+       "전문항"
+      ]
+     },
+     {
+      "subject": "경제",
+      "teacher": "우영호(NEXtUS)",
+      "items": [
+       "전 문항"
+      ]
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "강민웅",
+      "items": [
+       "총평",
+       "전 범위"
+      ]
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "정우정",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "백호(J&B)",
+      "items": [
+       "총평",
+       "총평+주요문항"
+      ]
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "함석진",
+      "items": [
+       "총평",
+       "총평+전범위"
+      ]
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "정우정",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "백호(J&B)",
+      "items": [
+       "총평",
+       "총평+주요문항"
+      ]
      }
     ]
    },
@@ -18878,6 +24961,181 @@
     ]
    },
    {
+    "source": "메가스터디",
+    "url": "https://www.megastudy.net/Entinfo/exam/2026/exam_common_new/Explain/Explain_ex.asp?seq=358&grade=1",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "권선경",
+      "items": [
+       "주요문항(문법)"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "나연진",
+      "items": [
+       "총평",
+       "후반부"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "장미리",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "하정민",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "차수호",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "김희창",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "남혜영",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김엄지",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김범우",
+      "items": [
+       "후반부"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "민우",
+      "items": [
+       "총평",
+       "주요문항",
+       "전반부"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "이혜승",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "라라",
+      "items": [
+       "듣기"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김종웅",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "이다지",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김종웅",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "최적",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "이한아",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "윤재준(NEXtUS)",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "장풍",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "우마리아",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "오준석",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "이동휘",
+      "items": [
+       "전범위"
+      ]
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=448&gtab=1",
     "lectures": [
@@ -19004,6 +25262,230 @@
     ]
    },
    {
+    "source": "메가스터디",
+    "url": "https://www.megastudy.net/Entinfo/exam/2026/exam_common_new/Explain/Explain_ex.asp?seq=359&grade=2",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "박지빈",
+      "items": [
+       "총평",
+       "후반부"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "박리나",
+      "items": [
+       "주요문항(문법)"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "주미선",
+      "items": [
+       "총평",
+       "전반부"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "장미리",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "하정민",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "차수호",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "김희창",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "남혜영",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김엄지",
+      "items": [
+       "총평",
+       "후반부"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "민우",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "이혜승",
+      "items": [
+       "총평",
+       "전반부"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "라라",
+      "items": [
+       "듣기"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김선덕",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김종웅",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "이다지",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김종웅",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김종익",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "최적",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "이한아",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "윤재준(NEXtUS)",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "장풍",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "배기범",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "J&B",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "우마리아",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "한종철",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "강민웅",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "오준석",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "이동휘",
+      "items": [
+       "전범위"
+      ]
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=447&gtab=1",
     "lectures": [
@@ -19075,7 +25557,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "최서희 (연합 강좌)",
+      "teacher": "최서희, 한병훈",
       "items": [
        "강의 6개"
       ],
@@ -19083,7 +25565,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "이국희 (연합 강좌)",
+      "teacher": "이국희, 정종영, 정유빈, 차현우, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -19091,7 +25573,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 김제희, 이자인",
       "items": [
        "강의 5개"
       ],
@@ -19360,6 +25842,480 @@
        "강의 1개"
       ],
       "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20260000433"
+     }
+    ]
+   },
+   {
+    "source": "메가스터디",
+    "url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/exam_common_new/Explain/Explain_ex.asp?seq=360",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "강민철",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "이원준",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "박석준",
+      "items": [
+       "총평",
+       "독서+문학 (공통)"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "정담온",
+      "items": [
+       "총평",
+       "독서+문학 (공통)",
+       "화법과 작문 (선택)",
+       "언어와 매체 (선택)"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "최인호",
+      "items": [
+       "총평",
+       "독서+문학 (공통)",
+       "언어와 매체 (선택)"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "윤지영",
+      "items": [
+       "총평",
+       "독서+문학 (공통)",
+       "화법과 작문 (선택)",
+       "언어와 매체 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "김기현",
+      "items": [
+       "총평",
+       "수학I+수학II (공통)",
+       "확률과 통계 (선택)",
+       "미적분 (선택)",
+       "기하 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "김성은",
+      "items": [
+       "총평",
+       "수학I+수학II (공통)",
+       "확률과 통계 (선택)",
+       "미적분 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "양승진",
+      "items": [
+       "총평",
+       "수학I+수학II (공통)",
+       "확률과 통계 (선택)",
+       "미적분 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "강영찬",
+      "items": [
+       "총평",
+       "수학I+수학II (공통)",
+       "확률과 통계 (선택)",
+       "미적분 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "민동휘",
+      "items": [
+       "총평",
+       "수학I+수학II (공통)",
+       "확률과 통계 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "이승효",
+      "items": [
+       "수학I+수학II (공통)"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "총평",
+       "독해"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "또선생",
+      "items": [
+       "총평",
+       "독해"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김기철",
+      "items": [
+       "총평",
+       "독해"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김선덕",
+      "items": [
+       "총평",
+       "독해"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "고수현",
+      "items": [
+       "총평",
+       "독해"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김동영",
+      "items": [
+       "독해"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "라라",
+      "items": [
+       "듣기"
+      ]
+     },
+     {
+      "subject": "한국사",
+      "teacher": "이다지",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김종웅",
+      "items": [
+       "총평",
+       "전 문항"
+      ]
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김종익",
+      "items": [
+       "총평",
+       "전 문항"
+      ]
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "어준규",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "김종익",
+      "items": [
+       "총평",
+       "전 문항"
+      ]
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "어준규",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이기상",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "민정(NEXtUS)",
+      "items": [
+       "전 문항"
+      ]
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이기상",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "민정(NEXtUS)",
+      "items": [
+       "전 문항"
+      ]
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이다지",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "김종웅",
+      "items": [
+       "총평",
+       "전 문항"
+      ]
+     },
+     {
+      "subject": "세계사",
+      "teacher": "이다지",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "세계사",
+      "teacher": "김종웅",
+      "items": [
+       "총평",
+       "전 문항"
+      ]
+     },
+     {
+      "subject": "경제",
+      "teacher": "우영호(NEXtUS)",
+      "items": [
+       "주요 문항"
+      ]
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "최적",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "김용택",
+      "items": [
+       "총평",
+       "전 문항"
+      ]
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "윤성훈",
+      "items": [
+       "총평",
+       "전문항"
+      ]
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "최적",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "어준규",
+      "items": [
+       "총평",
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "배기범",
+      "items": [
+       "총평",
+       "주요 문항"
+      ]
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "강민웅",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김성재",
+      "items": [
+       "총평",
+       "주요 문항"
+      ]
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "고석용",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "정훈구(J&B)",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "정우정",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "백호(J&B)",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "박지향",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "황민준",
+      "items": [
+       "총평",
+       "주요 문항"
+      ]
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "함석진",
+      "items": [
+       "총평",
+       "총평+전범위"
+      ]
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "배기범",
+      "items": [
+       "주요 문항"
+      ]
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "정우정",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "백호(J&B)",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "독일어",
+      "teacher": "민병필",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "프랑스어",
+      "teacher": "정수린",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "스페인어",
+      "teacher": "천예솔",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "중국어",
+      "teacher": "박수진",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "일본어",
+      "teacher": "이선옥",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "베트남어",
+      "teacher": "홍빛나",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "한문",
+      "teacher": "양훈식",
+      "items": [
+       "전범위"
+      ]
      }
     ]
    },
@@ -20182,6 +27138,122 @@
     ]
    },
    {
+    "source": "메가스터디",
+    "url": "https://www.megastudy.net/Entinfo/exam/2026/exam_common_new/Explain/Explain_ex.asp?seq=361&grade=1",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "권선경",
+      "items": [
+       "주요문항(문법)"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "나연진",
+      "items": [
+       "총평",
+       "후반부"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "차수호",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "김희창",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "남혜영",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "민우",
+      "items": [
+       "주요문항",
+       "전반부"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김종웅",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김종웅",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "이한아",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "윤재준(NEXtUS)",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "장풍",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "우마리아",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "오준석",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "이동휘",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=451&gtab=1",
     "lectures": [
@@ -20330,6 +27402,177 @@
     ]
    },
    {
+    "source": "메가스터디",
+    "url": "https://www.megastudy.net/Entinfo/exam/2026/exam_common_new/Explain/Explain_ex.asp?seq=362&grade=2",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "박지빈",
+      "items": [
+       "후반부"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "나연진",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "박리나",
+      "items": [
+       "주요문항(문법)"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "주미선",
+      "items": [
+       "전반부"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "차수호",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "김희창",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "남혜영",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김엄지",
+      "items": [
+       "후반부"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "민우",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "이혜승",
+      "items": [
+       "전반부"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김종웅",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김종웅",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김종익",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "이한아",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "윤재준(NEXtUS)",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "장풍",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "배기범",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "우마리아",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "강민웅",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "오준석",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "이동휘",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "독일어",
+      "teacher": "민병필",
+      "items": [
+       "전범위"
+      ]
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=450&gtab=1",
     "lectures": [
@@ -20386,7 +27629,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "남궁민 (연합 강좌)",
+      "teacher": "남궁민, 김상태",
       "items": [
        "강의 6개"
       ],
@@ -20394,7 +27637,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "최경훈 (연합 강좌)",
+      "teacher": "최경훈, 정종영, 이국희, 남치열, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -20402,7 +27645,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 김제희, 이자인",
       "items": [
        "강의 5개"
       ],
@@ -20659,6 +27902,177 @@
     ]
    },
    {
+    "source": "메가스터디",
+    "url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/exam_common_new/Explain/Explain_ex.asp?seq=363",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "정담온",
+      "items": [
+       "총평",
+       "독서+문학 (공통)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "민동휘",
+      "items": [
+       "수학I+수학II (공통)"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "총평",
+       "독해"
+      ]
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김종웅",
+      "items": [
+       "전 문항"
+      ]
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김종익",
+      "items": [
+       "주요 문항"
+      ]
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "어준규",
+      "items": [
+       "주요 문항"
+      ]
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "김종익",
+      "items": [
+       "주요 문항"
+      ]
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "어준규",
+      "items": [
+       "주요 문항"
+      ]
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이기상",
+      "items": [
+       "주요 문항"
+      ]
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "민정(NEXtUS)",
+      "items": [
+       "주요 문항"
+      ]
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이기상",
+      "items": [
+       "주요 문항"
+      ]
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "민정(NEXtUS)",
+      "items": [
+       "주요 문항"
+      ]
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "김종웅",
+      "items": [
+       "전 문항"
+      ]
+     },
+     {
+      "subject": "세계사",
+      "teacher": "김종웅",
+      "items": [
+       "전 문항"
+      ]
+     },
+     {
+      "subject": "경제",
+      "teacher": "우영호(NEXtUS)",
+      "items": [
+       "전 문항"
+      ]
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "강민웅",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "정우정",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "함석진",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "정우정",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "독일어",
+      "teacher": "민병필",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "스페인어",
+      "teacher": "천예솔",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "일본어",
+      "teacher": "이선옥",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "한문",
+      "teacher": "양훈식",
+      "items": [
+       "전범위"
+      ]
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=449&gtab=1",
     "lectures": [
@@ -20893,7 +28307,7 @@
     "lectures": [
      {
       "subject": "국어",
-      "teacher": "최서희 (연합 강좌)",
+      "teacher": "최서희, 김상태",
       "items": [
        "강의 6개"
       ],
@@ -20901,7 +28315,7 @@
      },
      {
       "subject": "수학",
-      "teacher": "이국희 (연합 강좌)",
+      "teacher": "이국희, 정종영, 정유빈, 김창재, 안국선",
       "items": [
        "강의 5개"
       ],
@@ -20909,7 +28323,7 @@
      },
      {
       "subject": "영어",
-      "teacher": "김용지 (연합 강좌)",
+      "teacher": "김용지, 김제희, 이자인",
       "items": [
        "강의 5개"
       ],
@@ -21178,6 +28592,163 @@
        "강의 1개"
       ],
       "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20260000590"
+     }
+    ]
+   },
+   {
+    "source": "메가스터디",
+    "url": "https://www.megastudy.net/Entinfo/2027_jiwon/exam/exam_common_new/Explain/Explain_ex.asp?seq=364",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "박석준",
+      "items": [
+       "총평"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "정담온",
+      "items": [
+       "총평",
+       "독서+문학 (공통)",
+       "언어와 매체 (선택)"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "최인호",
+      "items": [
+       "총평",
+       "독서+문학 (공통)"
+      ]
+     },
+     {
+      "subject": "국어",
+      "teacher": "윤지영",
+      "items": [
+       "총평",
+       "독서+문학 (공통)",
+       "화법과 작문 (선택)",
+       "언어와 매체 (선택)"
+      ]
+     },
+     {
+      "subject": "수학",
+      "teacher": "김성은",
+      "items": [
+       "확률과 통계 (선택)"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "독해"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "김기철",
+      "items": [
+       "독해"
+      ]
+     },
+     {
+      "subject": "영어",
+      "teacher": "고수현",
+      "items": [
+       "독해"
+      ]
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김종익",
+      "items": [
+       "전문항"
+      ]
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "김종익",
+      "items": [
+       "전문항"
+      ]
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "강민웅",
+      "items": [
+       "주요문항"
+      ]
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "백호(J&B)",
+      "items": [
+       "총평",
+       "공개 총평"
+      ]
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "백호(J&B)",
+      "items": [
+       "총평",
+       "공개 총평"
+      ]
+     },
+     {
+      "subject": "독일어",
+      "teacher": "민병필",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "프랑스어",
+      "teacher": "정수린",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "스페인어",
+      "teacher": "천예솔",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "중국어",
+      "teacher": "박수진",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "일본어",
+      "teacher": "이선옥",
+      "items": [
+       "총평",
+       "전범위"
+      ]
+     },
+     {
+      "subject": "러시아어",
+      "teacher": "빠샤",
+      "items": [
+       "전범위"
+      ]
+     },
+     {
+      "subject": "한문",
+      "teacher": "양훈식",
+      "items": [
+       "전범위"
+      ]
      }
     ]
    },
