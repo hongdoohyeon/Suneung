@@ -9,7 +9,7 @@ const DOWN_HTML = `<!doctype html><html lang="ko"><meta charset="utf-8"><meta na
 <a class="btn" href="/">기출검색으로</a></div></body></html>`;
 
 export default {
-  async fetch(req, env) {
+  async fetch(req, env, ctx) {
     const url = new URL(req.url);
     // 공격·스크래퍼 대비: IP당 분당 900회(편집 중 문항·쪽 그림이 한꺼번에 오는 것을 넉넉히 통과). 넘으면 429
     if (!(await env.PER_IP.limit({ key: req.headers.get('cf-connecting-ip') || 'x' })).success) {
@@ -19,6 +19,10 @@ export default {
     const rest = url.pathname.slice('/paper'.length) || '/';
     if (rest.startsWith('/k/')) return fetch(url.origin + rest.slice(2), { cf: { cacheTtl: 600 } });   // 사이트 자산
     if (!['GET', 'POST'].includes(req.method)) return new Response('method', { status: 405 });
+    // 문항 크롭·쪽 그림·머리 칸 조각은 주소가 같으면 내용도 같다 → 엣지에 묵혀 맥까지 가지 않게 (맥이 꺼져 있어도 묵힌 것은 나간다)
+    const keep = req.method === 'GET' && /^\/(api\/qimg\/[\w%.-]+\.webp|page\/\w+\/\d+|api\/donor|api\/part\/[\w-]+\.png)$/.test(rest);
+    const ckey = keep ? new Request(url.origin + url.pathname + url.search) : null;
+    if (keep) { const hit = await caches.default.match(ckey); if (hit) return hit; }
     const h = new Headers();
     for (const k of ['content-type', 'x-paper-session', 'x-paper-name', 'accept']) { const v = req.headers.get(k); if (v) h.set(k, v); }
     h.set('X-Paper-Key', env.PAPER_KEY);
@@ -37,6 +41,8 @@ export default {
     out.delete('set-cookie');
     // 편집기 화면·스크립트는 고치면 바로 바뀌어야 해서 브라우저가 묵혀 두지 않게 (사이트 HTML 기본은 10분)
     if (rest === '/' || rest === '/index.html' || rest === '/app.js') out.set('cache-control', 'no-cache');
-    return new Response(r.body, { status: r.status, headers: out });
+    const res = new Response(r.body, { status: r.status, headers: out });
+    if (keep && r.status === 200) ctx.waitUntil(caches.default.put(ckey, res.clone()));   // 묵히는 기간은 맥 서버의 Cache-Control (크롭 30일·쪽 그림 하루)
+    return res;
   },
 };
