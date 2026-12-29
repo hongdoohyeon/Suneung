@@ -412,6 +412,17 @@ main { flex: 1 0 auto; width: 100%; }
 /* 비교 그래프는 숨기지 않는다 — 막대 높이·색은 위 .bar__fill 규칙으로 같게, 값만 흐리게, 회차 이름은 읽히게(2026-12-29) */
 :root[data-spoiler="on"] .bars.spoil-val { filter: none; opacity: 1; user-select: auto; pointer-events: auto; }
 :root[data-spoiler="on"] .bars .bar__v { filter: blur(6px) grayscale(1); opacity: .55; user-select: none; }
+/* 해설 본문·회차 총평도 결과(표준점수·1등급 비율 등)를 문장으로 담아 함께 모자이크 — 제목만 남긴다.
+   스포일러 스위치가 보이는 페이지에서만(숨은 등급컷 칸의 스위치는 끌 수 없으므로 제외) (2026-12-29) */
+:root[data-spoiler="on"] body:has(#gradeDist:not([hidden]):not(.exam-section--open) [data-spoiler-toggle]) .exam__body > :not(h2):not(.exam__body-meta),
+:root[data-spoiler="on"] body:has(#gradeDist:not([hidden]):not(.exam-section--open) [data-spoiler-toggle]) .examset__article > :not(.examset__facts-head),
+:root[data-spoiler="on"] body:has(#examCompare [data-spoiler-toggle]) .exam__body > :not(h2):not(.exam__body-meta),
+:root[data-spoiler="on"] body:has(#examCompare [data-spoiler-toggle]) .examset__article > :not(.examset__facts-head),
+:root[data-spoiler="on"] body:has(.exam-official [data-spoiler-toggle]) .exam__body > :not(h2):not(.exam__body-meta),
+:root[data-spoiler="on"] body:has(.exam-official [data-spoiler-toggle]) .examset__article > :not(.examset__facts-head),
+:root[data-spoiler="on"] body:has(.examset__facts [data-spoiler-toggle]) .exam__body > :not(h2):not(.exam__body-meta),
+:root[data-spoiler="on"] body:has(.examset__facts [data-spoiler-toggle]) .examset__article > :not(.examset__facts-head) {
+  filter: blur(6px) grayscale(1); opacity: .55; user-select: none; pointer-events: none; transition: filter .3s, opacity .3s; }
 :root[data-spoiler="on"] .stat__value.spoil-val { display: block; width: 88px; color: transparent !important; background: var(--fill-2); border-radius: var(--r-sm); filter: none; }
 :root[data-spoiler="on"] .stat__value.spoil-val small { color: transparent !important; }
 :root:not([data-spoiler="on"]) .spoil-note { background: transparent; box-shadow: inset 0 0 0 1px var(--line); }
