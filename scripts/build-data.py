@@ -2032,7 +2032,9 @@ def credit_note_html(it: dict) -> str:
 _LECTURE_LINKS: dict | None = None
 _LECTURE_META: dict = {}
 # 기관 순서 — 표에 새 기관(EBSi·메가스터디 등)이 들어오면 여기 순서대로 보인다
-_LECTURE_ORDER = ('EBSi', '메가스터디', '대성마이맥', '이투스', '메가스터디 유튜브', '대성마이맥 유튜브', '이투스 유튜브', '종로학원 유튜브', '검스타트 유튜브')
+# 같은 기관이면 공식 유튜브가 인강 사이트보다 먼저
+_LECTURE_ORDER = ('EBSi', '메가스터디 유튜브', '메가스터디', '대성마이맥 유튜브', '대성마이맥', '이투스 유튜브', '이투스',
+                  '종로학원 유튜브', '검스타트 유튜브')
 
 
 def _lecture_links_for(it: dict) -> list[dict]:

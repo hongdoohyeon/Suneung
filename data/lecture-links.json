@@ -7423,6 +7423,20 @@
     ]
    },
    {
+    "source": "대성마이맥 유튜브",
+    "url": "https://www.youtube.com/@mimac_study",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "이미지",
+      "items": [
+       "미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=P8DQqEgFPvo"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=370&gtab=1",
     "lectures": [
@@ -8206,20 +8220,6 @@
        "전문항"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200253"
-     }
-    ]
-   },
-   {
-    "source": "대성마이맥 유튜브",
-    "url": "https://www.youtube.com/@mimac_study",
-    "lectures": [
-     {
-      "subject": "수학",
-      "teacher": "이미지",
-      "items": [
-       "미적분"
-      ],
-      "url": "https://www.youtube.com/watch?v=P8DQqEgFPvo"
      }
     ]
    },
@@ -11429,6 +11429,20 @@
     ]
    },
    {
+    "source": "이투스 유튜브",
+    "url": "https://www.youtube.com/@ETOOS_edu",
+    "lectures": [
+     {
+      "subject": "영어",
+      "teacher": "김범구",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=a1b3F6d8XKM"
+     }
+    ]
+   },
+   {
     "source": "이투스",
     "url": "https://www.etoos.com/report/exam/20231116/sub6.asp?Grd=3",
     "lectures": [
@@ -11743,20 +11757,6 @@
        "전문항"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
-     }
-    ]
-   },
-   {
-    "source": "이투스 유튜브",
-    "url": "https://www.youtube.com/@ETOOS_edu",
-    "lectures": [
-     {
-      "subject": "영어",
-      "teacher": "김범구",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=a1b3F6d8XKM"
      }
     ]
    },
@@ -13855,6 +13855,34 @@
     ]
    },
    {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "사회·문화",
+      "teacher": "윤성훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=YtS8RXV3sL0"
+     }
+    ]
+   },
+   {
+    "source": "대성마이맥 유튜브",
+    "url": "https://www.youtube.com/@mimac_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "유대종",
+      "items": [
+       "독서"
+      ],
+      "url": "https://www.youtube.com/watch?v=HNzEDh1Sxik"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=392&gtab=1",
     "lectures": [
@@ -14627,34 +14655,6 @@
        "전문항"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
-     }
-    ]
-   },
-   {
-    "source": "메가스터디 유튜브",
-    "url": "https://www.youtube.com/@theMEGASTUDY",
-    "lectures": [
-     {
-      "subject": "사회·문화",
-      "teacher": "윤성훈",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=YtS8RXV3sL0"
-     }
-    ]
-   },
-   {
-    "source": "대성마이맥 유튜브",
-    "url": "https://www.youtube.com/@mimac_study",
-    "lectures": [
-     {
-      "subject": "국어",
-      "teacher": "유대종",
-      "items": [
-       "독서"
-      ],
-      "url": "https://www.youtube.com/watch?v=HNzEDh1Sxik"
      }
     ]
    },
@@ -15701,6 +15701,36 @@
     ]
    },
    {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "세계지리",
+      "teacher": "이기상",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=gFDSf8PeZRI"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "최적",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=u5X7yp6HNis"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "윤성훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Qn0warHwHTw"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=396&gtab=1",
     "lectures": [
@@ -16020,6 +16050,28 @@
       "items": [
        "전문항"
       ]
+     }
+    ]
+   },
+   {
+    "source": "이투스 유튜브",
+    "url": "https://www.youtube.com/@ETOOS_edu",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "신영균",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=UpCixnNnM04"
+     },
+     {
+      "subject": "국어",
+      "teacher": "신영균",
+      "items": [
+       "언어와 매체"
+      ],
+      "url": "https://www.youtube.com/watch?v=ni6c4gmKsMY"
      }
     ]
    },
@@ -16455,58 +16507,6 @@
        "전문항"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
-     }
-    ]
-   },
-   {
-    "source": "메가스터디 유튜브",
-    "url": "https://www.youtube.com/@theMEGASTUDY",
-    "lectures": [
-     {
-      "subject": "세계지리",
-      "teacher": "이기상",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=gFDSf8PeZRI"
-     },
-     {
-      "subject": "정치와법",
-      "teacher": "최적",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=u5X7yp6HNis"
-     },
-     {
-      "subject": "사회·문화",
-      "teacher": "윤성훈",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=Qn0warHwHTw"
-     }
-    ]
-   },
-   {
-    "source": "이투스 유튜브",
-    "url": "https://www.youtube.com/@ETOOS_edu",
-    "lectures": [
-     {
-      "subject": "국어",
-      "teacher": "신영균",
-      "items": [
-       "공통"
-      ],
-      "url": "https://www.youtube.com/watch?v=UpCixnNnM04"
-     },
-     {
-      "subject": "국어",
-      "teacher": "신영균",
-      "items": [
-       "언어와 매체"
-      ],
-      "url": "https://www.youtube.com/watch?v=ni6c4gmKsMY"
      }
     ]
    },
@@ -17734,6 +17734,44 @@
     ]
    },
    {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "배기범",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=39l74_6ThkI"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김성재",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=tXVfrtp2Aeg"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "박지향",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=XVlNq9dkRDQ"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "오지훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=my8KkKKPSL0"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=402&gtab=1",
     "lectures": [
@@ -17884,6 +17922,28 @@
       "items": [
        "전문항"
       ]
+     }
+    ]
+   },
+   {
+    "source": "이투스 유튜브",
+    "url": "https://www.youtube.com/@ETOOS_edu",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "한정윤",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=b88sB7PzEDc"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김범구",
+      "items": [
+       "주요문항"
+      ],
+      "url": "https://www.youtube.com/watch?v=fSu2UyR2sUo"
      }
     ]
    },
@@ -18213,66 +18273,6 @@
        "전문항"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
-     }
-    ]
-   },
-   {
-    "source": "메가스터디 유튜브",
-    "url": "https://www.youtube.com/@theMEGASTUDY",
-    "lectures": [
-     {
-      "subject": "물리학Ⅰ",
-      "teacher": "배기범",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=39l74_6ThkI"
-     },
-     {
-      "subject": "물리학Ⅰ",
-      "teacher": "김성재",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=tXVfrtp2Aeg"
-     },
-     {
-      "subject": "생명과학Ⅰ",
-      "teacher": "박지향",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=XVlNq9dkRDQ"
-     },
-     {
-      "subject": "지구과학Ⅰ",
-      "teacher": "오지훈",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=my8KkKKPSL0"
-     }
-    ]
-   },
-   {
-    "source": "이투스 유튜브",
-    "url": "https://www.youtube.com/@ETOOS_edu",
-    "lectures": [
-     {
-      "subject": "수학",
-      "teacher": "한정윤",
-      "items": [
-       "공통"
-      ],
-      "url": "https://www.youtube.com/watch?v=b88sB7PzEDc"
-     },
-     {
-      "subject": "영어",
-      "teacher": "김범구",
-      "items": [
-       "주요문항"
-      ],
-      "url": "https://www.youtube.com/watch?v=fSu2UyR2sUo"
      }
     ]
    },
@@ -20505,6 +20505,66 @@
     ]
    },
    {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "사회·문화",
+      "teacher": "윤성훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=UiyzlzxZelw"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "고석용",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=2JP79ReYlh0"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "오지훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=LCvWR3zmc9Q"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "백호",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Clmtt3pn4NU"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "오지훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=thbyf6Exl68"
+     }
+    ]
+   },
+   {
+    "source": "대성마이맥 유튜브",
+    "url": "https://www.youtube.com/@mimac_study",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "이미지",
+      "items": [
+       "공통, 1교시"
+      ],
+      "url": "https://www.youtube.com/watch?v=6XYaRG9FuZ8"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=417&gtab=1",
     "lectures": [
@@ -21327,66 +21387,6 @@
        "전문항"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
-     }
-    ]
-   },
-   {
-    "source": "메가스터디 유튜브",
-    "url": "https://www.youtube.com/@theMEGASTUDY",
-    "lectures": [
-     {
-      "subject": "사회·문화",
-      "teacher": "윤성훈",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=UiyzlzxZelw"
-     },
-     {
-      "subject": "화학Ⅰ",
-      "teacher": "고석용",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=2JP79ReYlh0"
-     },
-     {
-      "subject": "지구과학Ⅰ",
-      "teacher": "오지훈",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=LCvWR3zmc9Q"
-     },
-     {
-      "subject": "생명과학Ⅱ",
-      "teacher": "백호",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=Clmtt3pn4NU"
-     },
-     {
-      "subject": "지구과학Ⅱ",
-      "teacher": "오지훈",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=thbyf6Exl68"
-     }
-    ]
-   },
-   {
-    "source": "대성마이맥 유튜브",
-    "url": "https://www.youtube.com/@mimac_study",
-    "lectures": [
-     {
-      "subject": "수학",
-      "teacher": "이미지",
-      "items": [
-       "공통, 1교시"
-      ],
-      "url": "https://www.youtube.com/watch?v=6XYaRG9FuZ8"
      }
     ]
    },
@@ -22555,6 +22555,50 @@
     ]
    },
    {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "백호",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=d96qXbP1JJM"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "백호",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=kHedAK3UXxk"
+     }
+    ]
+   },
+   {
+    "source": "대성마이맥 유튜브",
+    "url": "https://www.youtube.com/@mimac_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "김젬마",
+      "items": [
+       "문학"
+      ],
+      "url": "https://www.youtube.com/watch?v=DEBijtjOEF8"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이미지",
+      "items": [
+       "공통, 1교시"
+      ],
+      "url": "https://www.youtube.com/watch?v=Ybtx5_vMLUY"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=421&gtab=1",
     "lectures": [
@@ -23379,50 +23423,6 @@
        "전문항"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
-     }
-    ]
-   },
-   {
-    "source": "메가스터디 유튜브",
-    "url": "https://www.youtube.com/@theMEGASTUDY",
-    "lectures": [
-     {
-      "subject": "생명과학Ⅰ",
-      "teacher": "백호",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=d96qXbP1JJM"
-     },
-     {
-      "subject": "생명과학Ⅱ",
-      "teacher": "백호",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=kHedAK3UXxk"
-     }
-    ]
-   },
-   {
-    "source": "대성마이맥 유튜브",
-    "url": "https://www.youtube.com/@mimac_study",
-    "lectures": [
-     {
-      "subject": "국어",
-      "teacher": "김젬마",
-      "items": [
-       "문학"
-      ],
-      "url": "https://www.youtube.com/watch?v=DEBijtjOEF8"
-     },
-     {
-      "subject": "수학",
-      "teacher": "이미지",
-      "items": [
-       "공통, 1교시"
-      ],
-      "url": "https://www.youtube.com/watch?v=Ybtx5_vMLUY"
      }
     ]
    }
@@ -24739,6 +24739,68 @@
     ]
    },
    {
+    "source": "대성마이맥 유튜브",
+    "url": "https://www.youtube.com/@mimac_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "정석민",
+      "items": [
+       "14~17번"
+      ],
+      "url": "https://www.youtube.com/watch?v=bCeq__I-a1A"
+     },
+     {
+      "subject": "국어",
+      "teacher": "이정수",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=xESUjrqWyfw"
+     },
+     {
+      "subject": "국어",
+      "teacher": "신한종",
+      "items": [
+       "독서"
+      ],
+      "url": "https://www.youtube.com/watch?v=PZfAChXTgFU"
+     },
+     {
+      "subject": "국어",
+      "teacher": "신한종",
+      "items": [
+       "독서"
+      ],
+      "url": "https://www.youtube.com/watch?v=pskK7J9oKqg"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김젬마",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=35q4TjTIcP4"
+     },
+     {
+      "subject": "수학",
+      "teacher": "한석원",
+      "items": [
+       "21번"
+      ],
+      "url": "https://www.youtube.com/watch?v=cKf2vYXq7Uc"
+     },
+     {
+      "subject": "수학",
+      "teacher": "한석원",
+      "items": [
+       "22번"
+      ],
+      "url": "https://www.youtube.com/watch?v=F461QYYbb1Q"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=427&gtab=1",
     "lectures": [
@@ -25189,68 +25251,6 @@
        "전문항"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
-     }
-    ]
-   },
-   {
-    "source": "대성마이맥 유튜브",
-    "url": "https://www.youtube.com/@mimac_study",
-    "lectures": [
-     {
-      "subject": "국어",
-      "teacher": "정석민",
-      "items": [
-       "14~17번"
-      ],
-      "url": "https://www.youtube.com/watch?v=bCeq__I-a1A"
-     },
-     {
-      "subject": "국어",
-      "teacher": "이정수",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=xESUjrqWyfw"
-     },
-     {
-      "subject": "국어",
-      "teacher": "신한종",
-      "items": [
-       "독서"
-      ],
-      "url": "https://www.youtube.com/watch?v=PZfAChXTgFU"
-     },
-     {
-      "subject": "국어",
-      "teacher": "신한종",
-      "items": [
-       "독서"
-      ],
-      "url": "https://www.youtube.com/watch?v=pskK7J9oKqg"
-     },
-     {
-      "subject": "국어",
-      "teacher": "김젬마",
-      "items": [
-       "총평"
-      ],
-      "url": "https://www.youtube.com/watch?v=35q4TjTIcP4"
-     },
-     {
-      "subject": "수학",
-      "teacher": "한석원",
-      "items": [
-       "21번"
-      ],
-      "url": "https://www.youtube.com/watch?v=cKf2vYXq7Uc"
-     },
-     {
-      "subject": "수학",
-      "teacher": "한석원",
-      "items": [
-       "22번"
-      ],
-      "url": "https://www.youtube.com/watch?v=F461QYYbb1Q"
      }
     ]
    },
@@ -26075,6 +26075,116 @@
        "강의 1개"
       ],
       "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20260000063"
+     }
+    ]
+   },
+   {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "정담온",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=Vcb7T7UsHNc"
+     },
+     {
+      "subject": "국어",
+      "teacher": "정담온",
+      "items": [
+       "언어와 매체"
+      ],
+      "url": "https://www.youtube.com/watch?v=BH8IoMBxXDU"
+     },
+     {
+      "subject": "국어",
+      "teacher": "박석준",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=mvMcRs3h_O0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "현우진",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=wPbjYI0ViJU"
+     },
+     {
+      "subject": "수학",
+      "teacher": "현우진",
+      "items": [
+       "미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=qCUelN6xxAo"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김성은",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=8_BEQeOweUo"
+     },
+     {
+      "subject": "수학",
+      "teacher": "양승진",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=zgpYmXh8RIM"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=J_VbBZ7aqdU"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김기철",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=kqrBvFxLzss"
+     },
+     {
+      "subject": "영어",
+      "teacher": "또선생",
+      "items": [
+       "독해"
+      ],
+      "url": "https://www.youtube.com/watch?v=7YK66s_1WyU"
+     },
+     {
+      "subject": "영어",
+      "teacher": "킹콩",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=lIk6IJ-qjhY"
+     },
+     {
+      "subject": "영어",
+      "teacher": "고정재",
+      "items": [
+       "독해"
+      ],
+      "url": "https://www.youtube.com/watch?v=dNeShecQBY0"
+     },
+     {
+      "subject": "영어",
+      "teacher": "라라",
+      "items": [
+       "듣기"
+      ],
+      "url": "https://www.youtube.com/watch?v=tN0cJjn0ZfA"
      }
     ]
    },
@@ -27109,116 +27219,6 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200393"
      }
     ]
-   },
-   {
-    "source": "메가스터디 유튜브",
-    "url": "https://www.youtube.com/@theMEGASTUDY",
-    "lectures": [
-     {
-      "subject": "국어",
-      "teacher": "정담온",
-      "items": [
-       "공통"
-      ],
-      "url": "https://www.youtube.com/watch?v=Vcb7T7UsHNc"
-     },
-     {
-      "subject": "국어",
-      "teacher": "정담온",
-      "items": [
-       "언어와 매체"
-      ],
-      "url": "https://www.youtube.com/watch?v=BH8IoMBxXDU"
-     },
-     {
-      "subject": "국어",
-      "teacher": "박석준",
-      "items": [
-       "공통"
-      ],
-      "url": "https://www.youtube.com/watch?v=mvMcRs3h_O0"
-     },
-     {
-      "subject": "수학",
-      "teacher": "현우진",
-      "items": [
-       "공통"
-      ],
-      "url": "https://www.youtube.com/watch?v=wPbjYI0ViJU"
-     },
-     {
-      "subject": "수학",
-      "teacher": "현우진",
-      "items": [
-       "미적분"
-      ],
-      "url": "https://www.youtube.com/watch?v=qCUelN6xxAo"
-     },
-     {
-      "subject": "수학",
-      "teacher": "김성은",
-      "items": [
-       "공통"
-      ],
-      "url": "https://www.youtube.com/watch?v=8_BEQeOweUo"
-     },
-     {
-      "subject": "수학",
-      "teacher": "양승진",
-      "items": [
-       "공통"
-      ],
-      "url": "https://www.youtube.com/watch?v=zgpYmXh8RIM"
-     },
-     {
-      "subject": "영어",
-      "teacher": "김지영",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=J_VbBZ7aqdU"
-     },
-     {
-      "subject": "영어",
-      "teacher": "김기철",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=kqrBvFxLzss"
-     },
-     {
-      "subject": "영어",
-      "teacher": "또선생",
-      "items": [
-       "독해"
-      ],
-      "url": "https://www.youtube.com/watch?v=7YK66s_1WyU"
-     },
-     {
-      "subject": "영어",
-      "teacher": "킹콩",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=lIk6IJ-qjhY"
-     },
-     {
-      "subject": "영어",
-      "teacher": "고정재",
-      "items": [
-       "독해"
-      ],
-      "url": "https://www.youtube.com/watch?v=dNeShecQBY0"
-     },
-     {
-      "subject": "영어",
-      "teacher": "라라",
-      "items": [
-       "듣기"
-      ],
-      "url": "https://www.youtube.com/watch?v=tN0cJjn0ZfA"
-     }
-    ]
    }
   ],
   "2026-05-g3": [
@@ -27393,6 +27393,60 @@
        "강의 1개"
       ],
       "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20260000110"
+     }
+    ]
+   },
+   {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "정담온",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=PEd7hbuAd-Y"
+     },
+     {
+      "subject": "국어",
+      "teacher": "정담온",
+      "items": [
+       "언어와 매체"
+      ],
+      "url": "https://www.youtube.com/watch?v=5XzV3UIgKgc"
+     },
+     {
+      "subject": "국어",
+      "teacher": "박석준",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=aImQa8qehxY"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이승효",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=D0e7fGskRk0"
+     },
+     {
+      "subject": "영어",
+      "teacher": "킹콩",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=BjWPIaiLa44"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=xk_X53ijTBY"
      }
     ]
    },
@@ -27944,60 +27998,6 @@
        "주요문항"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200393"
-     }
-    ]
-   },
-   {
-    "source": "메가스터디 유튜브",
-    "url": "https://www.youtube.com/@theMEGASTUDY",
-    "lectures": [
-     {
-      "subject": "국어",
-      "teacher": "정담온",
-      "items": [
-       "공통"
-      ],
-      "url": "https://www.youtube.com/watch?v=PEd7hbuAd-Y"
-     },
-     {
-      "subject": "국어",
-      "teacher": "정담온",
-      "items": [
-       "언어와 매체"
-      ],
-      "url": "https://www.youtube.com/watch?v=5XzV3UIgKgc"
-     },
-     {
-      "subject": "국어",
-      "teacher": "박석준",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=aImQa8qehxY"
-     },
-     {
-      "subject": "수학",
-      "teacher": "이승효",
-      "items": [
-       "공통"
-      ],
-      "url": "https://www.youtube.com/watch?v=D0e7fGskRk0"
-     },
-     {
-      "subject": "영어",
-      "teacher": "킹콩",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=BjWPIaiLa44"
-     },
-     {
-      "subject": "영어",
-      "teacher": "김지영",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=xk_X53ijTBY"
      }
     ]
    }
@@ -28982,6 +28982,28 @@
     ]
    },
    {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "사회·문화",
+      "teacher": "윤성훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=9pVEWjgKLzA"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "김용택",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=TlAxDIE4MbI"
+     }
+    ]
+   },
+   {
     "source": "메가스터디",
     "url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/exam_common_new/Explain/Explain_ex.asp?seq=356",
     "lectures": [
@@ -29496,6 +29518,28 @@
       "items": [
        "전범위"
       ]
+     }
+    ]
+   },
+   {
+    "source": "대성마이맥 유튜브",
+    "url": "https://www.youtube.com/@mimac_study",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "이미지",
+      "items": [
+       "공통, 1교시"
+      ],
+      "url": "https://www.youtube.com/watch?v=EocrnqQYLV8"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이미지",
+      "items": [
+       "미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=HHugKh-w3Y8"
      }
     ]
    },
@@ -30319,50 +30363,6 @@
     ]
    },
    {
-    "source": "메가스터디 유튜브",
-    "url": "https://www.youtube.com/@theMEGASTUDY",
-    "lectures": [
-     {
-      "subject": "사회·문화",
-      "teacher": "윤성훈",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=9pVEWjgKLzA"
-     },
-     {
-      "subject": "사회·문화",
-      "teacher": "김용택",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=TlAxDIE4MbI"
-     }
-    ]
-   },
-   {
-    "source": "대성마이맥 유튜브",
-    "url": "https://www.youtube.com/@mimac_study",
-    "lectures": [
-     {
-      "subject": "수학",
-      "teacher": "이미지",
-      "items": [
-       "공통, 1교시"
-      ],
-      "url": "https://www.youtube.com/watch?v=EocrnqQYLV8"
-     },
-     {
-      "subject": "수학",
-      "teacher": "이미지",
-      "items": [
-       "미적분"
-      ],
-      "url": "https://www.youtube.com/watch?v=HHugKh-w3Y8"
-     }
-    ]
-   },
-   {
     "source": "종로학원 유튜브",
     "url": "https://www.youtube.com/@jongroacademy",
     "lectures": [
@@ -30565,6 +30565,28 @@
        "강의 1개"
       ],
       "url": "https://www.ebsi.co.kr/ebs/lms/lmsx/retrieveSbjtDtl.ebs?courseId=S20260000316"
+     }
+    ]
+   },
+   {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "이승효",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=JcUgY5Bu9qA"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=YlFbrLoUUeI"
      }
     ]
    },
@@ -31009,28 +31031,6 @@
        "전문항"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200393"
-     }
-    ]
-   },
-   {
-    "source": "메가스터디 유튜브",
-    "url": "https://www.youtube.com/@theMEGASTUDY",
-    "lectures": [
-     {
-      "subject": "수학",
-      "teacher": "이승효",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=JcUgY5Bu9qA"
-     },
-     {
-      "subject": "영어",
-      "teacher": "김지영",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=YlFbrLoUUeI"
      }
     ]
    }
@@ -31976,6 +31976,68 @@
     ]
    },
    {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "생활과윤리",
+      "teacher": "김종익",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=NiRrvG_rpnU"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "김종익",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=2Ayt6wPW5m8"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "이다지",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=7Xq2KuLgxvk"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "윤성훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=sfexYCPk0eo"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김성재",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=hHb5jddN4pc"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "오지훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=f4mepdvgkyA"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "배기범",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=IQQZos0wNEQ"
+     }
+    ]
+   },
+   {
     "source": "메가스터디",
     "url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/exam_common_new/Explain/Explain_ex.asp?seq=360",
     "lectures": [
@@ -32446,6 +32508,36 @@
       "items": [
        "전범위"
       ]
+     }
+    ]
+   },
+   {
+    "source": "대성마이맥 유튜브",
+    "url": "https://www.youtube.com/@mimac_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "정석민",
+      "items": [
+       "독서"
+      ],
+      "url": "https://www.youtube.com/watch?v=Pg4La8-azRw"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이미지",
+      "items": [
+       "공통, 1교시"
+      ],
+      "url": "https://www.youtube.com/watch?v=m-YMsUE2lv0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이미지",
+      "items": [
+       "공통, 2교시"
+      ],
+      "url": "https://www.youtube.com/watch?v=WrnJcVMAYa4"
      }
     ]
    },
@@ -33208,98 +33300,6 @@
        "전문항"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
-     }
-    ]
-   },
-   {
-    "source": "메가스터디 유튜브",
-    "url": "https://www.youtube.com/@theMEGASTUDY",
-    "lectures": [
-     {
-      "subject": "생활과윤리",
-      "teacher": "김종익",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=NiRrvG_rpnU"
-     },
-     {
-      "subject": "윤리와사상",
-      "teacher": "김종익",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=2Ayt6wPW5m8"
-     },
-     {
-      "subject": "세계사",
-      "teacher": "이다지",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=7Xq2KuLgxvk"
-     },
-     {
-      "subject": "사회·문화",
-      "teacher": "윤성훈",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=sfexYCPk0eo"
-     },
-     {
-      "subject": "물리학Ⅰ",
-      "teacher": "김성재",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=hHb5jddN4pc"
-     },
-     {
-      "subject": "지구과학Ⅰ",
-      "teacher": "오지훈",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=f4mepdvgkyA"
-     },
-     {
-      "subject": "물리학Ⅱ",
-      "teacher": "배기범",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=IQQZos0wNEQ"
-     }
-    ]
-   },
-   {
-    "source": "대성마이맥 유튜브",
-    "url": "https://www.youtube.com/@mimac_study",
-    "lectures": [
-     {
-      "subject": "국어",
-      "teacher": "정석민",
-      "items": [
-       "독서"
-      ],
-      "url": "https://www.youtube.com/watch?v=Pg4La8-azRw"
-     },
-     {
-      "subject": "수학",
-      "teacher": "이미지",
-      "items": [
-       "공통, 1교시"
-      ],
-      "url": "https://www.youtube.com/watch?v=m-YMsUE2lv0"
-     },
-     {
-      "subject": "수학",
-      "teacher": "이미지",
-      "items": [
-       "공통, 2교시"
-      ],
-      "url": "https://www.youtube.com/watch?v=WrnJcVMAYa4"
      }
     ]
    },
@@ -34154,6 +34154,28 @@
     ]
    },
    {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "민동휘",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=bkAjj5Tiy8U"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=q5JIKEMwmlE"
+     }
+    ]
+   },
+   {
     "source": "메가스터디",
     "url": "https://www.megastudy.net/Entinfo/2027_jungsi/exam/exam_common_new/Explain/Explain_ex.asp?seq=363",
     "lectures": [
@@ -34550,28 +34572,6 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200530"
      }
     ]
-   },
-   {
-    "source": "메가스터디 유튜브",
-    "url": "https://www.youtube.com/@theMEGASTUDY",
-    "lectures": [
-     {
-      "subject": "수학",
-      "teacher": "민동휘",
-      "items": [
-       "공통"
-      ],
-      "url": "https://www.youtube.com/watch?v=bkAjj5Tiy8U"
-     },
-     {
-      "subject": "영어",
-      "teacher": "김지영",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=q5JIKEMwmlE"
-     }
-    ]
    }
   ],
   "2026-11-g3": [
@@ -34870,6 +34870,28 @@
     ]
    },
    {
+    "source": "메가스터디 유튜브",
+    "url": "https://www.youtube.com/@theMEGASTUDY",
+    "lectures": [
+     {
+      "subject": "생활과윤리",
+      "teacher": "김종익",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=beCgkDy9mSQ"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "김종익",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=yfnppyoM1os"
+     }
+    ]
+   },
+   {
     "source": "메가스터디",
     "url": "https://www.megastudy.net/Entinfo/2027_jiwon/exam/exam_common_new/Explain/Explain_ex.asp?seq=364",
     "lectures": [
@@ -35027,6 +35049,36 @@
     ]
    },
    {
+    "source": "대성마이맥 유튜브",
+    "url": "https://www.youtube.com/@mimac_study",
+    "lectures": [
+     {
+      "subject": "영어",
+      "teacher": "션티",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=7wPry3y5xtM"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "권용기",
+      "items": [
+       "전문항"
+      ],
+      "url": "https://www.youtube.com/watch?v=yhj8_0ueT5Q"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "연미정",
+      "items": [
+       "총평, 전문항"
+      ],
+      "url": "https://www.youtube.com/watch?v=twcwLSBdt6U"
+     }
+    ]
+   },
+   {
     "source": "대성마이맥",
     "url": "https://www.mimacstudy.com/hmockTest/HmockAnalysisExamCommentary.ds?groupNo=452&gtab=1",
     "lectures": [
@@ -35099,6 +35151,20 @@
       "items": [
        "전문항"
       ]
+     }
+    ]
+   },
+   {
+    "source": "이투스 유튜브",
+    "url": "https://www.youtube.com/@ETOOS_edu",
+    "lectures": [
+     {
+      "subject": "영어",
+      "teacher": "김범구",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=lUQAiHvnEaM"
      }
     ]
    },
@@ -35316,72 +35382,6 @@
        "전문항"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
-     }
-    ]
-   },
-   {
-    "source": "메가스터디 유튜브",
-    "url": "https://www.youtube.com/@theMEGASTUDY",
-    "lectures": [
-     {
-      "subject": "생활과윤리",
-      "teacher": "김종익",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=beCgkDy9mSQ"
-     },
-     {
-      "subject": "윤리와사상",
-      "teacher": "김종익",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=yfnppyoM1os"
-     }
-    ]
-   },
-   {
-    "source": "대성마이맥 유튜브",
-    "url": "https://www.youtube.com/@mimac_study",
-    "lectures": [
-     {
-      "subject": "영어",
-      "teacher": "션티",
-      "items": [
-       "총평"
-      ],
-      "url": "https://www.youtube.com/watch?v=7wPry3y5xtM"
-     },
-     {
-      "subject": "한국사",
-      "teacher": "권용기",
-      "items": [
-       "전문항"
-      ],
-      "url": "https://www.youtube.com/watch?v=yhj8_0ueT5Q"
-     },
-     {
-      "subject": "한국사",
-      "teacher": "연미정",
-      "items": [
-       "총평, 전문항"
-      ],
-      "url": "https://www.youtube.com/watch?v=twcwLSBdt6U"
-     }
-    ]
-   },
-   {
-    "source": "이투스 유튜브",
-    "url": "https://www.youtube.com/@ETOOS_edu",
-    "lectures": [
-     {
-      "subject": "영어",
-      "teacher": "김범구",
-      "items": [
-       "해설강의"
-      ],
-      "url": "https://www.youtube.com/watch?v=lUQAiHvnEaM"
      }
     ]
    },

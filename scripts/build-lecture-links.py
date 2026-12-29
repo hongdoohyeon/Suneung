@@ -305,8 +305,9 @@ def main() -> None:
     for k, rows in load_ged().items():
         rounds.setdefault(k, []).append({'source': '검스타트 유튜브', 'url': GED_CHANNEL, 'lectures': rows})
 
-    order = {'EBSi': 0, '메가스터디': 1, '대성마이맥': 2, '이투스': 3,
-             '메가스터디 유튜브': 4, '대성마이맥 유튜브': 5, '이투스 유튜브': 6, '종로학원 유튜브': 7, '검스타트 유튜브': 8}
+    # 같은 기관이면 공식 유튜브를 인강 사이트보다 먼저(사용자 요청 2026-12-29: 유튜브가 보기 편함)
+    order = {'EBSi': 0, '메가스터디 유튜브': 1, '메가스터디': 2, '대성마이맥 유튜브': 3, '대성마이맥': 4,
+             '이투스 유튜브': 5, '이투스': 6, '종로학원 유튜브': 7, '검스타트 유튜브': 8}
     lectures = load_lectures()
     n_rows = 0
     for k, v in rounds.items():
