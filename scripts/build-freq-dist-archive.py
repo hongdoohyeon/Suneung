@@ -119,7 +119,9 @@ def main() -> int:
         print(f"{d.name}: {len(seen)}개 영역/과목")
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     print(f"{len(out)}건 → {OUT.relative_to(ROOT)} ({OUT.stat().st_size / 1e6:.2f}MB)")
-    return 0
+    # 로컬 원본(scoring-archive-normalized)에 없는 회차는 손으로 옮긴 공식 표(data/raw/kice/freq-dist-tsv)에서 합친다.
+    import subprocess, sys
+    return subprocess.call([sys.executable, str(ROOT / "scripts/merge-freq-dist-tsv.py")])
 
 
 if __name__ == "__main__":

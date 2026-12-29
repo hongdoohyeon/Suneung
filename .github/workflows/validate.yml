@@ -57,6 +57,15 @@ jobs:
       - name: exams.json business rules
         run: npm run validate
 
+      # 빠진 칸 점검 — 같은 종류 시험(앞뒤 학년도)은 다 있는데 이 시험만 없는 칸을 요약에 띄운다. 막지는 않음.
+      # 예외는 data/field-gap-allow.json (시험 id 또는 "학년도|분류|유형|월|학년" 회차 키). 로컬: python3 scripts/audit-field-gaps.py --detail
+      - name: Field gap report (non-blocking)
+        continue-on-error: true
+        run: |
+          python3 scripts/audit-field-gaps.py --since "$(( $(date +%Y) - 1 ))" > /tmp/field-gaps.txt
+          head -1 /tmp/field-gaps.txt
+          { echo "### 빠진 칸 점검 (최근 학년도)"; echo '```'; cat /tmp/field-gaps.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
       # 등급컷 원점수 ↔ 입시기관 확정표 합의값 대조 — 미반영 차단, 오래된 공식 발표 전 추정값 경고 (2026-11 exam-12736)
       - name: Grade-cut consensus gap
         run: python3 scripts/academy-cuts/check_consensus_gap.py
