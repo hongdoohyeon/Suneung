@@ -2032,7 +2032,7 @@ def credit_note_html(it: dict) -> str:
 _LECTURE_LINKS: dict | None = None
 _LECTURE_META: dict = {}
 # 기관 순서 — 표에 새 기관(EBSi·메가스터디 등)이 들어오면 여기 순서대로 보인다
-_LECTURE_ORDER = ('EBSi', '메가스터디', '대성마이맥', '이투스', '메가스터디 유튜브', '대성마이맥 유튜브', '이투스 유튜브', '종로학원 유튜브')
+_LECTURE_ORDER = ('EBSi', '메가스터디', '대성마이맥', '이투스', '메가스터디 유튜브', '대성마이맥 유튜브', '이투스 유튜브', '종로학원 유튜브', '검스타트 유튜브')
 
 
 def _lecture_links_for(it: dict) -> list[dict]:
@@ -2051,10 +2051,13 @@ def _lecture_links_for(it: dict) -> list[dict]:
         grade = 3
     elif tg == 'education' and it.get('studentGrade'):
         grade = it['studentGrade']
+    elif tg == 'ged' and it.get('type') in ('ged_1', 'ged_2') and it.get('curriculum'):
+        grade = None       # 검정고시: 연도-ged회차-과정(초졸·중졸·고졸)
     else:
         return []
     try:
-        k = f'{int(it["examYear"])}-{int(it["month"]):02d}-g{int(grade)}'
+        k = (f'{int(it["examYear"])}-ged{it["type"][-1]}-{it["curriculum"]}' if grade is None
+             else f'{int(it["examYear"])}-{int(it["month"]):02d}-g{int(grade)}')
     except (KeyError, TypeError, ValueError):
         return []
     out = []

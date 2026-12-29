@@ -48,6 +48,8 @@ RAW = {'대성마이맥': ROOT / 'data/raw/lectures/daesung.json', '이투스': 
        '메가스터디': ROOT / 'data/raw/lectures/megastudy.json'}
 RAW_EBSI = ROOT / 'data/raw/lectures/ebsi.json'
 RAW_YT = ROOT / 'data/raw/lectures/youtube.json'
+RAW_GED = ROOT / 'data/raw/lectures/ged.json'
+GED_CHANNEL = 'https://www.youtube.com/@gumstart'   # 검스타트(신지원에듀) 공식 채널 — gumstart.sinjiwonedu.co.kr 가 링크
 # 유튜브는 기관 공식 채널만(재업로드·개인 채널 제외). 채널마다 기관 칸 이름
 YT_NAME = {'theMEGASTUDY': '메가스터디 유튜브', 'THE JONGRO': '종로학원 유튜브', '대성마이맥': '대성마이맥 유튜브', '이투스 채널': '이투스 유튜브'}
 YT_VIDEO = re.compile(r'^https://www\.youtube\.com/(watch\?v=[\w-]{11}|playlist\?list=[\w-]+)$')
@@ -66,7 +68,7 @@ ETOOS_DATES = {
     2025: {3: '0326', 5: '0508', 6: '0604', 7: '0710', 9: '0903', 10: '1014', 11: '1113'},
     2026: {3: '0324', 5: '0507', 6: '0604', 7: '0708', 9: '0902', 10: '1020', 11: '1119'},
 }
-CHECKED = '2026-12-28'
+CHECKED = '2026-12-29'
 
 # 사이트 회차 키와 기관 시행월이 다른 회차. 2023 고3 '4월 학력평가'는 2023-05-10 에 시행됐다
 # (EBSi 시리즈 목록 '2023학년도 고3 4월 학력평가' 시행 2023-05, 대성·이투스 5.10). 사이트는 2023-04-g3 로 둔다.
@@ -82,13 +84,16 @@ _RENAME = {'사회문화': '사회·문화', '정치와법': '정치와법', '�
            '인간발달': '인간 발달'}
 AREA_ORDER = ['국어', '수학', '영어', '한국사', '통합사회', '통합과학',
               '생활과윤리', '윤리와사상', '한국지리', '세계지리', '동아시아사', '세계사', '경제', '정치와법', '사회·문화',
-              '물리학Ⅰ', '화학Ⅰ', '생명과학Ⅰ', '지구과학Ⅰ', '물리학Ⅱ', '화학Ⅱ', '생명과학Ⅱ', '지구과학Ⅱ']
+              '물리학Ⅰ', '화학Ⅰ', '생명과학Ⅰ', '지구과학Ⅰ', '물리학Ⅱ', '화학Ⅱ', '생명과학Ⅱ', '지구과학Ⅱ',
+              # 검정고시
+              '사회', '과학', '도덕', '실과', '기술·가정', '정보', '체육', '음악', '미술']
 
 
 def norm_subject(raw: str) -> str:
     """기관 페이지 과목 이름 → 사이트 표기. 모르는 이름은 공백만 빼고 그대로."""
     s = re.sub(r'\s+', '', raw or '')
-    s = re.sub(r'^(사회|과학)>', '', s)          # 메가스터디 표기 예: 사회 > 생활과윤리
+    s = re.sub(r'^(사회|과학)>', '', s)
+    s = re.sub(r'\(필수과목\)$', '', s)          # EBSi '성공적인 직업 생활(필수과목)'          # 메가스터디 표기 예: 사회 > 생활과윤리
     for sci in _SCI:
         m = re.fullmatch(sci + r'(I|II|1|2|Ⅰ|Ⅱ)', s)
         if m:
@@ -159,7 +164,7 @@ def load_ebsi() -> dict:
         if not m or int(m.group(1)) == 0 or not c.get('held') or not c.get('teacher'):
             continue
         y, mo = map(int, c['held'].split('-'))
-        lm = re.search(r'고\d\s*(\d{1,2})월\s*학력평가', c.get('exam_label') or '')
+        lm = re.search(r'고\d\s*(\d{1,2})월\s*(?:학력평가|모의평가)', c.get('exam_label') or '')
         if lm:      # 학평은 시험 이름의 월로 맞춘다(2023 고3 4월 학평은 5월, 고1·2 11월 학평은 12월에 시행)
             mo = int(lm.group(1))
         names = [n.strip() for n in c.get('teachers') or [] if n and n.strip()]
@@ -187,6 +192,7 @@ def yt_parts(title: str) -> str:
     t = re.sub(r'^(\s*\[[^\]]*\]\s*)+', '', title)
     parts = [name for name, pat in YT_PART if re.search(pat, t)]
     parts += [m.group(0) for m in re.finditer(r'\d+(?:~\d+)?번', t)]
+    parts += [f'{m.group(1)}부' for m in re.finditer(r'\(([12])\)', t)]
     return ', '.join(parts) if parts else '해설강의'
 
 
@@ -219,8 +225,32 @@ def load_youtube() -> dict:
     return out
 
 
+def ged_key(year: int, rnd: int, curriculum: str) -> str:
+    return f'{year}-ged{rnd}-{curriculum}'
+
+
+def load_ged() -> dict:
+    """검정고시: 검스타트 공식 유튜브의 회차별 기출 해설 영상만(문항 하나짜리 쇼츠·유료 EBS 패키지·로그인 필요 자료 제외)."""
+    out: dict = {}
+    if not RAW_GED.exists():
+        return out
+    for v in json.loads(RAW_GED.read_text(encoding='utf-8')).get('items', []):
+        if v.get('source') != '검스타트 유튜브' or v.get('kind') or v.get('free') != 'yes' or not v.get('subject') \
+                or not YT_VIDEO.match(v.get('url') or '') or v.get('curriculum') not in ('초졸', '중졸', '고졸') \
+                or not v.get('year') or v.get('round') not in (1, 2):
+            continue
+        row = {'subject': norm_subject(v['subject']), 'teacher': (v.get('teacher') or '').strip() or '검스타트',
+               'items': [yt_parts(v.get('title') or '')], 'url': v['url']}
+        out.setdefault(ged_key(int(v['year']), int(v['round']), v['curriculum']), []).append(row)
+    for rows in out.values():
+        rows.sort(key=lambda r: subject_rank(r['subject']))
+    return out
+
+
 def round_label(it: dict) -> str:
     t, gy, ey, m = it.get('type'), it.get('gradeYear'), it.get('examYear'), it.get('month')
+    if it.get('typeGroup') == 'ged':
+        return f'{it.get("examYear")}년 제{str(it.get("type"))[-1]}회 {it.get("curriculum")} 검정고시'
     if it.get('typeGroup') == 'suneung':
         return {'csat': f'{gy}학년도 수능', 'june': f'{gy}학년도 6월 모평', 'sept': f'{gy}학년도 9월 모평'}.get(t, '')
     return f'{ey}년 {m}월 고{it.get("studentGrade")} 학평'
@@ -261,8 +291,11 @@ def main() -> None:
     for (src, k), x in sorted(load_youtube().items()):
         rounds.setdefault(k, []).append({'source': src, 'url': x['url'], 'lectures': x['rows']})
 
+    for k, rows in load_ged().items():
+        rounds.setdefault(k, []).append({'source': '검스타트 유튜브', 'url': GED_CHANNEL, 'lectures': rows})
+
     order = {'EBSi': 0, '메가스터디': 1, '대성마이맥': 2, '이투스': 3,
-             '메가스터디 유튜브': 4, '대성마이맥 유튜브': 5, '이투스 유튜브': 6, '종로학원 유튜브': 7}
+             '메가스터디 유튜브': 4, '대성마이맥 유튜브': 5, '이투스 유튜브': 6, '종로학원 유튜브': 7, '검스타트 유튜브': 8}
     lectures = load_lectures()
     n_rows = 0
     for k, v in rounds.items():
@@ -304,6 +337,9 @@ def main() -> None:
             g = 3
         elif tg == 'education' and it.get('studentGrade'):
             g = it['studentGrade']
+        elif tg == 'ged' and it.get('type') in ('ged_1', 'ged_2') and it.get('curriculum'):
+            by_round.setdefault(ged_key(int(it['examYear']), int(it['type'][-1]), it['curriculum']), []).append(it)
+            continue
         else:
             continue
         try:
@@ -320,9 +356,12 @@ def main() -> None:
         for it in its:
             for name in page_subject_keys(it):
                 exam_of.setdefault(name, it['id'])
-        y, m, g = re.match(r'(\d+)-(\d+)-g(\d)', k).groups()
-        kind = {'csat': '수능', 'june': '모평', 'sept': '모평'}.get(its[0].get('type'), '학평') \
-            if its[0].get('typeGroup') == 'suneung' else '학평'
+        if its[0].get('typeGroup') == 'ged':
+            y, m, g, kind = its[0]['examYear'], its[0]['month'], 0, '검정고시'
+        else:
+            y, m, g = re.match(r'(\d+)-(\d+)-g(\d)', k).groups()
+            kind = {'csat': '수능', 'june': '모평', 'sept': '모평'}.get(its[0].get('type'), '학평') \
+                if its[0].get('typeGroup') == 'suneung' else '학평'
         srcs = []
         for x in v:
             rows = [[r['subject'], r['teacher'], r['items'], exam_of.get(subject_key(r['subject'])), r.get('url')]
