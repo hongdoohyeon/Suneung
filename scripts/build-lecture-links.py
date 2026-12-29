@@ -221,8 +221,19 @@ def load_youtube() -> dict:
         x = out.setdefault((src, key(y, mo, g)), {'url': v['channel_url'], 'rows': []})
         x['rows'].append({'subject': subj, 'teacher': teacher, 'items': [title], 'url': v['url']})
     for x in out.values():
-        x['rows'].sort(key=lambda r: subject_rank(r['subject']))
+        sort_parts(x['rows'])
     return out
+
+
+def sort_parts(rows: list) -> None:
+    """과목 순서 → 같은 과목 안에선 강사가 처음 나온 순서 → 같은 강사의 1부·2부는 번호 순."""
+    first: dict = {}
+    for i, r in enumerate(rows):
+        first.setdefault((r['subject'], r['teacher']), i)
+    def part(r):
+        m = re.search(r'(\d)부', ' '.join(r['items']))
+        return int(m.group(1)) if m else 0
+    rows.sort(key=lambda r: (subject_rank(r['subject']), first[(r['subject'], r['teacher'])], part(r)))
 
 
 def ged_key(year: int, rnd: int, curriculum: str) -> str:
@@ -243,7 +254,7 @@ def load_ged() -> dict:
                'items': [yt_parts(v.get('title') or '')], 'url': v['url']}
         out.setdefault(ged_key(int(v['year']), int(v['round']), v['curriculum']), []).append(row)
     for rows in out.values():
-        rows.sort(key=lambda r: subject_rank(r['subject']))
+        sort_parts(rows)
     return out
 
 

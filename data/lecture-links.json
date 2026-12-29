@@ -27124,19 +27124,19 @@
      },
      {
       "subject": "국어",
-      "teacher": "박석준",
-      "items": [
-       "공통"
-      ],
-      "url": "https://www.youtube.com/watch?v=mvMcRs3h_O0"
-     },
-     {
-      "subject": "국어",
       "teacher": "정담온",
       "items": [
        "언어와 매체"
       ],
       "url": "https://www.youtube.com/watch?v=BH8IoMBxXDU"
+     },
+     {
+      "subject": "국어",
+      "teacher": "박석준",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=mvMcRs3h_O0"
      },
      {
       "subject": "수학",
@@ -35433,17 +35433,17 @@
       "subject": "수학",
       "teacher": "김하나",
       "items": [
-       "2부"
+       "1부"
       ],
-      "url": "https://www.youtube.com/watch?v=l6HijCdYBqU"
+      "url": "https://www.youtube.com/watch?v=-YZPbkFPzZE"
      },
      {
       "subject": "수학",
       "teacher": "김하나",
       "items": [
-       "1부"
+       "2부"
       ],
-      "url": "https://www.youtube.com/watch?v=-YZPbkFPzZE"
+      "url": "https://www.youtube.com/watch?v=l6HijCdYBqU"
      },
      {
       "subject": "영어",
@@ -35697,17 +35697,17 @@
       "subject": "과학",
       "teacher": "박하얀",
       "items": [
-       "2부"
+       "1부"
       ],
-      "url": "https://www.youtube.com/watch?v=IZMPrSi0_iY"
+      "url": "https://www.youtube.com/watch?v=RtMjb7iFsKk"
      },
      {
       "subject": "과학",
       "teacher": "박하얀",
       "items": [
-       "1부"
+       "2부"
       ],
-      "url": "https://www.youtube.com/watch?v=RtMjb7iFsKk"
+      "url": "https://www.youtube.com/watch?v=IZMPrSi0_iY"
      },
      {
       "subject": "도덕",
