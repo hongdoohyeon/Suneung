@@ -1069,11 +1069,12 @@ body:has(.selbar:not([hidden])) .pagination-wrap { margin-bottom: 72px; }
 .exam-tabs__n--changed { background: var(--t5-bg); color: var(--t5); }
 .exam-tabs > .ink-bar { bottom: -1px; }
 .exam-tabs:has(> .ink-bar) .exam-tabs__tab[aria-selected="true"] { border-bottom-color: transparent; }
-body:not([data-exam-tab="obj"]) #objections:not(:target) { display: none; }
-body:not([data-exam-tab="listen"]) #listening:not(:target) { display: none; }
+/* 스크립트가 탭을 정한 뒤엔 탭만 따른다 — 주소창 #… 는 replaceState 로 지워도 :target 이 남아 다른 탭에 겹쳐 보였다(2026-12-29) */
+body[data-exam-tab]:not([data-exam-tab="obj"]) #objections, body:not([data-exam-tab]) #objections:not(:target) { display: none; }
+body[data-exam-tab]:not([data-exam-tab="listen"]) #listening, body:not([data-exam-tab]) #listening:not(:target) { display: none; }
 body[data-exam-tab="listen"] #main > :not(.exam__crumb):not(.exam__top):not(.exam__subjects):not(.exam-tabs):not(#listening) { display: none; }
 body[data-exam-tab="obj"] #main > :not(.exam__crumb):not(.exam__top):not(.exam__subjects):not(.exam-tabs):not(#objections) { display: none; }
-body:not([data-exam-tab="lec"]) #lectures:not(:target) { display: none; }
+body[data-exam-tab]:not([data-exam-tab="lec"]) #lectures, body:not([data-exam-tab]) #lectures:not(:target) { display: none; }
 body[data-exam-tab="lec"] #main > :not(.exam__crumb):not(.exam__top):not(.exam__subjects):not(.exam-tabs):not(#lectures) { display: none; }
 /* 탭이 넷이면 폰에서 한 줄을 넘는다 — 옆으로 밀어 보게 */
 @media (max-width: 640px) {
