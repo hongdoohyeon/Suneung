@@ -1877,8 +1877,9 @@ def exam_insight_html(it: dict, series: list[dict], scores: dict) -> str:
         prev = past[-1]; d = round(val - metric(prev), 2)
         lab = html_escape((f"{prev.get('examYear')}년 {prev.get('month')}월" if prev.get('typeGroup') == 'education' and prev.get('examYear')
                            else f"{prev.get('gradeYear')}학년도 {KOREAN_TYPE_LABEL.get(prev.get('type'), '')}".strip()), quote=False)
-        prev_stem = (f'직전 회차({lab})보다 <span class="spoil-val">{fmt(abs(d))}{unit}</span> {"높" if d > 0 else "낮"}'
-                     if d else f'직전 회차({lab})와 같')
+        # 높/낮·같 도 값이다(쉬워졌는지 드러남) — 스포일러 방지 때 함께 가린다
+        prev_stem = (f'직전 회차({lab})보다 <span class="spoil-val">{fmt(abs(d))}{unit} {"높" if d > 0 else "낮"}</span>'
+                     if d else f'직전 회차({lab})와 <span class="spoil-val">같</span>')
     what_word = '1등급 비율은' if ratio_mode else '1등급컷은'
     out = []
     if rank_stem and prev_stem:
@@ -2406,7 +2407,7 @@ def suneung_dist_html(it: dict) -> str:
     body = _stat_cards(cells)
     if svg:
         body += ('<section class="exam-card"><header class="exam-card__head"><h3 class="exam-card__title">표준점수 분포</h3>'
-                 f'<span class="exam-card__hint">가장 많은 점수 {mode}점</span></header>'
+                 f'<span class="exam-card__hint">가장 많은 점수 <span class="spoil-val">{mode}점</span></span></header>'
                  f'<div class="exam-card__body spoil-val">{svg}</div></section>')
     body += (f'<p class="exam-official__src">{scope}한국교육과정평가원이 교육부 보도자료로 공개한 표준점수 도수분포로 계산했습니다.</p>')
     return _official_section('점수 분포', body)
@@ -2509,7 +2510,7 @@ def entrance_dist_html(it: dict) -> str:
             continue
         title = '표준점수 분포' + (f' · {_TRACK_LABEL[t]}' if _TRACK_LABEL[t] and len(order) > 1 else '')
         body += (f'<section class="exam-card"><header class="exam-card__head"><h3 class="exam-card__title">{title}</h3>'
-                 f'<span class="exam-card__hint">5점 구간 · 가장 많은 구간 {facts[t][1]}점</span></header>'
+                 f'<span class="exam-card__hint">5점 구간 · 가장 많은 구간 <span class="spoil-val">{facts[t][1]}점</span></span></header>'
                  f'<div class="exam-card__body spoil-val">{svg}</div></section>')
     _rank = {'': 0, 'common': 0, 'med': 1, 'dent': 2}
     others = [(a, t, _bin_facts(_bins(tr[t]))) for a, tr in year.items() if a != subj
