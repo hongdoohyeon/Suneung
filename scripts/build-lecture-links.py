@@ -181,8 +181,8 @@ def load_ebsi() -> dict:
 
 
 YT_PART = [('총평', r'총평'), ('전문항', r'전\s*문항'), ('주요문항', r'주요\s*문항'), ('공통', r'공통'),
-           ('미적분', r'미적분'), ('확률과 통계', r'확률과\s*통계'), ('기하', r'기하'),
-           ('언어와 매체', r'언어와\s*매체'), ('화법과 작문', r'화법과\s*작문'), ('독서', r'독서'), ('문학', r'문학'),
+           ('미적분', r'미적분'), ('확률과 통계', r'확률과\s*통계|확통'), ('기하', r'기하'),
+           ('언어와 매체', r'언어와\s*매체|언매'), ('화법과 작문', r'화법과\s*작문|화작'), ('독서', r'독서'), ('문학', r'문학'),
            ('듣기', r'듣기'), ('독해', r'독해'), ('1교시', r'1\s*교시'), ('2교시', r'2\s*교시')]
 
 
@@ -194,6 +194,9 @@ def yt_parts(title: str) -> str:
     parts += [m.group(0) for m in re.finditer(r'\d+(?:~\d+)?번', t)]
     parts += [f'{m.group(1)}부' for m in re.finditer(r'\(([12])\)', t)]
     return ', '.join(parts) if parts else '해설강의'
+
+
+YT_LANG = ('독일어', '프랑스어', '스페인어', '중국어', '일본어', '러시아어', '아랍어', '베트남어', '한문')
 
 
 def load_youtube() -> dict:
@@ -208,7 +211,7 @@ def load_youtube() -> dict:
                 or not YT_CHANNEL.match(v.get('channel_url') or '') or not re.match(r'^\d{4}-\d{2}$', v.get('held') or ''):
             continue
         subj = norm_subject(re.sub(r'\(.*$', '', v.get('subject') or ''))
-        if subj not in AREA_ORDER:
+        if subj not in AREA_ORDER and subj not in YT_LANG:
             continue
         y, mo = map(int, v['held'].split('-'))
         g = int(v.get('grade') or 3)
@@ -219,6 +222,9 @@ def load_youtube() -> dict:
         if not title:
             continue
         x = out.setdefault((src, key(y, mo, g)), {'url': v['channel_url'], 'rows': []})
+        if any(r['subject'] == subj and r['teacher'] == teacher and r['items'] == [title] for r in x['rows']) \
+                and title != '해설강의':
+            continue      # 같은 강사가 같은 부분을 다시 올린 영상은 한 줄만
         x['rows'].append({'subject': subj, 'teacher': teacher, 'items': [title], 'url': v['url']})
     for x in out.values():
         sort_parts(x['rows'])
