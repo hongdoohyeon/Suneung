@@ -1111,8 +1111,29 @@ body[data-exam-tab="lec"] #main > :not(.exam__crumb):not(.exam__top):not(.exam__
 .grade-table.lec-table td:not(:last-child) { white-space: nowrap; }
 .grade-table.lec-table th:last-child, .grade-table.lec-table td:last-child { width: 100%; }
 .lec-table.is-one .lec-c-subj { display: none; }
+/* 유튜브 해설 = 썸네일 카드(이미지는 늦게 불러옴). 인강 사이트 줄은 위 표 그대로 */
+.lec-sub { margin: 4px 0 10px; font-size: 13px; font-weight: var(--ui-weight); color: var(--ink-4); letter-spacing: 0; }
+.lec-vids + .lec-sub { margin-top: 22px; }
+.lec-sub[hidden], .lec-vids[hidden], .lec-vid[hidden], .lec-table[hidden] { display: none; }
+.lec-vids { display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 16px 14px; margin-bottom: 4px; }
+.lec-vid { display: flex; flex-direction: column; gap: 2px; min-width: 0; color: var(--ink); text-decoration: none; }
+.lec-vid__thumb { display: block; aspect-ratio: 16 / 9; margin-bottom: 6px; border-radius: var(--r-sm); overflow: hidden; background: var(--fill); }
+.lec-vid__thumb img { display: block; width: 100%; height: 100%; object-fit: cover; transition: filter .3s, opacity .3s; }
+.lec-vid__t { font-size: 14.5px; font-weight: var(--ui-weight); line-height: 1.35; }
+.lec-vid__m, .lec-vid__s { font-size: 13px; line-height: 1.4; color: var(--ink-4); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lec-vid__m { color: var(--ink-3); }
+.lec-vid:hover .lec-vid__t { text-decoration: underline; text-underline-offset: 3px; }
+.lec-vids.is-one .lec-c-subj { display: none; }
+/* 스포일러 방지: 썸네일에 박힌 예상 등급컷 같은 글자까지 가린다(이 탭에도 스위치가 있다) */
+:root[data-spoiler="on"] .lectures:has([data-spoiler-toggle]) .lec-vid__thumb img { filter: blur(10px) grayscale(1); opacity: .5; }
 @media (max-width: 640px) {
   .lec-table { font-size: 13.5px; }
+  .lec-vids { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 10px; }
+  /* 폰: 강사 여럿·긴 기관 이름이 한 줄로 버티면 강의 칸이 글자 하나 폭으로 눌린다 — 줄바꿈을 허용 */
+  .grade-table.lec-table tbody td:not(:last-child), .lec-table td a { white-space: normal; }
+  .grade-table.lec-table tbody td:nth-child(3) { white-space: nowrap; }
+  .grade-table.lec-table th:last-child, .grade-table.lec-table td:last-child { width: auto; min-width: 6.5em; }
+  .lec-vid__t { font-size: 14px; }
   .lectures .exam-section__head { justify-content: flex-start; }
 }
 

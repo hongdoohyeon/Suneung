@@ -2075,6 +2075,11 @@ def _lecture_links_for(it: dict) -> list[dict]:
     return out
 
 
+def _yt_id(url: str):
+    m = re.match(r'^https://(?:www\.|m\.)?(?:youtube\.com/(?:watch\?(?:.*&)?v=|shorts/|live/)|youtu\.be/)([A-Za-z0-9_-]{11})(?:[&?#/]|$)', str(url or ''))
+    return m.group(1) if m else None
+
+
 def lecture_tab_html(it: dict) -> tuple[str, str]:
     """상세 페이지 '해설강의' 탭 — (탭 버튼, 본문). 바깥 사이트 링크만(영상·이미지 없음), 새 탭.
     본문은 등급컷 표와 같은 grade-table — 과목·강사·기관·강의 한 줄씩, 이 페이지 과목이 위.
@@ -2097,7 +2102,7 @@ def lecture_tab_html(it: dict) -> tuple[str, str]:
     order = list(groups)
     page_subj = next((g for g in order if re.sub(r'\s+', '', g) in mine), None)
     order = sorted(order, key=lambda g: g != page_subj)      # 안정 정렬: 이 페이지 과목만 앞으로
-    trs = []
+    trs, vids = [], []
     for g in order:
         for src, url, r in groups[g]:
             # 강의 이름(준비중은 수집 단계에서 이미 뺐다). 줄 주소가 있으면(EBSi 과목별 강좌) 그걸, 없으면 회차 페이지
@@ -2106,6 +2111,15 @@ def lecture_tab_html(it: dict) -> tuple[str, str]:
             if not items:
                 continue
             row_url = r.get('url') if re.match(r'^https://', str(r.get('url') or '')) else url
+            vid = _yt_id(row_url) if src.endswith(' 유튜브') else None
+            if vid:
+                # 유튜브 영상 한 편 = 썸네일 카드(이미지 주소만, 늦게 불러옴). 영상은 유튜브에서 열린다.
+                vids.append(f'<a class="lec-vid" href="{attr(row_url)}" target="_blank" rel="noopener" data-subj="{attr(g)}" data-src="{attr(seg_of(src))}">'
+                            f'<span class="lec-vid__thumb"><img src="https://i.ytimg.com/vi/{vid}/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async"></span>'
+                            f'<span class="lec-vid__t">{esc(r["teacher"])}</span>'
+                            f'<span class="lec-vid__m"><span class="lec-c-subj">{esc(g)} · </span>{", ".join(items)}</span>'
+                            f'<span class="lec-vid__s">{esc(src[:-4])}</span></a>')
+                continue
             trs.append(f'<tr data-subj="{attr(g)}" data-src="{attr(seg_of(src))}"><td class="lec-c-subj">{esc(g)}</td>'
                        f'<td><a href="{attr(row_url)}" target="_blank" rel="noopener">{esc(r["teacher"])}</a></td>'
                        f'<td class="is-muted">{esc(src)}</td><td>{", ".join(items)}</td></tr>')
@@ -2119,7 +2133,7 @@ def lecture_tab_html(it: dict) -> tuple[str, str]:
                 + (f' ({esc(checked)} 확인)' if checked else '') + '</p>'
                 f'<p class="grade-table__src"><a href="{attr(more)}">{esc(more_label)}</a></p>')
     segs = ''
-    if trs:
+    if trs or vids:
         if page_subj and len(order) > 1:
             segs += (f'<div class="seg lec-seg" role="group" aria-label="과목" hidden>'
                      f'<button type="button" data-f-subj="{attr(page_subj)}" aria-pressed="true">{esc(page_subj)}</button>'
@@ -2132,10 +2146,18 @@ def lecture_tab_html(it: dict) -> tuple[str, str]:
                      + ''.join(f'<button type="button" data-f-src="{attr(n)}" aria-pressed="false">{esc(n)}</button>' for n in used)
                      + '</div>')
         table = ('<table class="grade-table lec-table"><thead><tr><th scope="col" class="lec-c-subj">과목</th><th scope="col">강사</th>'
-                 f'<th scope="col">기관</th><th scope="col">강의</th></tr></thead><tbody>{"".join(trs)}</tbody></table>')
+                 f'<th scope="col">기관</th><th scope="col">강의</th></tr></thead><tbody>{"".join(trs)}</tbody></table>') if trs else ''
+        if vids:
+            both = bool(trs)
+            table = ((f'<h3 class="lec-sub" data-lec-part="vid">유튜브</h3>' if both else '')
+                     + f'<div class="lec-vids" data-lec-part="vid">{"".join(vids)}</div>'
+                     + (f'<h3 class="lec-sub" data-lec-part="tab">인강 사이트</h3>' if both else '') + table)
+            if it.get('typeGroup') != 'ged':
+                # 썸네일에 예상 등급컷 같은 글자가 박혀 있을 수 있다 — 이 탭에서도 스포일러 방지를 끄고 켤 수 있게
+                segs = segs + _SPOIL_TOGGLE
     else:
         table = ''
-    n = len(groups.get(page_subj, [])) if page_subj else len(trs)
+    n = len(groups.get(page_subj, [])) if page_subj else len(trs) + len(vids)
     badge = f'<span class="exam-tabs__n">{n}</span>' if n else ''
     tab = (f'<a class="exam-tabs__tab" role="tab" id="examTabLec" href="#lectures" data-exam-tab="lec" aria-selected="false">'
            f'해설강의{badge}</a>')
