@@ -1118,14 +1118,12 @@ body[data-exam-tab="lec"] #main > :not(.exam__crumb):not(.exam__top):not(.exam__
 .lec-vids { display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 16px 14px; margin-bottom: 4px; }
 .lec-vid { display: flex; flex-direction: column; gap: 2px; min-width: 0; color: var(--ink); text-decoration: none; }
 .lec-vid__thumb { display: block; aspect-ratio: 16 / 9; margin-bottom: 6px; border-radius: var(--r-sm); overflow: hidden; background: var(--fill); }
-.lec-vid__thumb img { display: block; width: 100%; height: 100%; object-fit: cover; transition: filter .3s, opacity .3s; }
+.lec-vid__thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .lec-vid__t { font-size: 14.5px; font-weight: var(--ui-weight); line-height: 1.35; }
 .lec-vid__m, .lec-vid__s { font-size: 13px; line-height: 1.4; color: var(--ink-4); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .lec-vid__m { color: var(--ink-3); }
 .lec-vid:hover .lec-vid__t { text-decoration: underline; text-underline-offset: 3px; }
 .lec-vids.is-one .lec-c-subj { display: none; }
-/* 스포일러 방지: 썸네일에 박힌 예상 등급컷 같은 글자까지 가린다(이 탭에도 스위치가 있다) */
-:root[data-spoiler="on"] .lectures:has([data-spoiler-toggle]) .lec-vid__thumb img { filter: blur(10px) grayscale(1); opacity: .5; }
 @media (max-width: 640px) {
   .lec-table { font-size: 13.5px; }
   .lec-vids { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 10px; }

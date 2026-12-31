@@ -2152,9 +2152,6 @@ def lecture_tab_html(it: dict) -> tuple[str, str]:
             table = ((f'<h3 class="lec-sub" data-lec-part="vid">유튜브</h3>' if both else '')
                      + f'<div class="lec-vids" data-lec-part="vid">{"".join(vids)}</div>'
                      + (f'<h3 class="lec-sub" data-lec-part="tab">인강 사이트</h3>' if both else '') + table)
-            if it.get('typeGroup') != 'ged':
-                # 썸네일에 예상 등급컷 같은 글자가 박혀 있을 수 있다 — 이 탭에서도 스포일러 방지를 끄고 켤 수 있게
-                segs = segs + _SPOIL_TOGGLE
     else:
         table = ''
     n = len(groups.get(page_subj, [])) if page_subj else len(trs) + len(vids)
