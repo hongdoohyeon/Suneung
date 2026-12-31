@@ -412,6 +412,8 @@ main { flex: 1 0 auto; width: 100%; }
 /* 비교 그래프는 숨기지 않는다 — 막대 높이·색은 위 .bar__fill 규칙으로 같게, 값만 흐리게, 회차 이름은 읽히게(2026-12-29) */
 :root[data-spoiler="on"] .bars.spoil-val { filter: none; opacity: 1; user-select: auto; pointer-events: auto; }
 :root[data-spoiler="on"] .bars .bar__v { filter: blur(6px) grayscale(1); opacity: .55; user-select: none; }
+/* 해설강의 탭에선 스포일러 방지를 쓰지 않음(사용자 요청 2026-12-31) — 제목 아래 1등급컷 문장도 그대로 보임 */
+:root[data-spoiler="on"] body[data-exam-tab="lec"] .spoil-val { filter: none; opacity: 1; user-select: auto; pointer-events: auto; }
 /* 해설 본문·회차 총평도 결과(표준점수·1등급 비율 등)를 문장으로 담아 함께 모자이크 — 제목만 남긴다.
    스포일러 스위치가 보이는 페이지에서만(숨은 등급컷 칸의 스위치는 끌 수 없으므로 제외) (2026-12-29) */
 :root[data-spoiler="on"] body:has(#gradeDist:not([hidden]):not(.exam-section--open) [data-spoiler-toggle]) .exam__body > :not(h2):not(.exam__body-meta),

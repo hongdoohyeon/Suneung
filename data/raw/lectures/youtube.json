@@ -2,7 +2,7 @@
  "_meta": {
   "source": "YouTube 공식 채널",
   "checked": "2026-12-28",
-  "how": "유튜브 검색·채널 동영상/재생목록 페이지를 브라우저로 읽어(영상 재생 없이) 기관 공식 채널(인증 표시 또는 기관 사이트가 공식 채널로 링크)이 올린 해설 영상만 적었다. 다른 사람이 다시 올린 영상·학생/개인 채널·뉴스는 뺐다. 1차: Read in a shared remote browser (no watch pages opened, no sign-in, no clicks on ads): YouTube channel /playlists, /search tabs, playlist pages and a few global search pages, with hl=ko&persist_hl=1 so titles show in Korean. Official = verified badge, or the channel is linked from the institution's  / 2차: Remote browser (YouTube UI set to Korean via persist_hl). Read channel search tabs, channel playlist tabs and playlist pages of official channels only; no watch pages opened. Titles copied exactly as shown in Korean UI; published = relative time shown on the listing page on 2026-12-28. / 3차(2026-12-31): 메가스터디 공식 채널(@theMEGASTUDY) 재생목록 '만점 고! 수능, 모의고사 해설강의'(PLZgNBLeF1T0JfoAfdVuYdEOLUhLKR4KSD) 목록 페이지를 원격 브라우저로 읽어(영상 재생 없음) 제목을 그대로 옮겼다. 제목의 연도·학년·달·과목으로 회차를 정하고, 연도·학년이 없거나 과목이 Ⅰ/Ⅱ로 정해지지 않는 영상, 사이트에 그 회차·과목 시험 페이지가 없는 영상, 같은 강사의 같은 강의 재업로드는 뺐다. '학년도' 표기는 고3만 받았다(시행 연도 = 학년도 - 1).",
+  "how": "유튜브 검색·채널 동영상/재생목록 페이지를 브라우저로 읽어(영상 재생 없이) 기관 공식 채널(인증 표시 또는 기관 사이트가 공식 채널로 링크)이 올린 해설 영상만 적었다. 다른 사람이 다시 올린 영상·학생/개인 채널·뉴스는 뺐다. 1차: Read in a shared remote browser (no watch pages opened, no sign-in, no clicks on ads): YouTube channel /playlists, /search tabs, playlist pages and a few global search pages, with hl=ko&persist_hl=1 so titles show in Korean. Official = verified badge, or the channel is linked from the institution's  / 2차: Remote browser (YouTube UI set to Korean via persist_hl). Read channel search tabs, channel playlist tabs and playlist pages of official channels only; no watch pages opened. Titles copied exactly as shown in Korean UI; published = relative time shown on the listing page on 2026-12-28. / 3차(2026-12-31): 메가스터디 공식 채널(@theMEGASTUDY) 재생목록 '만점 고! 수능, 모의고사 해설강의'(PLZgNBLeF1T0JfoAfdVuYdEOLUhLKR4KSD) 목록 페이지를 원격 브라우저로 읽어(영상 재생 없음) 제목을 그대로 옮겼다. 제목의 연도·학년·달·과목으로 회차를 정하고, 연도·학년이 없거나 과목이 Ⅰ/Ⅱ로 정해지지 않는 영상, 사이트에 그 회차·과목 시험 페이지가 없는 영상, 같은 강사의 같은 강의 재업로드는 뺐다. '학년도' 표기는 고3만 받았다(시행 연도 = 학년도 - 1). / 2026-12-31 점검: 사이트에 건 유튜브 영상 670개를 50개씩 유튜브 임시 재생목록(watch_videos)으로 열어 모두 공개 상태인지 확인했다. 비공개로 바뀐 2개(대성마이맥 정석민 2026학년도 수능 국어 14~17번, 2026년 9월 모평 국어 독서)는 뺐다.",
   "channels": {
    "THE JONGRO": {
     "url": "https://www.youtube.com/@jongroacademy",
@@ -532,20 +532,6 @@
    "held": "2025-11",
    "kind": "csat",
    "subject": "국어",
-   "teacher": "정석민",
-   "channel": "대성마이맥",
-   "channel_url": "https://www.youtube.com/@mimac_study",
-   "official": "institution",
-   "why_official": "linked from mimacstudy.com home page (youtube.com/channel/UCKziRqbw2AvmAJ5wcYXRaMw = @mimac_study); channel description '대성마이맥 공식 유튜브 채널'",
-   "title": "[대성마이맥] 국어 정석민T - 2026학년도 수능 국어 14~17번 문항(인격의 동일성) 해설 강의",
-   "url": "https://www.youtube.com/watch?v=bCeq__I-a1A",
-   "published": "9개월 전"
-  },
-  {
-   "exam": "2026학년도 수능",
-   "held": "2025-11",
-   "kind": "csat",
-   "subject": "국어",
    "teacher": "이정수",
    "channel": "대성마이맥",
    "channel_url": "https://www.youtube.com/@mimac_study",
@@ -638,20 +624,6 @@
    "title": "[대성마이맥] 수학 이미지T - 2025년 고3 9월 모평 수학 공통1교시 해설강의",
    "url": "https://www.youtube.com/watch?v=Ybtx5_vMLUY",
    "published": "1년 전"
-  },
-  {
-   "exam": "2027학년도 9월 모의평가",
-   "held": "2026-09",
-   "kind": "sept",
-   "subject": "국어",
-   "teacher": "정석민",
-   "channel": "대성마이맥",
-   "channel_url": "https://www.youtube.com/@mimac_study",
-   "official": "institution",
-   "why_official": "linked from mimacstudy.com home page (youtube.com/channel/UCKziRqbw2AvmAJ5wcYXRaMw = @mimac_study); channel description '대성마이맥 공식 유튜브 채널'",
-   "title": "[대성마이맥] 국어 정석민T - 2026년 고3 9월 모평 국어 독서 해설강의",
-   "url": "https://www.youtube.com/watch?v=Pg4La8-azRw",
-   "published": "3개월 전"
   },
   {
    "exam": "2027학년도 9월 모의평가",
