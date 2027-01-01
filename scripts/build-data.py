@@ -2092,6 +2092,7 @@ def lecture_tab_html(it: dict) -> tuple[str, str]:
     rank = lambda s: _LECTURE_ORDER.index(s) if s in _LECTURE_ORDER else len(_LECTURE_ORDER)
     links = sorted(links, key=lambda x: rank(x['source']))
     mine = {re.sub(r'\s+', '', x) for x in (it.get('subject'), it.get('subSubject')) if x}
+    mine |= {re.sub(r'^물리(?!학)', '물리학', x) for x in mine}     # 옛 시험 페이지 '물리Ⅰ' = 강의 쪽 '물리학Ⅰ'
     groups: dict = {}          # 과목 → [(기관, 주소, 줄)]
     for x in links:
         for r in x.get('lectures') or []:

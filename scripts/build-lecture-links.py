@@ -183,7 +183,9 @@ def load_ebsi() -> dict:
 YT_PART = [('총평', r'총평'), ('전문항', r'전\s*문항'), ('주요문항', r'주요\s*문항'), ('공통', r'공통'),
            ('미적분', r'미적분'), ('확률과 통계', r'확률과\s*통계|확통'), ('기하', r'기하'),
            ('언어와 매체', r'언어와\s*매체|언매'), ('화법과 작문', r'화법과\s*작문|화작'), ('독서', r'독서'), ('문학', r'문학'),
-           ('듣기', r'듣기'), ('독해', r'독해'), ('1교시', r'1\s*교시'), ('2교시', r'2\s*교시')]
+           ('듣기', r'듣기'), ('독해', r'독해'), ('1교시', r'1\s*교시'), ('2교시', r'2\s*교시'),
+           ('전반부', r'전반부'), ('초반부', r'초반부'), ('중반부', r'중반부'), ('후반부', r'후반부'),
+           ('객관식', r'객관식'), ('주관식', r'주관식'), ('고난도 문항', r'고난도\s*문항')]
 
 
 def yt_parts(title: str) -> str:
@@ -191,6 +193,7 @@ def yt_parts(title: str) -> str:
     제목 단어를 그대로 쓰고 새로 지어내지 않는다."""
     t = re.sub(r'^(\s*\[[^\]]*\]\s*)+', '', title)
     parts = [name for name, pat in YT_PART if re.search(pat, t)]
+    parts += [re.sub(r'\s+', ' ', m.group(0)) for m in re.finditer(r'오답률\s*Top\s*\d+(?:\s*~\s*\d+)?', t)]
     parts += [m.group(0) for m in re.finditer(r'\d+(?:~\d+)?번', t)]
     parts += [f'{m.group(1)}부' for m in re.finditer(r'\(([12])\)', t)]
     return ', '.join(parts) if parts else '해설강의'
