@@ -11822,6 +11822,44 @@
       "url": "https://www.youtube.com/watch?v=idDGGMPxTjI"
      }
     ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjolly",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=KM8kVggGkF0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=vCNLXj3Q3yU"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=0FdRaGD6PoY"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=_Gkzf3wrMl0"
+     }
+    ]
    }
   ],
   "2023-07-g3": [
@@ -12455,6 +12493,44 @@
        "전문항"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200393"
+     }
+    ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjolly",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=D87MK62rX5c"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=hOWlieqDBCI"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=2eZUFyYqr6w"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=e9BI8vsPMEg"
      }
     ]
    }
@@ -14372,6 +14448,44 @@
       "url": "https://www.youtube.com/watch?v=0o7vaZHBOEc"
      }
     ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjolly",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=cLN6HdRhKlE"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=MYxB4ZYBsSE"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=tnk_5gwRNqU"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=SHYiJ3Ia9j4"
+     }
+    ]
    }
   ],
   "2023-10-g3": [
@@ -14985,6 +15099,44 @@
        "전범위"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200431"
+     }
+    ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjolly",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=AaTwnL1BJhU"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=JTCTlkmDgGY"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=uJxcLzqhW7M"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=GlHUUuETM2Y"
      }
     ]
    }
@@ -16121,6 +16273,20 @@
       "url": "https://www.youtube.com/watch?v=TT_ZNmBFEu0"
      }
     ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjolly",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이"
+      ],
+      "url": "https://www.youtube.com/watch?v=WrKhJfklncE"
+     }
+    ]
    }
   ],
   "2024-03-g1": [
@@ -16239,6 +16405,20 @@
       "items": [
        "전문항"
       ]
+     }
+    ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이"
+      ],
+      "url": "https://www.youtube.com/watch?v=9QqUt648Vv0"
      }
     ]
    }
@@ -17557,6 +17737,44 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200393"
      }
     ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=NlCT2PRy9zI"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=rqHhCA62R3Q"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=dxH-ZDPwQqs"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=riMXWWL7_Ms"
+     }
+    ]
    }
   ],
   "2024-05-g3": [
@@ -18105,6 +18323,44 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200393"
      }
     ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=01fHLWeuskI"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=jyu_SFxUDzY"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=NS4WmQWEqqk"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=lD4WHOA2Yvo"
+     }
+    ]
    }
   ],
   "2024-06-g1": [
@@ -18231,6 +18487,20 @@
       "items": [
        "전문항"
       ]
+     }
+    ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이"
+      ],
+      "url": "https://www.youtube.com/watch?v=iP3nOPzFJ4U"
      }
     ]
    }
@@ -19637,6 +19907,44 @@
       "url": "https://www.youtube.com/watch?v=2lsNJFmcKIU"
      }
     ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=RcA0LdeYmAY"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=cZA3XcJS6RQ"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=sXdj1jL3WzM"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=Z3C35uJJ5JA"
+     }
+    ]
    }
   ],
   "2024-07-g3": [
@@ -20178,6 +20486,44 @@
        "전문항"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200393"
+     }
+    ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=YMeRb1YGwIY"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=Yo6TOYxPLvY"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=JFuiAHYdTso"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=ud-V0vvBG-s"
      }
     ]
    }
@@ -22273,6 +22619,44 @@
       "url": "https://www.youtube.com/watch?v=6NTWXZfpHiY"
      }
     ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=_mDH6n0glo0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=0DBPWjdUjxU"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=CAoSOQFX5ek"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=wzPKuru7s6s"
+     }
+    ]
    }
   ],
   "2024-10-g1": [
@@ -23546,6 +23930,44 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
      }
     ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=vr7e-PcSx94"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=c0IqnRZyAqM"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZwMzTK6oSzM"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=lnl8JT1VhfY"
+     }
+    ]
    }
   ],
   "2024-11-g3": [
@@ -24627,6 +25049,28 @@
        "해설강의"
       ],
       "url": "https://www.youtube.com/watch?v=Eew3nrYvIHQ"
+     }
+    ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이"
+      ],
+      "url": "https://www.youtube.com/watch?v=9lxS8ByBZT0"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강사 채널",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=itihTF_jikg"
      }
     ]
    }
@@ -26108,6 +26552,44 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200393"
      }
     ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=qmuZr3IJww0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=cakhhALlmcs"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=nd1PI5W4jOc"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=DkIrEiGx_7E"
+     }
+    ]
    }
   ],
   "2025-05-g3": [
@@ -26776,6 +27258,52 @@
        "전문항"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200393"
+     }
+    ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=caNNRQI9XyY"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=_V-eYFisC4o"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=xTK0ttyj-x4"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=jyoo7N_jh5s"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강사 채널",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=U1fjAcfdiHo"
      }
     ]
    }
@@ -28735,6 +29263,68 @@
       "url": "https://www.youtube.com/watch?v=OKTjQ9jq3ik"
      }
     ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=xIvs6krJTP4"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=sjaX-XzhyR0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=dCBDpPFi1ZQ"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=JcS61g1AL4s"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강사 채널",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=44aoD4poLPo"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강사 채널",
+      "items": [
+       "17번"
+      ],
+      "url": "https://www.youtube.com/watch?v=QqQgsebyKr0"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강사 채널",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=jP4qsLAKYpg"
+     }
+    ]
    }
   ],
   "2025-07-g3": [
@@ -29312,6 +29902,44 @@
        "전문항"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200393"
+     }
+    ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=363VU8-lPdM"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=_k4LDhHFnWA"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=YE061OH3e0M"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=LfK6aUjBrAY"
      }
     ]
    }
@@ -31643,6 +32271,52 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
      }
     ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=ALG31gjUZpQ"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=LWF3sn-SqSA"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=OOX5KS-qGO0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=FqUQZs6NPKQ"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강사 채널",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Z3SGgHm6c_M"
+     }
+    ]
    }
   ],
   "2025-10-g1": [
@@ -32905,6 +33579,44 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200323"
      }
     ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=L3SqPkHALXY"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=p0sD20umA44"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=0OKdu6beiGA"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=Ec2tZMdnMgc"
+     }
+    ]
    }
   ],
   "2025-11-g3": [
@@ -33743,6 +34455,52 @@
        "해설강의"
       ],
       "url": "https://www.youtube.com/watch?v=h5GddND_p8Q"
+     }
+    ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 3번"
+      ],
+      "url": "https://www.youtube.com/watch?v=25207pJ4ynk"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "강사 채널",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=PgWRkLEmllo"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강사 채널",
+      "items": [
+       "최초풀이"
+      ],
+      "url": "https://www.youtube.com/watch?v=FhaB3XmqC6I"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강사 채널",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=hF3v5iAIJ88"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "강사 채널",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=aLA1AlncmwU"
      }
     ]
    }
@@ -35885,6 +36643,52 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200393"
      }
     ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=s9WyxdMZGtk"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=FWlAPn_HSC4"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=yGDOWWxk8PE"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=SQW8BS1Zmr4"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강사 채널",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=-dPk-LpIF3M"
+     }
+    ]
    }
   ],
   "2026-05-g3": [
@@ -36678,6 +37482,52 @@
        "주요문항"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200393"
+     }
+    ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=yOeoPD003QI"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=BZsX0EkQkvI"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=97oPZhN7uVQ"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=zTrwckoRN0M"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강사 채널",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Mz9E0myZOTY"
      }
     ]
    }
@@ -39079,6 +39929,100 @@
       "url": "https://www.youtube.com/watch?v=RyNWv3Q6tgI"
      }
     ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "강사 채널",
+      "items": [
+       "최초풀이"
+      ],
+      "url": "https://www.youtube.com/watch?v=ATnl00zrqFQ"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김은광",
+      "items": [
+       "1~34번"
+      ],
+      "url": "https://www.youtube.com/watch?v=1a354icrZh4"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=5Vi1I06wVVM"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=ig3e7hcwqWA"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=QV069ytnhHw"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=V0jqkIjy1U8"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강사 채널",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=y1_J5behYAc"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강사 채널",
+      "items": [
+       "최초풀이"
+      ],
+      "url": "https://www.youtube.com/watch?v=QAj2DFdiozc"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "강사 채널",
+      "items": [
+       "최초풀이"
+      ],
+      "url": "https://www.youtube.com/watch?v=qoRatluPQhI"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "강사 채널",
+      "items": [
+       "최초풀이"
+      ],
+      "url": "https://www.youtube.com/watch?v=bMp1AmHVRl4"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "강사 채널",
+      "items": [
+       "최초풀이"
+      ],
+      "url": "https://www.youtube.com/watch?v=i7r9-DpGDts"
+     }
+    ]
    }
   ],
   "2026-07-g3": [
@@ -39765,6 +40709,60 @@
        "전문항"
       ],
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200393"
+     }
+    ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=3J3cGd-fvbQ"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=83hNz8f88eU"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=O10VSsP9L04"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=bsWFzNVck9M"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강사 채널",
+      "items": [
+       "최초풀이"
+      ],
+      "url": "https://www.youtube.com/watch?v=bi24roZV9qQ"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "강사 채널",
+      "items": [
+       "최초풀이"
+      ],
+      "url": "https://www.youtube.com/watch?v=a3CE52T8UkQ"
      }
     ]
    }
@@ -42886,6 +43884,100 @@
       "url": "https://www.youtube.com/watch?v=Z7DUoDut7MU"
      }
     ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "강사 채널",
+      "items": [
+       "최초풀이"
+      ],
+      "url": "https://www.youtube.com/watch?v=LChCtQQoEJg"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김은광",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=Vqd6iaKCcnU"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김은광",
+      "items": [
+       "독서, 문학"
+      ],
+      "url": "https://www.youtube.com/watch?v=7aT9Rt2gEYk"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=nsLw6GLOXaE"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=sc4a-G1QEb4"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=CmCU4tjnVj8"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=ilYYUqOlEH0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이동준",
+      "items": [
+       "최초풀이, 공통, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=HrwtVMuAsJQ"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "강사 채널",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=x_w8DK68hnE"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "강사 채널",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=KX72syxmXXk"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "강사 채널",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=j0odrlxytVA"
+     }
+    ]
    }
   ],
   "2026-10-g1": [
@@ -44676,6 +45768,52 @@
       "teacherUrl": "https://www.etoos.com/teacher/main.asp?teacher_id=200530"
      }
     ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=bdviabG9Ces"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=SbgsBsxUUGY"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=lS9gyGqc-Xw"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=_9bmdKIerlw"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강사 채널",
+      "items": [
+       "최초풀이"
+      ],
+      "url": "https://www.youtube.com/watch?v=Wy6q9q-xY-w"
+     }
+    ]
    }
   ],
   "2026-11-g3": [
@@ -45612,6 +46750,20 @@
        "해설강의"
       ],
       "url": "https://www.youtube.com/watch?v=cZJJyHsdjFQ"
+     }
+    ]
+   },
+   {
+    "source": "강사 채널 유튜브",
+    "url": "https://www.youtube.com/@Yollyjollymath",
+    "lectures": [
+     {
+      "subject": "수학",
+      "teacher": "정병훈",
+      "items": [
+       "최초풀이"
+      ],
+      "url": "https://www.youtube.com/watch?v=pMlcnjRt2n4"
      }
     ]
    }

@@ -52,6 +52,7 @@ RAW_GED = ROOT / 'data/raw/lectures/ged.json'
 GED_CHANNEL = 'https://www.youtube.com/@gumstart'   # 검스타트(신지원에듀) 공식 채널 — gumstart.sinjiwonedu.co.kr 가 링크
 # 유튜브는 기관 공식 채널만(재업로드·개인 채널 제외). 채널마다 기관 칸 이름
 YT_NAME = {'theMEGASTUDY': '메가스터디 유튜브', 'THE JONGRO': '종로학원 유튜브', '대성마이맥': '대성마이맥 유튜브', '이투스 채널': '이투스 유튜브'}
+YT_TEACHER = '강사 채널 유튜브'     # 강사 본인 채널(정병훈·정석준 등 최초풀이) — 카드 아래엔 '강사 채널'로 보인다(2027-01-01)
 YT_VIDEO = re.compile(r'^https://www\.youtube\.com/(watch\?v=[\w-]{11}|playlist\?list=[\w-]+)$')
 YT_CHANNEL = re.compile(r'^https://www\.youtube\.com/@[\w.-]+$')
 EBSI_LIST = 'https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D{g}00'   # 학년별 기출문제 목록(회차 전체 보기)
@@ -180,7 +181,7 @@ def load_ebsi() -> dict:
     return out
 
 
-YT_PART = [('총평', r'총평'), ('전문항', r'전\s*문항'), ('주요문항', r'주요\s*문항'), ('공통', r'공통'),
+YT_PART = [('최초풀이', r'최초\s*(?:손)?풀이'), ('총평', r'총평'), ('전문항', r'전\s*문항'), ('주요문항', r'주요\s*문항'), ('공통', r'공통'),
            ('미적분', r'미적분'), ('확률과 통계', r'확률과\s*통계|확통'), ('기하', r'기하'),
            ('언어와 매체', r'언어와\s*매체|언매'), ('화법과 작문', r'화법과\s*작문|화작'), ('독서', r'독서'), ('문학', r'문학'),
            ('듣기', r'듣기'), ('독해', r'독해'), ('1교시', r'1\s*교시'), ('2교시', r'2\s*교시'),
@@ -209,8 +210,8 @@ def load_youtube() -> dict:
     if not RAW_YT.exists():
         return out
     for v in json.loads(RAW_YT.read_text(encoding='utf-8')).get('videos', []):
-        src = YT_NAME.get(v.get('channel'))
-        if not src or v.get('official') != 'institution' or not YT_VIDEO.match(v.get('url') or '') \
+        src = YT_TEACHER if v.get('official') == 'teacher' else YT_NAME.get(v.get('channel'))
+        if not src or v.get('official') not in ('institution', 'teacher') or not YT_VIDEO.match(v.get('url') or '') \
                 or not YT_CHANNEL.match(v.get('channel_url') or '') or not re.match(r'^\d{4}-\d{2}$', v.get('held') or ''):
             continue
         subj = norm_subject(re.sub(r'\(.*$', '', v.get('subject') or ''))
@@ -316,11 +317,11 @@ def main() -> None:
 
     # 같은 기관이면 공식 유튜브를 인강 사이트보다 먼저(사용자 요청 2026-12-29: 유튜브가 보기 편함)
     order = {'EBSi': 0, '메가스터디 유튜브': 1, '메가스터디': 2, '대성마이맥 유튜브': 3, '대성마이맥': 4,
-             '이투스 유튜브': 5, '이투스': 6, '종로학원 유튜브': 7, '검스타트 유튜브': 8}
+             '이투스 유튜브': 5, '이투스': 6, '종로학원 유튜브': 7, '검스타트 유튜브': 8, YT_TEACHER: 9}
     lectures = load_lectures()
     n_rows = 0
     for k, v in rounds.items():
-        v.sort(key=lambda x: order.get(x['source'], 9))
+        v.sort(key=lambda x: order.get(x['source'], 10))
         for x in v:
             if x['source'] == 'EBSi' or x['source'].endswith(' 유튜브'):
                 n_rows += len(x['lectures'])
