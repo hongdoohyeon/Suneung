@@ -2124,15 +2124,6 @@ def lecture_tab_html(it: dict) -> tuple[str, str]:
             trs.append(f'<tr data-subj="{attr(g)}" data-src="{attr(seg_of(src))}"><td class="lec-c-subj">{esc(g)}</td>'
                        f'<td><a href="{attr(row_url)}" target="_blank" rel="noopener">{esc(r["teacher"])}</a></td>'
                        f'<td class="is-muted">{esc(src)}</td><td>{", ".join(items)}</td></tr>')
-    srcs = ', '.join(f'<a href="{attr(x["url"])}" target="_blank" rel="noopener">{esc(x["source"])}</a>' for x in links)
-    checked = _LECTURE_META.get('checked')
-    # 해설강의 페이지로 — 이 과목으로 걸러서 연다
-    more = 'lectures.html' + (f'?subj={quote(page_subj)}' if page_subj else '')
-    more_label = f'다른 시험 {page_subj} 해설강의' if page_subj else '다른 시험 해설강의'
-    kinds = '해설강의 페이지·공식 유튜브 채널' if any(x['source'].endswith(' 유튜브') for x in links) else '해설강의 페이지'
-    src_line = (f'<p class="grade-table__src">출처: {srcs} {kinds}'
-                + (f' ({esc(checked)} 확인)' if checked else '') + '</p>'
-                f'<p class="grade-table__src"><a href="{attr(more)}">{esc(more_label)}</a></p>')
     segs = ''
     if trs or vids:
         if page_subj and len(order) > 1:
@@ -2162,7 +2153,7 @@ def lecture_tab_html(it: dict) -> tuple[str, str]:
     head = f'<div class="exam-section__head">{segs}</div>' if segs else ''
     panel = ('<section class="exam-section lectures" id="lectures" role="tabpanel" aria-labelledby="examTabLec">'
              f'{head}'
-             f'<section class="exam-card"><div class="exam-card__body">{table}{src_line}</div></section></section>')
+             f'<section class="exam-card"><div class="exam-card__body">{table}</div></section></section>')
     return tab, panel
 
 
