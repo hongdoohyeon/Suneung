@@ -51,7 +51,8 @@ RAW_YT = ROOT / 'data/raw/lectures/youtube.json'
 RAW_GED = ROOT / 'data/raw/lectures/ged.json'
 GED_CHANNEL = 'https://www.youtube.com/@gumstart'   # 검스타트(신지원에듀) 공식 채널 — gumstart.sinjiwonedu.co.kr 가 링크
 # 유튜브는 기관 공식 채널만(재업로드·개인 채널 제외). 채널마다 기관 칸 이름
-YT_NAME = {'theMEGASTUDY': '메가스터디 유튜브', 'THE JONGRO': '종로학원 유튜브', '대성마이맥': '대성마이맥 유튜브', '이투스 채널': '이투스 유튜브'}
+YT_NAME = {'theMEGASTUDY': '메가스터디 유튜브', 'THE JONGRO': '종로학원 유튜브', '대성마이맥': '대성마이맥 유튜브', '이투스 채널': '이투스 유튜브',
+           'EBSi 고교 기출의 모든 것': 'EBSi 유튜브'}
 YT_TEACHER = '강사 채널 유튜브'     # 강사 본인 채널(정병훈·정석준 등 최초풀이) — 카드 아래엔 '강사 채널'로 보인다(2027-01-01)
 YT_VIDEO = re.compile(r'^https://www\.youtube\.com/(watch\?v=[\w-]{11}|playlist\?list=[\w-]+)$')
 YT_CHANNEL = re.compile(r'^https://www\.youtube\.com/@[\w.-]+$')
@@ -84,7 +85,7 @@ _RENAME = {'사회문화': '사회·문화', '정치와법': '정치와법', '�
            '상업경제': '상업 경제', '수산해운산업기초': '수산·해운 산업 기초', '수산·해운산업기초': '수산·해운 산업 기초',
            '인간발달': '인간 발달'}
 AREA_ORDER = ['국어', '수학', '영어', '한국사', '통합사회', '통합과학',
-              '생활과윤리', '윤리와사상', '한국지리', '세계지리', '동아시아사', '세계사', '경제', '정치와법', '사회·문화',
+              '생활과윤리', '윤리와사상', '한국지리', '세계지리', '동아시아사', '세계사', '경제', '정치와법', '법과정치', '사회·문화',
               '물리학Ⅰ', '화학Ⅰ', '생명과학Ⅰ', '지구과학Ⅰ', '물리학Ⅱ', '화학Ⅱ', '생명과학Ⅱ', '지구과학Ⅱ',
               # 검정고시
               '사회', '과학', '도덕', '실과', '기술·가정', '정보', '체육', '음악', '미술']
@@ -181,7 +182,8 @@ def load_ebsi() -> dict:
     return out
 
 
-YT_PART = [('최초풀이', r'최초\s*(?:손)?풀이'), ('총평', r'총평'), ('전문항', r'전\s*문항'), ('주요문항', r'주요\s*문항'), ('공통', r'공통'),
+YT_PART = [('최초풀이', r'최초\s*(?:손)?풀이'), ('총평', r'총평'), ('가형', r'가형|\(가\)'), ('나형', r'나형|\(나\)'),
+           ('수학Ⅰ', r'수학\s*(?:Ⅰ|I|1)(?![IⅠl\d부])'), ('수학Ⅱ', r'수학\s*(?:Ⅱ|II|2)(?![I\d부])'), ('전문항', r'전\s*문항'), ('주요문항', r'주요\s*문항'), ('공통', r'공통'),
            ('미적분', r'미적분'), ('확률과 통계', r'확률과\s*통계|확통'), ('기하', r'기하'),
            ('언어와 매체', r'언어와\s*매체|언매'), ('화법과 작문', r'화법과\s*작문|화작'), ('독서', r'독서'), ('문학', r'문학'),
            ('듣기', r'듣기'), ('독해', r'독해'), ('1교시', r'1\s*교시'), ('2교시', r'2\s*교시'),
@@ -195,9 +197,18 @@ def yt_parts(title: str) -> str:
     t = re.sub(r'^(\s*\[[^\]]*\]\s*)+', '', title)
     parts = [name for name, pat in YT_PART if re.search(pat, t)]
     parts += [re.sub(r'\s+', ' ', m.group(0)) for m in re.finditer(r'오답률\s*Top\s*\d+(?:\s*~\s*\d+)?', t)]
-    parts += [m.group(0) for m in re.finditer(r'\d+(?:~\d+)?번', t)]
-    parts += [f'{m.group(1)}부' for m in re.finditer(r'\(([12])\)', t)]
-    return ', '.join(parts) if parts else '해설강의'
+    # '(1, 2, 4, …, 29번)'처럼 쉼표로 늘어놓은 번호 목록의 끝 번호는 그 영상이 다루는 범위가 아니라서 뺀다
+    # 단, '16~18, 19~21번'처럼 범위만 늘어놓은 목록은 통째로 쓴다
+    parts += [re.sub(r'\s*,\s*', ', ', m.group(0)) for m in re.finditer(r'\d+~\d+(?:\s*,\s*\d+~\d+)+번', t)]
+    parts += [m.group(0) for m in re.finditer(r'\d+(?:~\d+)?번', t) if not re.search(r'[,:]\s*$', t[:m.start()])
+              and not re.search(r'\d+~\d+(?:\s*,\s*\d+~\d+)+$', t[:m.end() - 1])]
+    parts += [f'{m.group(1)}부' for m in re.finditer(r'\(([1-6])\)', t)]
+    parts += [f'{m.group(1)}부' for m in re.finditer(r'(?<![\d~])([1-6])\s*부(?!터)', t)]
+    seen: list = []
+    for p in parts:
+        if p not in seen:
+            seen.append(p)
+    return ', '.join(seen) if seen else '해설강의'
 
 
 YT_LANG = ('독일어', '프랑스어', '스페인어', '중국어', '일본어', '러시아어', '아랍어', '베트남어', '한문')
@@ -316,7 +327,7 @@ def main() -> None:
         rounds.setdefault(k, []).append({'source': '검스타트 유튜브', 'url': GED_CHANNEL, 'lectures': rows})
 
     # 같은 기관이면 공식 유튜브를 인강 사이트보다 먼저(사용자 요청 2026-12-29: 유튜브가 보기 편함)
-    order = {'EBSi': 0, '메가스터디 유튜브': 1, '메가스터디': 2, '대성마이맥 유튜브': 3, '대성마이맥': 4,
+    order = {'EBSi 유튜브': -1, 'EBSi': 0, '메가스터디 유튜브': 1, '메가스터디': 2, '대성마이맥 유튜브': 3, '대성마이맥': 4,
              '이투스 유튜브': 5, '이투스': 6, '종로학원 유튜브': 7, '검스타트 유튜브': 8, YT_TEACHER: 9}
     lectures = load_lectures()
     n_rows = 0

@@ -31,7 +31,7 @@
       "subject": "수학",
       "teacher": "남혜영",
       "items": [
-       "해설강의"
+       "나형"
       ],
       "url": "https://www.youtube.com/watch?v=DBpzUZ5pY1I"
      },
@@ -39,7 +39,7 @@
       "subject": "수학",
       "teacher": "하정민",
       "items": [
-       "해설강의"
+       "가형"
       ],
       "url": "https://www.youtube.com/watch?v=rCb53K_dTkk"
      },
@@ -47,7 +47,7 @@
       "subject": "수학",
       "teacher": "하정민",
       "items": [
-       "해설강의"
+       "나형"
       ],
       "url": "https://www.youtube.com/watch?v=t4eZ8tKZ6RU"
      },
@@ -143,7 +143,7 @@
       "subject": "수학",
       "teacher": "박헌정",
       "items": [
-       "해설강의"
+       "나형"
       ],
       "url": "https://www.youtube.com/watch?v=L-G46miKkYc"
      },
@@ -151,7 +151,7 @@
       "subject": "수학",
       "teacher": "박헌정",
       "items": [
-       "해설강의"
+       "가형"
       ],
       "url": "https://www.youtube.com/watch?v=GBH-5ArMUDc"
      },
@@ -247,7 +247,7 @@
       "subject": "수학",
       "teacher": "김성은",
       "items": [
-       "해설강의"
+       "가형"
       ],
       "url": "https://www.youtube.com/watch?v=8Pq9ydwxYn8"
      },
@@ -255,7 +255,7 @@
       "subject": "수학",
       "teacher": "김성은",
       "items": [
-       "해설강의"
+       "나형"
       ],
       "url": "https://www.youtube.com/watch?v=s_rNPH9kfo8"
      },
@@ -263,7 +263,7 @@
       "subject": "수학",
       "teacher": "장영진",
       "items": [
-       "해설강의"
+       "가형"
       ],
       "url": "https://www.youtube.com/watch?v=2o7Z3XsEQBI"
      },
@@ -271,7 +271,7 @@
       "subject": "수학",
       "teacher": "양승진",
       "items": [
-       "해설강의"
+       "가형"
       ],
       "url": "https://www.youtube.com/watch?v=UkCgD9V5utA"
      },
@@ -279,7 +279,7 @@
       "subject": "수학",
       "teacher": "양승진",
       "items": [
-       "해설강의"
+       "나형"
       ],
       "url": "https://www.youtube.com/watch?v=WyN7RptrbD0"
      },
@@ -287,7 +287,7 @@
       "subject": "수학",
       "teacher": "박승동",
       "items": [
-       "해설강의"
+       "가형"
       ],
       "url": "https://www.youtube.com/watch?v=J5j76mCEGMA"
      },
@@ -295,7 +295,7 @@
       "subject": "수학",
       "teacher": "박승동",
       "items": [
-       "해설강의"
+       "나형"
       ],
       "url": "https://www.youtube.com/watch?v=_IMJmsZCt_8"
      },
@@ -303,7 +303,7 @@
       "subject": "수학",
       "teacher": "최장희",
       "items": [
-       "해설강의"
+       "가형"
       ],
       "url": "https://www.youtube.com/watch?v=Bk7QQCNvmDI"
      },
@@ -462,6 +462,438 @@
     ]
    }
   ],
+  "2019-07-g3": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "김철회, 남궁민",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=xzAhwGHW0kU"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김철회, 남궁민",
+      "items": [
+       "1~12번"
+      ],
+      "url": "https://www.youtube.com/watch?v=R3E76SzgLQI"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "13~20번"
+      ],
+      "url": "https://www.youtube.com/watch?v=GbX3OyO6I70"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "28~37번"
+      ],
+      "url": "https://www.youtube.com/watch?v=IUhyq7fYev8"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "38~45번"
+      ],
+      "url": "https://www.youtube.com/watch?v=PxX400viqLQ"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "21~27번"
+      ],
+      "url": "https://www.youtube.com/watch?v=Vecc7SIGiMQ"
+     },
+     {
+      "subject": "수학",
+      "teacher": "남치열",
+      "items": [
+       "총평, 가형"
+      ],
+      "url": "https://www.youtube.com/watch?v=WSdQr6C1yos"
+     },
+     {
+      "subject": "수학",
+      "teacher": "EBSi",
+      "items": [
+       "가형, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=hzEGuCgCiw0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "EBSi",
+      "items": [
+       "나형, 수학Ⅱ"
+      ],
+      "url": "https://www.youtube.com/watch?v=xnHbcEoWRs8"
+     },
+     {
+      "subject": "수학",
+      "teacher": "EBSi",
+      "items": [
+       "나형, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=HiNugT3d1G0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "EBSi",
+      "items": [
+       "나형, 미적분, 30번"
+      ],
+      "url": "https://www.youtube.com/watch?v=zyLQLDbwco0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "EBSi",
+      "items": [
+       "가형, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=YN3dMjex6uA"
+     },
+     {
+      "subject": "수학",
+      "teacher": "EBSi",
+      "items": [
+       "나형, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=Or0vDs20SAE"
+     },
+     {
+      "subject": "수학",
+      "teacher": "EBSi",
+      "items": [
+       "가형, 나형, 공통, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=sDpV7nX6-WI"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정종영",
+      "items": [
+       "총평, 나형"
+      ],
+      "url": "https://www.youtube.com/watch?v=9OnYdeFGKz4"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=x2unwn5qyaM"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익",
+      "items": [
+       "38~45번"
+      ],
+      "url": "https://www.youtube.com/watch?v=R6rWgSuhhkU"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익",
+      "items": [
+       "24~31번"
+      ],
+      "url": "https://www.youtube.com/watch?v=OTyPJaJ12NM"
+     },
+     {
+      "subject": "영어",
+      "teacher": "레이나",
+      "items": [
+       "1~17번"
+      ],
+      "url": "https://www.youtube.com/watch?v=cefRgg8GCG0"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤연주",
+      "items": [
+       "18~23번"
+      ],
+      "url": "https://www.youtube.com/watch?v=7T1sv2RHfWo"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "정선아",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=vkJGF3g5qhQ"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "정선아",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=SFqhE83Ab1k"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=XsS1GXOFt7M"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=pY1KvEsE2dw"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "최양진",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=p9Cw4jAnN-E"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "최양진",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=t8ZJIDNTFYs"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "강봉균",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=o0OnlEMBIJQ"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "강봉균",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=EOO_rJ4VuHc"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이윤지",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=8zWVAPmCax0"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "조상혁",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=BjpkCfwTSHA"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "조상혁",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=TkEpAisg6gI"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=57zOTac_1qs"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=-vHodqIMl_Y"
+     },
+     {
+      "subject": "법과정치",
+      "teacher": "박민아",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=GJj2IjQ1dyk"
+     },
+     {
+      "subject": "법과정치",
+      "teacher": "박민아",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=VCII1pHqej4"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Gnv4HKsvpiQ"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=kNjNTckaNLE"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "장동호",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=GQiG_a6zbZg"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "장동호",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=CiOFdMHEnAQ"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=2XntuKVMOSU"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=NAXvbxz36Vw"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "조은희",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=F4qLHvMbRFU"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "조은희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=FcB-d1j8wOM"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=_MxyxX4o6rY"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=lUSS0gJPQ6U"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Exy20CU6pJA"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=4uqgp8DtMUg"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "김성은",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=_vi8z2PHZig"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "김성은",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=snUgq3xLS7A"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "변춘수",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=LZ07uHbMdos"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "변춘수",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=dW17MB-dBrs"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "송원희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=l9YHRaPC4jg"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "송원희",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=uW57pacMfqg"
+     }
+    ]
+   }
+  ],
   "2019-09-g1": [
    {
     "source": "메가스터디 유튜브",
@@ -550,6 +982,646 @@
     ]
    }
   ],
+  "2019-10-g3": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "남궁민, 김철회",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=5r44KC7vQXI"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "화법과 작문, 1~10번"
+      ],
+      "url": "https://www.youtube.com/watch?v=nPTYaUU2kMg"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "문학, 16~18, 19~21번"
+      ],
+      "url": "https://www.youtube.com/watch?v=UjdAfjiRAv0"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "문학, 26~29, 36~40번"
+      ],
+      "url": "https://www.youtube.com/watch?v=qVwuzJI87Kw"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "11~15번"
+      ],
+      "url": "https://www.youtube.com/watch?v=LCJ7mnuebs8"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "독서, 22~25, 41~45번"
+      ],
+      "url": "https://www.youtube.com/watch?v=rNI7QKSUjac"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "독서, 30~35번"
+      ],
+      "url": "https://www.youtube.com/watch?v=lCGLYI3VWKw"
+     },
+     {
+      "subject": "수학",
+      "teacher": "심주석",
+      "items": [
+       "총평, 가형"
+      ],
+      "url": "https://www.youtube.com/watch?v=eIWgDlUbIj4"
+     },
+     {
+      "subject": "수학",
+      "teacher": "심주석",
+      "items": [
+       "나형, 확률과 통계"
+      ],
+      "url": "https://www.youtube.com/watch?v=H2c7WkKFDwg"
+     },
+     {
+      "subject": "수학",
+      "teacher": "차현우",
+      "items": [
+       "가형, 기하"
+      ],
+      "url": "https://www.youtube.com/watch?v=pUuJBXSwNYM"
+     },
+     {
+      "subject": "수학",
+      "teacher": "남치열",
+      "items": [
+       "가형, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=lnLh6UFP1Yc"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이하영",
+      "items": [
+       "총평, 나형"
+      ],
+      "url": "https://www.youtube.com/watch?v=x84HlWfAwAs"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이하영",
+      "items": [
+       "나형, 미적분"
+      ],
+      "url": "https://www.youtube.com/watch?v=amNMkfAPgcg"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정종영",
+      "items": [
+       "나형, 수학Ⅱ"
+      ],
+      "url": "https://www.youtube.com/watch?v=u89UI7tkUdU"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익",
+      "items": [
+       "총평, 독해"
+      ],
+      "url": "https://www.youtube.com/watch?v=2zh1Bhk_gWw"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익",
+      "items": [
+       "24~31번"
+      ],
+      "url": "https://www.youtube.com/watch?v=jakfRMlfvQM"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익",
+      "items": [
+       "38~45번"
+      ],
+      "url": "https://www.youtube.com/watch?v=qYnrnjtQLNI"
+     },
+     {
+      "subject": "영어",
+      "teacher": "허준석",
+      "items": [
+       "듣기, 17번"
+      ],
+      "url": "https://www.youtube.com/watch?v=ryX413N_sZA"
+     },
+     {
+      "subject": "영어",
+      "teacher": "주혜연",
+      "items": [
+       "18~23번"
+      ],
+      "url": "https://www.youtube.com/watch?v=gk0GE9620BA"
+     },
+     {
+      "subject": "영어",
+      "teacher": "주혜연",
+      "items": [
+       "32~37번"
+      ],
+      "url": "https://www.youtube.com/watch?v=XQsWTWMzn4g"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "정선아",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Eu2o2mQlinc"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "정선아",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=fOQ9eNyWKvs"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=L7JSLxa7o0w"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=KZeBLxyXg2c"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "송기택",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=TWEkzU0CiY4"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "송기택",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=qM_6f6aTnN4"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=IyC5RU13JaA"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=PsVpPSsWZD8"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이윤지",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=uoroub3qCCQ"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이윤지",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=p5uRaYvNz6g"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "조상혁",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=nNl0MdhSaKQ"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "조상혁",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=S0tuDrnWG5U"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=KhwAfJ0dStg"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=c9iFmr6Lt6M"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Ia5VnqJuZL0"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=4XhrPHUosN8"
+     },
+     {
+      "subject": "법과정치",
+      "teacher": "박민아",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=XH9IYiB3rVk"
+     },
+     {
+      "subject": "법과정치",
+      "teacher": "박민아",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=pxvOMWOCGX8"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=XqLSkyNAv48"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=FPXVPDtar34"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "차영",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZTSLzI2w2v0"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "차영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=g30n_fxqHbY"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=j7ZmX6DlR4I"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=VoLtljIbT6E"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "박소현",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=RQjPvDX3sIw"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "박소현",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=fKZzbXU8i04"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=xGgi7Ay-mt0"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=GsgL2JKGdKM"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=SBp7_nSpUv4"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=0Nj7qLmqxJI"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "김성은",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=u1ctgQ5mWK4"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "김성은",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=fvpU5HMreQ0"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "변춘수",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=eTxd42Dq3Uc"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "변춘수",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=D59lhwCJDUw"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "송원희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=l9wo7azv21s"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "송원희",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=sbMUCVQEqjc"
+     }
+    ]
+   }
+  ],
+  "2019-11-g1": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "장동준",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=3Sj39ZEr2dk"
+     },
+     {
+      "subject": "국어",
+      "teacher": "장동준",
+      "items": [
+       "25~32번"
+      ],
+      "url": "https://www.youtube.com/watch?v=z47v52De_44"
+     },
+     {
+      "subject": "국어",
+      "teacher": "장동준",
+      "items": [
+       "33~45번"
+      ],
+      "url": "https://www.youtube.com/watch?v=w1soQWwgYoI"
+     },
+     {
+      "subject": "국어",
+      "teacher": "장동준",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=GQkENi-fhfQ"
+     },
+     {
+      "subject": "국어",
+      "teacher": "조아란",
+      "items": [
+       "1~12번"
+      ],
+      "url": "https://www.youtube.com/watch?v=Xk60U4EaEAo"
+     },
+     {
+      "subject": "국어",
+      "teacher": "조아란",
+      "items": [
+       "13~24번"
+      ],
+      "url": "https://www.youtube.com/watch?v=TXMgSzeOAHQ"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이국희",
+      "items": [
+       "16~23번"
+      ],
+      "url": "https://www.youtube.com/watch?v=vl0tYbOvYOk"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이국희",
+      "items": [
+       "24~30번"
+      ],
+      "url": "https://www.youtube.com/watch?v=zjqWpJyWCOU"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이국희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=WKsHQsekH1g"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이국희",
+      "items": [
+       "1~15번"
+      ],
+      "url": "https://www.youtube.com/watch?v=3ITuU2DFQs8"
+     },
+     {
+      "subject": "영어",
+      "teacher": "서현아",
+      "items": [
+       "24~31번"
+      ],
+      "url": "https://www.youtube.com/watch?v=2do4KKKfkLw"
+     },
+     {
+      "subject": "영어",
+      "teacher": "서현아",
+      "items": [
+       "18~23번"
+      ],
+      "url": "https://www.youtube.com/watch?v=nq3lrr-SaSk"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤장환",
+      "items": [
+       "32~37번"
+      ],
+      "url": "https://www.youtube.com/watch?v=UaI9GQdeekg"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤장환",
+      "items": [
+       "38~45번"
+      ],
+      "url": "https://www.youtube.com/watch?v=2qg8SoIIovA"
+     },
+     {
+      "subject": "영어",
+      "teacher": "레이나",
+      "items": [
+       "듣기, 1~17번"
+      ],
+      "url": "https://www.youtube.com/watch?v=BqhUBBJrseg"
+     },
+     {
+      "subject": "영어",
+      "teacher": "레이나, 서현아",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=cmPfDrsbvmU"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "이충모",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=lO0GUNhfT6g"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "이충모",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=or63kX6E_XE"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "배인영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=-tcSkeIuk1A"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "배인영",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=9dOMZhzFBiQ"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김윤영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=uS_MnnFOwbo"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김윤영",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=AoXDnhMqzSg"
+     }
+    ]
+   }
+  ],
   "2019-11-g2": [
    {
     "source": "대성마이맥 유튜브",
@@ -591,7 +1663,7 @@
       "subject": "수학",
       "teacher": "박승동",
       "items": [
-       "해설강의"
+       "나형"
       ],
       "url": "https://www.youtube.com/watch?v=2QGjZGoQSXM"
      },
@@ -599,7 +1671,7 @@
       "subject": "수학",
       "teacher": "박승동",
       "items": [
-       "해설강의"
+       "가형"
       ],
       "url": "https://www.youtube.com/watch?v=LwghPu-_RZc"
      },
@@ -734,6 +1806,1926 @@
     ]
    }
   ],
+  "2020-03-g1": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "윤일식",
+      "items": [
+       "22~34번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZJSlooOJ-sI"
+     },
+     {
+      "subject": "국어",
+      "teacher": "윤일식",
+      "items": [
+       "35~45번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=ixotjEgjQ_w"
+     },
+     {
+      "subject": "국어",
+      "teacher": "최서희",
+      "items": [
+       "1~11번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=4nm8PppFcMw"
+     },
+     {
+      "subject": "국어",
+      "teacher": "최서희",
+      "items": [
+       "12~21번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=qHhB5A0lKlA"
+     },
+     {
+      "subject": "국어",
+      "teacher": "윤일식, 최서희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=e5TCzkqhxek"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이국희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=7BOj3506EKM"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이국희",
+      "items": [
+       "1~15번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=5G2g6zddhpc"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이국희",
+      "items": [
+       "16~23번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=GCuVNZFBjtI"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이국희",
+      "items": [
+       "24~30번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=M-K_wMo0JIc"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤연주",
+      "items": [
+       "32~37번"
+      ],
+      "url": "https://www.youtube.com/watch?v=ussGAQlKQlY"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤연주",
+      "items": [
+       "38~45번"
+      ],
+      "url": "https://www.youtube.com/watch?v=Lt48C_aKRcM"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤연주",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=tlEP14pjlAQ"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김도현",
+      "items": [
+       "18~23번"
+      ],
+      "url": "https://www.youtube.com/watch?v=mFhy1RksY-M"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김도현",
+      "items": [
+       "24~31번"
+      ],
+      "url": "https://www.youtube.com/watch?v=_Yt0D4-z-iA"
+     },
+     {
+      "subject": "영어",
+      "teacher": "허준석",
+      "items": [
+       "듣기, 1~17번"
+      ],
+      "url": "https://www.youtube.com/watch?v=XRJhG_zSGO0"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김정현",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=pcEmekwnACg"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김정현",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=mgAtiYlYhvE"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김민선",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=jn5SnJOx2Qo"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김민선",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=5M-lvalfRfI"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김윤영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=hPQyjeXdN0U"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김윤영",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=k_bKwQdSqo0"
+     }
+    ]
+   }
+  ],
+  "2020-03-g2": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "장동준",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=kyEG58e7M18"
+     },
+     {
+      "subject": "국어",
+      "teacher": "장동준",
+      "items": [
+       "25~32번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=kjB1z294ZWo"
+     },
+     {
+      "subject": "국어",
+      "teacher": "장동준",
+      "items": [
+       "33~45번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=q9tzQkF9h7A"
+     },
+     {
+      "subject": "국어",
+      "teacher": "조아란",
+      "items": [
+       "1~12번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=3Ah4x010qew"
+     },
+     {
+      "subject": "국어",
+      "teacher": "조아란",
+      "items": [
+       "13~24번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=df0ciYLRbsk"
+     },
+     {
+      "subject": "수학",
+      "teacher": "박자영",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=ap1n8POnth4"
+     },
+     {
+      "subject": "수학",
+      "teacher": "박자영",
+      "items": [
+       "1~14번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=GYqzWnUCQ1o"
+     },
+     {
+      "subject": "수학",
+      "teacher": "박자영",
+      "items": [
+       "15~22번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=LYUHzuQLHhY"
+     },
+     {
+      "subject": "수학",
+      "teacher": "박자영",
+      "items": [
+       "22~30번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=J0GftnItdck"
+     },
+     {
+      "subject": "영어",
+      "teacher": "서현아",
+      "items": [
+       "32~37번"
+      ],
+      "url": "https://www.youtube.com/watch?v=-9SyXe_a28w"
+     },
+     {
+      "subject": "영어",
+      "teacher": "서현아",
+      "items": [
+       "38~45번"
+      ],
+      "url": "https://www.youtube.com/watch?v=p0UBa8Zajkg"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤장환",
+      "items": [
+       "24~31번"
+      ],
+      "url": "https://www.youtube.com/watch?v=XPrv3fGNt7U"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤장환",
+      "items": [
+       "18~23번"
+      ],
+      "url": "https://www.youtube.com/watch?v=G7eWo6_kWYw"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤장환",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=PJzyT4P1ewc"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지우",
+      "items": [
+       "듣기, 1~17번"
+      ],
+      "url": "https://www.youtube.com/watch?v=uG37HDVVo6A"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "길진봉",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=865qKGmLdR0"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "길진봉",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Y1XXgYeRkAY"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=4NrZfkmn8n8"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=WW3yTNYk9zM"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=e9_p-zux7s0"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=0aR59CdEs5Y"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "전성오",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=p3XR4pjEYjg"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "전성오",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Vh1wHvEQUsI"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=rV0veE_yBm8"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=uQWFLDgAylE"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이충모",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=rafi6Frw2X4"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이충모",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=fyfhRJioy_8"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "김준우",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=B9GI5vl7qME"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "김준우",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=F3m-lJDWKdI"
+     },
+     {
+      "subject": "경제",
+      "teacher": "최영희",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=16DbRFkyWTE"
+     },
+     {
+      "subject": "경제",
+      "teacher": "최영희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=oJ4WCWOqsY8"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "권윤복",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=gezPRE3xcmE"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "권윤복",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=5-2ckN1Gsas"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=gIAaScchnHg"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=FymRJf1n9jQ"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김하나",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=MdDj5_Rw6nI"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김하나",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=7VTJqSgOlj8"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "신영철",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=HlA59ffiMns"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "신영철",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=hhXI4ZAc8AY"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강예람",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=8tv05PZV5_8"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강예람",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Qe0kEM4wAXY"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "양은혜",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=OJhVcaC6ybY"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "양은혜",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=C9GJlvFgEyU"
+     }
+    ]
+   }
+  ],
+  "2020-03-g3": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "남궁민, 김철회",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=RdxbLFj6QQg"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민, 김철회",
+      "items": [
+       "11~15번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=Hy0J_8In13o"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민, 김철회",
+      "items": [
+       "16~21번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=Yslw_GrCu7w"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민, 김철회",
+      "items": [
+       "독서, 27~30번, 31~35번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=xGIy2yOInN0"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민, 김철회",
+      "items": [
+       "문학, 22~26번, 36~38번, 5부"
+      ],
+      "url": "https://www.youtube.com/watch?v=g9KSATv4VCQ"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민, 김철회",
+      "items": [
+       "문학, 39~42번, 43~45번, 6부"
+      ],
+      "url": "https://www.youtube.com/watch?v=W5_YmR8ZqDg"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "1~10번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=c238OxrP9n4"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정종영",
+      "items": [
+       "총평, 나형"
+      ],
+      "url": "https://www.youtube.com/watch?v=9YswnH4xw1Y"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정종영",
+      "items": [
+       "나형, 1~14번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=l7uWnRS-JlU"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정종영",
+      "items": [
+       "나형, 15~21번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=k_OnSdfNGD0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정종영",
+      "items": [
+       "나형, 22~30번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=HpAhB_ASKBY"
+     },
+     {
+      "subject": "수학",
+      "teacher": "남치열",
+      "items": [
+       "총평, 가형"
+      ],
+      "url": "https://www.youtube.com/watch?v=vGR7i8n1Q80"
+     },
+     {
+      "subject": "수학",
+      "teacher": "남치열",
+      "items": [
+       "가형, 1~15번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=k6UVxfmPh1M"
+     },
+     {
+      "subject": "수학",
+      "teacher": "남치열",
+      "items": [
+       "가형, 16~21번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=vCJuVw_-wkY"
+     },
+     {
+      "subject": "수학",
+      "teacher": "남치열",
+      "items": [
+       "가형, 22~30번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=IeSA0cSRU7k"
+     },
+     {
+      "subject": "영어",
+      "teacher": "주혜연",
+      "items": [
+       "32~37번"
+      ],
+      "url": "https://www.youtube.com/watch?v=FXxb0pHN4T0"
+     },
+     {
+      "subject": "영어",
+      "teacher": "주혜연",
+      "items": [
+       "18~23번"
+      ],
+      "url": "https://www.youtube.com/watch?v=Ixxt6UVkaZg"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익",
+      "items": [
+       "24~31번"
+      ],
+      "url": "https://www.youtube.com/watch?v=9IUlEjMdC6Q"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익",
+      "items": [
+       "38~45번"
+      ],
+      "url": "https://www.youtube.com/watch?v=V9XORqa7-C4"
+     },
+     {
+      "subject": "영어",
+      "teacher": "레이나",
+      "items": [
+       "듣기, 1~17번"
+      ],
+      "url": "https://www.youtube.com/watch?v=yDdyX9BLIPY"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익, 레이나",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=gwTj4yuv0Uw"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "박세훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Mz-Z6P9CaVI"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "박세훈",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=-tQAHZipr34"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=N-yC_PpzQnk"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=K2Xkn0lQdKs"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "최양진",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=cZdO3vJuBOk"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "최양진",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Tb0EFAOozz0"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=t1toRS9hv4s"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=f__ZfPy6WWo"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "민병권",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=_qRaZx752bo"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "민병권",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=cqRWAU9_Frk"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=EYlhWiQqYOg"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=hSzGjCwKErE"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=DpH1GY1fx4Q"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=UpZw2nlEQsM"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=BgKhl-YdFio"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=qNrXuaQ-fMM"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=w6OkgM_xfM0"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=xtB9tDWe1_Y"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=gCD4ZAu1RyA"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=SWr6QNNr3_c"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "장동호",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=aopksP4VNS0"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "장동호",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=DyAJA7jSPHY"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=aOyoB1sYWDY"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=TGyW097iAfc"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "박소현",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=k5m4_OiPTRg"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "박소현",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=FS-VtA_7fkc"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=DiaEe5wwCZs"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=gbShcMSUNJY"
+     }
+    ]
+   }
+  ],
+  "2020-05-g3": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "11~15번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=kt3FHLwKzb0"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "독서, 16~20번, 21~25번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=5sOLPGvQbns"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "독서, 33~37번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=JI9yPNFtU_E"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "화법과 작문, 1~10번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=qJgIUITi08I"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "문학, 26~28번, 5부"
+      ],
+      "url": "https://www.youtube.com/watch?v=e08hwD_vbEU"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "문학, 38~41번, 42~45번, 6부"
+      ],
+      "url": "https://www.youtube.com/watch?v=u1n_PGuMQuA"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민, 김철회",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=FMmxMjDoPhg"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이하영",
+      "items": [
+       "총평, 나형"
+      ],
+      "url": "https://www.youtube.com/watch?v=Nuxghdq3Hro"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이하영",
+      "items": [
+       "나형, 1~15번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=yDBZo3O1hNM"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이하영",
+      "items": [
+       "나형, 16~20번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=pN_oj4mqcdg"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이하영",
+      "items": [
+       "나형, 21~30번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=ixk0JdZazyY"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김소연",
+      "items": [
+       "총평, 가형"
+      ],
+      "url": "https://www.youtube.com/watch?v=G7Gx4v4fNTs"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김소연",
+      "items": [
+       "가형, 1~15번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=FmPnDM-ugMw"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김소연",
+      "items": [
+       "가형, 16~21번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=cHIUfG5dYCE"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김소연",
+      "items": [
+       "가형, 22~30번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=PWVnkiDSB_o"
+     },
+     {
+      "subject": "영어",
+      "teacher": "주혜연",
+      "items": [
+       "32~37번"
+      ],
+      "url": "https://www.youtube.com/watch?v=HNhBrEWp3z8"
+     },
+     {
+      "subject": "영어",
+      "teacher": "주혜연",
+      "items": [
+       "18~23번"
+      ],
+      "url": "https://www.youtube.com/watch?v=Y6sh_DJ1ivw"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익",
+      "items": [
+       "24~31번"
+      ],
+      "url": "https://www.youtube.com/watch?v=SMQT5Pk5MqQ"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익",
+      "items": [
+       "38~45번"
+      ],
+      "url": "https://www.youtube.com/watch?v=gH8q7Hogh-0"
+     },
+     {
+      "subject": "영어",
+      "teacher": "레이나",
+      "items": [
+       "듣기, 1~17번"
+      ],
+      "url": "https://www.youtube.com/watch?v=qLKJu-H6mjk"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익, 레이나",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=-_ORBlgIJng"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김정현",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=IqNldvRXqlY"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김정현",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=xy1SaRKTltc"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=67aVTN8PTYQ"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Xp3DvoiYwk8"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "최양진",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=RYnzNz7qUko"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "최양진",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=ps2S34COUiM"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=8v1wKSEuuaY"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=CjzAI-RAKCI"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "민병권",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=evGwvI_zzLk"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "민병권",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=JCewhw15__8"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=W5hAMNZV7go"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=C0XHJ_n-1I8"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=GBpH9-I3-No"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=rtzccGnHLZA"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=sH-1ieF16TQ"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=9xtzxJdfRMw"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=siI4rabqjIg"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=u857vrKEz7w"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=0tPEeSbNJPE"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=3RbyVWiEBQI"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "장동호",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=uDBQPfFRKq0"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "장동호",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Lqz1wUIOU8Y"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=RdtiYmTne9Q"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=MnZ3cXdaUXk"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "현원석",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=DV0Q1GxefAs"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "현원석",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=fVCfNgYkGB8"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "서인혜",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=FyziqXJOhX4"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "서인혜",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=HpPJvvOtPpU"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=FDkZKbkLE0U"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=FkoeDZmemwc"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "손은정",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=S71a7Sh_RTg"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "손은정",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=ERUqaZtRk8Y"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "여한종",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=kTN1bgcXwxU"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "여한종",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=-Oo4msQRTiM"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "한성헌",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=IHSEZJAbxb4"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "한성헌",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=hkmfqbos9BA"
+     }
+    ]
+   }
+  ],
+  "2020-06-g1": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "윤일식",
+      "items": [
+       "21~32번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=KX2bmjb820o"
+     },
+     {
+      "subject": "국어",
+      "teacher": "윤일식",
+      "items": [
+       "33~45번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=khi2mTxDAKk"
+     },
+     {
+      "subject": "국어",
+      "teacher": "최서희",
+      "items": [
+       "1~12번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=M6ZBA6LXJGc"
+     },
+     {
+      "subject": "국어",
+      "teacher": "최서희",
+      "items": [
+       "13~20번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=FP4EszbgMLI"
+     },
+     {
+      "subject": "국어",
+      "teacher": "윤일식, 최서희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=LQlCllsJWbs"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란",
+      "items": [
+       "1~15번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=-lFV3e8mlVg"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란",
+      "items": [
+       "16~21번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=CnDNuczioXk"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이국희",
+      "items": [
+       "22~30번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=3vzRlre1Z-U"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란, 이국희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=OkG08ZHKJAg"
+     },
+     {
+      "subject": "영어",
+      "teacher": "이지민",
+      "items": [
+       "18~23번"
+      ],
+      "url": "https://www.youtube.com/watch?v=q7FCiuLDksY"
+     },
+     {
+      "subject": "영어",
+      "teacher": "이지민",
+      "items": [
+       "32~37번"
+      ],
+      "url": "https://www.youtube.com/watch?v=SnGKxLb1uu0"
+     },
+     {
+      "subject": "영어",
+      "teacher": "이지민",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=pAhbo5iGiCg"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤장환",
+      "items": [
+       "24~31번"
+      ],
+      "url": "https://www.youtube.com/watch?v=sAcB8SkZUvY"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤장환",
+      "items": [
+       "38~45번"
+      ],
+      "url": "https://www.youtube.com/watch?v=i0ffB4iuMSY"
+     },
+     {
+      "subject": "영어",
+      "teacher": "허준석",
+      "items": [
+       "듣기, 1~17번"
+      ],
+      "url": "https://www.youtube.com/watch?v=Bu4h5vmEyBo"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김정현",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=4BYbKRtG6rE"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김정현",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=yqPh70eCTbg"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김민선",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Sf1R7hPzpyQ"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김민선",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=OQFTO_3ZR8U"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김윤영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=88Dyl3tZPNM"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김윤영",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=hLte39ouQDw"
+     }
+    ]
+   }
+  ],
+  "2020-06-g2": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "장동준",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=iX46NV4plQM"
+     },
+     {
+      "subject": "국어",
+      "teacher": "장동준",
+      "items": [
+       "1~13번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=Y9v4uZBmd0Y"
+     },
+     {
+      "subject": "국어",
+      "teacher": "장동준",
+      "items": [
+       "14~25번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=C2cdgDOwgho"
+     },
+     {
+      "subject": "국어",
+      "teacher": "조아란",
+      "items": [
+       "26~34번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=linKmaeLvj4"
+     },
+     {
+      "subject": "국어",
+      "teacher": "조아란",
+      "items": [
+       "35~45번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=Nc5k0FVpmnY"
+     },
+     {
+      "subject": "수학",
+      "teacher": "박자영",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=wnnXRnwS2Qg"
+     },
+     {
+      "subject": "수학",
+      "teacher": "박자영",
+      "items": [
+       "15~23번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=fgR6PIsfOxg"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김민재",
+      "items": [
+       "1~22번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=OEhZBHUaTN0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김민재",
+      "items": [
+       "24~30번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=JffNlzNer90"
+     },
+     {
+      "subject": "영어",
+      "teacher": "황혜경",
+      "items": [
+       "32~37번"
+      ],
+      "url": "https://www.youtube.com/watch?v=VNj-__8E3Uo"
+     },
+     {
+      "subject": "영어",
+      "teacher": "황혜경",
+      "items": [
+       "18~23번"
+      ],
+      "url": "https://www.youtube.com/watch?v=MOp9OocsolA"
+     },
+     {
+      "subject": "영어",
+      "teacher": "황혜경",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=N7trhpfguNg"
+     },
+     {
+      "subject": "영어",
+      "teacher": "박재혁",
+      "items": [
+       "24~31번"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZlSZh2Eelcw"
+     },
+     {
+      "subject": "영어",
+      "teacher": "박재혁",
+      "items": [
+       "38~45번"
+      ],
+      "url": "https://www.youtube.com/watch?v=QE1jVo7R3LA"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지우",
+      "items": [
+       "듣기, 1~17번"
+      ],
+      "url": "https://www.youtube.com/watch?v=zyx81SPS3M8"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "박세훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=LvNmNEtlte0"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "박세훈",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=l1cpWthG3Sw"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=xY4KfcNdgPo"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=ulAYuYhr570"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=zOLYaNxYvQQ"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=rBiBl_Cew-k"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "전성오",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=pwMwzHas_Rk"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "전성오",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=xnR12qjgwFc"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이윤지",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=0QWjMIMLoYU"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이윤지",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=6rK1iLHt55M"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이충모",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=QmHcBfGHUXM"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이충모",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZxATmA4W5Ls"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "김준우",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=TYy3eJevD_g"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "김준우",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=3Am5-We7w4Q"
+     },
+     {
+      "subject": "경제",
+      "teacher": "최영희",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=zPkhBmnXZfY"
+     },
+     {
+      "subject": "경제",
+      "teacher": "최영희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=2f-VUPop2kY"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "최적",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=NrsjutekHxk"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "최적",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=JixgC7xNNzk"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=8k8tTydWk84"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=cfAWVAFQHGA"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "이광조",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=oBzOgLTMsKk"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "이광조",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=3atRIHdcCK4"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "신영철",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=wyV5Rd2UrLI"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "신영철",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=bfMQmQv0oHA"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강예람",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=PR7KBIbSHHA"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강예람",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=qDF9rnbidx0"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "양은혜",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=cPV9S0HV-Uk"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "양은혜",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=wckrsW8qNag"
+     }
+    ]
+   }
+  ],
   "2020-06-g3": [
    {
     "source": "메가스터디 유튜브",
@@ -766,6 +3758,998 @@
     ]
    }
   ],
+  "2020-07-g3": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "1~10번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=h1DFkdfTNJI"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "16~19번, 5부"
+      ],
+      "url": "https://www.youtube.com/watch?v=BSWcjDQXRXA"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "38~45번, 6부"
+      ],
+      "url": "https://www.youtube.com/watch?v=3smpJU4fF7g"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "11~15번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=caF1I9aWarc"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "20~24번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=h2jsTK-FhQg"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "28~37번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=_hjPO8WDaOo"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민, 김철회",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=vVFRpPGjTh0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "박자영",
+      "items": [
+       "나형, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=hj8YkQXCHTs"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정종영",
+      "items": [
+       "총평, 나형"
+      ],
+      "url": "https://www.youtube.com/watch?v=zduC7H6n_fo"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정종영",
+      "items": [
+       "나형, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=kGcKP4lXf3Y"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이국희",
+      "items": [
+       "나형, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=eu2UNTDVgYk"
+     },
+     {
+      "subject": "수학",
+      "teacher": "남치열",
+      "items": [
+       "총평, 가형"
+      ],
+      "url": "https://www.youtube.com/watch?v=qsll3lWDJlg"
+     },
+     {
+      "subject": "수학",
+      "teacher": "남치열",
+      "items": [
+       "가형, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=yD76mHAY_jg"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김민재",
+      "items": [
+       "가형, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=IXA3iPnuKy0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김소연",
+      "items": [
+       "가형, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=F4Tf7BrT4Zk"
+     },
+     {
+      "subject": "영어",
+      "teacher": "주혜연",
+      "items": [
+       "32~37번"
+      ],
+      "url": "https://www.youtube.com/watch?v=cN51Pb581bE"
+     },
+     {
+      "subject": "영어",
+      "teacher": "주혜연",
+      "items": [
+       "18~23번"
+      ],
+      "url": "https://www.youtube.com/watch?v=FNjlPI2-5ME"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익",
+      "items": [
+       "24~31번"
+      ],
+      "url": "https://www.youtube.com/watch?v=bWm0o5pkbLs"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익",
+      "items": [
+       "38~45번"
+      ],
+      "url": "https://www.youtube.com/watch?v=RzqILh-tFcw"
+     },
+     {
+      "subject": "영어",
+      "teacher": "주혜연, 정승익, 김지우",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=PpRrhN574pE"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지우",
+      "items": [
+       "듣기, 1~17번"
+      ],
+      "url": "https://www.youtube.com/watch?v=NfxdTEMBtjw"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "박세훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=d2Jgchkr4c8"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "박세훈",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=NqF6UGwfif4"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=uZL-HW9qg6o"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=5CGTrzW45Ac"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "최양진",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=4w2oztWCscM"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "최양진",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=rkqR7rRpBcc"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=tqxrdzOtdZY"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Jmf-Zr9XMN0"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이윤지",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=RYLtN3r70yg"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이윤지",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=_9noJN5BQ0s"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=c8oWPxF-O0A"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=5edSQ3fxm1I"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=2aEV1mbXTZ4"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=wzef15ND4tw"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=LJHl2PbEnKk"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=fCgloilvGw8"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=rh3DEJun3UU"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=gn9xP7xdVzg"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=L32WR2Y1688"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=xLs8G6WqwY8"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "차영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=pgP4IDlD6gw"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "차영",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=OJTI8TNbyUU"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=e8rSES8MRfM"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=7Vqgk436Uos"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "현원석",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=CR-_dZmJBUw"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "현원석",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=d7iKbXfgIek"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "서인혜",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=-OPCO2ZFnho"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "서인혜",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=dmQdw-ITEqY"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=U6HN8b8v8r8"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=OyjWYI_b6y0"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "손은정",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=0YJFkDek51M"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "손은정",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=P5Pi7HNLpgs"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "여한종",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=uMHlQIvcb4Y"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "여한종",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=VjkLMh49_JI"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "한성헌",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=wF8Nv0dANhQ"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "한성헌",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=7MHNLs44yZA"
+     }
+    ]
+   }
+  ],
+  "2020-09-g1": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "최서희",
+      "items": [
+       "1~12번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=Zqwi-vvQRfg"
+     },
+     {
+      "subject": "국어",
+      "teacher": "최서희",
+      "items": [
+       "13~20번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=c8avIVwvorY"
+     },
+     {
+      "subject": "국어",
+      "teacher": "윤일식, 최서희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=QVErOaOL9Xk"
+     },
+     {
+      "subject": "국어",
+      "teacher": "윤일식",
+      "items": [
+       "21~31번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=BefWRbnUElE"
+     },
+     {
+      "subject": "국어",
+      "teacher": "윤일식",
+      "items": [
+       "32~45번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=wrItC-rnieA"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=xW-1aIhHLv8"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란",
+      "items": [
+       "1~13번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=z7KpV0zGmjY"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란",
+      "items": [
+       "14~21번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=2HujFcIWQok"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란",
+      "items": [
+       "22~30번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=F9fswBwCcS0"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤연주",
+      "items": [
+       "18~23번"
+      ],
+      "url": "https://www.youtube.com/watch?v=ank41q5fbvs"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤연주",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=RoDDuJ5cLys"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤연주",
+      "items": [
+       "32~37번"
+      ],
+      "url": "https://www.youtube.com/watch?v=fPTpvWaUp-w"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김용지",
+      "items": [
+       "1~17번"
+      ],
+      "url": "https://www.youtube.com/watch?v=6c_MeWWDLLM"
+     },
+     {
+      "subject": "영어",
+      "teacher": "이수현",
+      "items": [
+       "24~31번"
+      ],
+      "url": "https://www.youtube.com/watch?v=wzLn5IgJcAc"
+     },
+     {
+      "subject": "영어",
+      "teacher": "이수현",
+      "items": [
+       "38~45번"
+      ],
+      "url": "https://www.youtube.com/watch?v=mQVI7p1mhjY"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김정현",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=12zUmwaHgLs"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김정현",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=aumZIxL_f3M"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김민선",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=nYPzYZaI878"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김민선",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=v5I-z204o34"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김윤영",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=A6olmf96BhE"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김윤영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Cw2HXt2EDa8"
+     }
+    ]
+   }
+  ],
+  "2020-09-g2": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "장동준",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=PTI3pa0ec4Y"
+     },
+     {
+      "subject": "국어",
+      "teacher": "장동준",
+      "items": [
+       "1~15번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=jCc5tXIQE14"
+     },
+     {
+      "subject": "국어",
+      "teacher": "장동준",
+      "items": [
+       "16~25번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=zUskzazfFMU"
+     },
+     {
+      "subject": "국어",
+      "teacher": "조아란",
+      "items": [
+       "26~36번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=UaZlm5ZCDnY"
+     },
+     {
+      "subject": "국어",
+      "teacher": "조아란",
+      "items": [
+       "37~45번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=OxsjUahixqc"
+     },
+     {
+      "subject": "수학",
+      "teacher": "박자영",
+      "items": [
+       "1~13번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=2AxWVjpTzkA"
+     },
+     {
+      "subject": "수학",
+      "teacher": "박자영",
+      "items": [
+       "14~21번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=OIh4FY00G1A"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이국희",
+      "items": [
+       "22~30번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=wHJduHJqBE0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "박자영, 이국희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=rShA3x0B07M"
+     },
+     {
+      "subject": "영어",
+      "teacher": "박재혁",
+      "items": [
+       "18~23번"
+      ],
+      "url": "https://www.youtube.com/watch?v=Dt3h_8lfuQM"
+     },
+     {
+      "subject": "영어",
+      "teacher": "박재혁",
+      "items": [
+       "32~37번"
+      ],
+      "url": "https://www.youtube.com/watch?v=JgAPmWvlsSs"
+     },
+     {
+      "subject": "영어",
+      "teacher": "박재혁",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=kzKxuV90T50"
+     },
+     {
+      "subject": "영어",
+      "teacher": "조명훈",
+      "items": [
+       "24~31번"
+      ],
+      "url": "https://www.youtube.com/watch?v=AADae7MnWtI"
+     },
+     {
+      "subject": "영어",
+      "teacher": "조명훈",
+      "items": [
+       "38~45번"
+      ],
+      "url": "https://www.youtube.com/watch?v=5DbTd1ttkfo"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지우",
+      "items": [
+       "1~17번"
+      ],
+      "url": "https://www.youtube.com/watch?v=E8nICCb-UVs"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "박세훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=gv0_ySbNAzI"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "박세훈",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Jlh9GMCYMsg"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=tYTl3y2EodU"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=mBuLOs12bNE"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=HzXTVaspqYg"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Xlg8hRTleLg"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "전성오",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=hB4-myCjlBw"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "전성오",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=_lCFLZIf3Co"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=7FFPF9gdbus"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=EgzQlP4Wvcs"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이충모",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Je7Lxmp6wlE"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이충모",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=tvv7Rv-uRus"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "김준우",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=sOE3jWctvts"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "김준우",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Z3xMxdpzbjY"
+     },
+     {
+      "subject": "경제",
+      "teacher": "소성욱",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Faq0OIjzv5A"
+     },
+     {
+      "subject": "경제",
+      "teacher": "소성욱",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=M8XSjCJL3SA"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "최적",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Ogoyq-GZxcc"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "최적",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=GJeSM_daSus"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=QMbP0il_JVg"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=e6Z3Wv9Kdj4"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "이광조",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=5Z3-M9E24WI"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "이광조",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=cQ1GliNtnoc"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "신영철",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=lSCP1QgT0t0"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "신영철",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=v7qC6Oje6ic"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강예람",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Za_6NF4s1OU"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강예람",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=bpeEL2i6Whs"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "양은혜",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=HwfbyuI1kjs"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "양은혜",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=s5fxlcBLU2Y"
+     }
+    ]
+   }
+  ],
   "2020-09-g3": [
    {
     "source": "메가스터디 유튜브",
@@ -783,7 +4767,7 @@
       "subject": "수학",
       "teacher": "현우진",
       "items": [
-       "해설강의"
+       "가형"
       ],
       "url": "https://www.youtube.com/watch?v=iJIIcGu22tk"
      },
@@ -791,7 +4775,7 @@
       "subject": "수학",
       "teacher": "현우진",
       "items": [
-       "해설강의"
+       "나형"
       ],
       "url": "https://www.youtube.com/watch?v=PmCF4PF2csE"
      },
@@ -910,6 +4894,646 @@
     ]
    }
   ],
+  "2020-10-g3": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "11~15번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=8aNClo-mUZw"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "독서, 16~21번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=ukF7gRRWYro"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "독서, 27~30번, 38~42번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=owR7UeloSpI"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "화법과 작문, 1~10번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=L8mg1FgYc3o"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "문학, 22~26번, 31~33번, 5부"
+      ],
+      "url": "https://www.youtube.com/watch?v=lQ5xMues9eo"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "문학, 34~37번, 43~45번, 6부"
+      ],
+      "url": "https://www.youtube.com/watch?v=zrRr9k1c16c"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민, 김철회",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=wqwR0_y88Ec"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이하영",
+      "items": [
+       "총평, 나형"
+      ],
+      "url": "https://www.youtube.com/watch?v=uCzTHw0nfPA"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이하영",
+      "items": [
+       "나형, 수학Ⅰ, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=vw21Ch8vitI"
+     },
+     {
+      "subject": "수학",
+      "teacher": "차현우",
+      "items": [
+       "가형, 미적분, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=rwGB0coTwqM"
+     },
+     {
+      "subject": "수학",
+      "teacher": "남치열",
+      "items": [
+       "총평, 가형"
+      ],
+      "url": "https://www.youtube.com/watch?v=0Krt8gSVK5U"
+     },
+     {
+      "subject": "수학",
+      "teacher": "남치열",
+      "items": [
+       "가형, 수학Ⅰ, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=zW2dhymgZlo"
+     },
+     {
+      "subject": "수학",
+      "teacher": "정종영",
+      "items": [
+       "나형, 수학Ⅱ, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=OXW-2Tjx5e0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김소연",
+      "items": [
+       "가형, 확률과 통계, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=NkG7Vpy0Iwo"
+     },
+     {
+      "subject": "수학",
+      "teacher": "심주석",
+      "items": [
+       "나형, 확률과 통계, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=r8oS6BFzZxs"
+     },
+     {
+      "subject": "영어",
+      "teacher": "주혜연",
+      "items": [
+       "32~37번"
+      ],
+      "url": "https://www.youtube.com/watch?v=yPpjvSLokZ4"
+     },
+     {
+      "subject": "영어",
+      "teacher": "주혜연",
+      "items": [
+       "18~23번"
+      ],
+      "url": "https://www.youtube.com/watch?v=phwW-3vergw"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익",
+      "items": [
+       "24~31번"
+      ],
+      "url": "https://www.youtube.com/watch?v=uZpc5NrQP8c"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익",
+      "items": [
+       "38~45번"
+      ],
+      "url": "https://www.youtube.com/watch?v=yZsqYVBrCq0"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익, 레이나",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=lnNxxPpyzxM"
+     },
+     {
+      "subject": "영어",
+      "teacher": "레이나",
+      "items": [
+       "듣기, 1~17번"
+      ],
+      "url": "https://www.youtube.com/watch?v=STFKflzNsHk"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "박세훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=PodsFdc_HjQ"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "박세훈",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=KfRRRpkWZS0"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=xcFEZSjPzN8"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=_N7GVrTAN_U"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "최양진",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=UUEub1BDvlQ"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "최양진",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=-ohPzPsjZ0g"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=EdL1UnPPuVo"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=sq3AINuPgjA"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "민병권",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=TZNwYve9Fqc"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "민병권",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=8ESF8W__vhY"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=9i213byJ-h8"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=EypgTWjlQAY"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=jvdDU7I6v10"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=5TUUPCvm-1U"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=wEi5IKJjzK8"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=bGra5AAWivI"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=GHhdPbgU89A"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=rftBJVX42cM"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=RI6ACZ1_hI8"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=y2PJk3st5G8"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "차영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=6t4LfY9bBdE"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "차영",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=HXxJMqI-7Kw"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "양진석",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=DqMqLQDJhK4"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "양진석",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=e8FCVlXVT0c"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "현원석",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=qXcLhWVpdI4"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "현원석",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=dFp6tAhUpZY"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "서인혜",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=eI5S29ihaXI"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "서인혜",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=RO-AU5Khzqo"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=xTkQxuF9Ol0"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=gdAApGjvDO8"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "손은정",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=N3VDVR_DhBE"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "손은정",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=AXwae5y3xS8"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "여한종",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Z7iw7jYFm2Y"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "여한종",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=OEUlnJ4zccA"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "한성헌",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=C-x9KiBIM-8"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "한성헌",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=054-wcouTes"
+     }
+    ]
+   }
+  ],
+  "2020-11-g1": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "최서희",
+      "items": [
+       "1~12번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=aYm_-PM2nIg"
+     },
+     {
+      "subject": "국어",
+      "teacher": "최서희",
+      "items": [
+       "13~24번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=F0lbdsCfO9M"
+     },
+     {
+      "subject": "국어",
+      "teacher": "윤일식, 최서희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=yegAFvwrIbk"
+     },
+     {
+      "subject": "국어",
+      "teacher": "윤일식",
+      "items": [
+       "25~33번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=uB3bXd43KZA"
+     },
+     {
+      "subject": "국어",
+      "teacher": "윤일식",
+      "items": [
+       "34~45번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=sS2su5UymY0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김현준",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Zk007g9OieU"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김현준",
+      "items": [
+       "16~21번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=hbeuMqme0Uc"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란",
+      "items": [
+       "1~15번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=UefGgYv_mmI"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란",
+      "items": [
+       "22~30번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=ShibefFIc28"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤연주",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=f-iqwFKq2qY"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤연주",
+      "items": [
+       "18~23번"
+      ],
+      "url": "https://www.youtube.com/watch?v=RUCM_Fo476I"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤연주",
+      "items": [
+       "32~37번"
+      ],
+      "url": "https://www.youtube.com/watch?v=IzIEAKhOLHE"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김용지",
+      "items": [
+       "듣기, 1~17번"
+      ],
+      "url": "https://www.youtube.com/watch?v=rsbzO7-Ui3s"
+     },
+     {
+      "subject": "영어",
+      "teacher": "이수현",
+      "items": [
+       "24~31번"
+      ],
+      "url": "https://www.youtube.com/watch?v=tI_xiHQKfBc"
+     },
+     {
+      "subject": "영어",
+      "teacher": "이수현",
+      "items": [
+       "38~45번"
+      ],
+      "url": "https://www.youtube.com/watch?v=4-dArzJRLwI"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김정현",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=AUOLfNBQrXM"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김정현",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=tqgXOFrnsoY"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김민선",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=t29zh85LV5k"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김민선",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=t4yeYow21oA"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김윤영",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=ysZWIx_CQoM"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김윤영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=9zO6LpSQMg0"
+     }
+    ]
+   }
+  ],
   "2020-11-g2": [
    {
     "source": "메가스터디 유튜브",
@@ -959,6 +5583,172 @@
    }
   ],
   "2021-03-g1": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "곽동훈, 장동준",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=skRAJRQs6IA"
+     },
+     {
+      "subject": "국어",
+      "teacher": "장동준",
+      "items": [
+       "1~12번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=ANmjt3ppFTU"
+     },
+     {
+      "subject": "국어",
+      "teacher": "장동준",
+      "items": [
+       "13~25번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=-mtkr6CVXNw"
+     },
+     {
+      "subject": "국어",
+      "teacher": "곽동훈",
+      "items": [
+       "26~33번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=hYjbrCPwdPk"
+     },
+     {
+      "subject": "국어",
+      "teacher": "곽동훈",
+      "items": [
+       "34~45번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=89M52-WnLLs"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=K7qxhTfhbYs"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란",
+      "items": [
+       "15~21번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=bf7cBj3qsuc"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김현준",
+      "items": [
+       "1~14번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=KTpFBix00hk"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김현준",
+      "items": [
+       "22~30번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=0WcUIwfKhdc"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김보라",
+      "items": [
+       "1~17번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=8YnYdaHvfuM"
+     },
+     {
+      "subject": "영어",
+      "teacher": "이상미",
+      "items": [
+       "총평, 18~23번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=2p0bi9e3Yqc"
+     },
+     {
+      "subject": "영어",
+      "teacher": "이상미",
+      "items": [
+       "32~37번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=GS-CIVW8s6A"
+     },
+     {
+      "subject": "영어",
+      "teacher": "박재혁",
+      "items": [
+       "24~31번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=3EJzf-TMH_8"
+     },
+     {
+      "subject": "영어",
+      "teacher": "박재혁",
+      "items": [
+       "38~45번, 5부"
+      ],
+      "url": "https://www.youtube.com/watch?v=gRqI7PUBabM"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김정현",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=PsgqZ9xxpyA"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김정현",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=YFFXmXVt5GY"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김민선",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=fBgvwzlHHac"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김민선",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=kzj5n431dt0"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김윤영",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=XipmOWQ-uJA"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김윤영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=yf7dIa5ij64"
+     }
+    ]
+   },
    {
     "source": "EBSi",
     "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D100",
@@ -1015,6 +5805,356 @@
    }
   ],
   "2021-03-g2": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "장재혁, 윤선영",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=gH45Yy99vIQ"
+     },
+     {
+      "subject": "국어",
+      "teacher": "윤선영",
+      "items": [
+       "1~13번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=y69lOTxlmoo"
+     },
+     {
+      "subject": "국어",
+      "teacher": "윤선영",
+      "items": [
+       "14~23번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=oLYGWE20YKQ"
+     },
+     {
+      "subject": "국어",
+      "teacher": "장재혁",
+      "items": [
+       "24~36번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=8tWBHsOKbD0"
+     },
+     {
+      "subject": "국어",
+      "teacher": "장재혁",
+      "items": [
+       "37~45번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=xU6VRPrqk0U"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이국희, 안국선",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=ueBpOIL3MDM"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이국희",
+      "items": [
+       "1~14번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=vIImRK7M57k"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이국희",
+      "items": [
+       "15~21번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=_z_KJ8_6Ie8"
+     },
+     {
+      "subject": "수학",
+      "teacher": "안국선",
+      "items": [
+       "22~30번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=zvrrES3XS04"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤연주",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=G6q4M4yqUjs"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤연주",
+      "items": [
+       "18~23번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=Mxfwa8ds3Ys"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤연주",
+      "items": [
+       "32~37번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=OCCGMttTj-A"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김용지",
+      "items": [
+       "1~17번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=17qGHA5Bn_A"
+     },
+     {
+      "subject": "영어",
+      "teacher": "조명훈",
+      "items": [
+       "24~31번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=gq7RrZ5oTM0"
+     },
+     {
+      "subject": "영어",
+      "teacher": "조명훈",
+      "items": [
+       "38~45번, 5부"
+      ],
+      "url": "https://www.youtube.com/watch?v=opZORMkkDp4"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "박세훈",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=3Z3NJjB_WIM"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "박세훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=CL93FYrYuAc"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "최양진",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=EYEmLWiC5CE"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "최양진",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=PUiBKUNT_0o"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "김성묵",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=usp1FiFjED8"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "김성묵",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=bqsmRzE6QHc"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "전성오",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Yl22NXDblQ8"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "전성오",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=PVLBi-VcKZ8"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=T7Hlduz3Esc"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=X6TzlDHE5vU"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "길진봉",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=JpGIcrZnXWQ"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "길진봉",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Q2qMDGuQRe0"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "김준우",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=OgWgpVjWXE4"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "김준우",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=4oWZ5zxT0eY"
+     },
+     {
+      "subject": "경제",
+      "teacher": "박봄",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZAnhOVCzf80"
+     },
+     {
+      "subject": "경제",
+      "teacher": "박봄",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=1ORFNffoJ9A"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=L9mw8_EoeGE"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Kl_uey92Qis"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "김지선",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=aPuSvVZTUcM"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "김지선",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Ov1JnkDv0X4"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김유경",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=zRmQIggXWk8"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김유경",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=_A4CGFy9UpE"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "김진희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=DfLpWGDa2s8"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "김진희",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=0uxQThFidOI"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "나빛나",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Dhxxe-YY3es"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "나빛나",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=nfmXGiuHOlw"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "양은혜",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=v5hNa62xk0A"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "양은혜",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Q38CI56ER7s"
+     }
+    ]
+   },
    {
     "source": "EBSi",
     "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D200",
@@ -1160,6 +6300,380 @@
   ],
   "2021-03-g3": [
    {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "남궁민, 김철회",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=PJ8fl4OD_Zc"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "문학, 1~4번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=Eaua5VQOK5c"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "문학, 22~29번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=F15yuQ3xLcw"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "화법과 작문, 35~45번, 5부"
+      ],
+      "url": "https://www.youtube.com/watch?v=N00T84M6X98"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "독서, 5~10번, 3부, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=TbRToontBqU"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "독서, 16~21번, 4부, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=X-fOfbg-ni4"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "언어와 매체, 35~45번, 6부"
+      ],
+      "url": "https://www.youtube.com/watch?v=HYEYMDODqH0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "심주석",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=TKytS53HNyo"
+     },
+     {
+      "subject": "수학",
+      "teacher": "심주석",
+      "items": [
+       "수학Ⅱ, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=_HwIQ2XoK5k"
+     },
+     {
+      "subject": "수학",
+      "teacher": "박자영",
+      "items": [
+       "수학Ⅰ, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=_UC135FC5KY"
+     },
+     {
+      "subject": "수학",
+      "teacher": "최은진",
+      "items": [
+       "확률과 통계, 23~30번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=DG_Cgv6OEw8"
+     },
+     {
+      "subject": "수학",
+      "teacher": "남치열",
+      "items": [
+       "미적분, 23~30번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=uiNQj3hACVQ"
+     },
+     {
+      "subject": "수학",
+      "teacher": "남치열",
+      "items": [
+       "기하, 23~30번, 5부"
+      ],
+      "url": "https://www.youtube.com/watch?v=DMsHWq9WRwk"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익, 레이나",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=PCkZq8M-VtI"
+     },
+     {
+      "subject": "영어",
+      "teacher": "레이나",
+      "items": [
+       "1~17번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=qmpcCzQl-14"
+     },
+     {
+      "subject": "영어",
+      "teacher": "주혜연",
+      "items": [
+       "18~23번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=494dTtpklWM"
+     },
+     {
+      "subject": "영어",
+      "teacher": "주혜연",
+      "items": [
+       "32~37번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=BHvjDqB4k0Q"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익",
+      "items": [
+       "24~31번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZdCISiifTZY"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익",
+      "items": [
+       "38~45번, 5부"
+      ],
+      "url": "https://www.youtube.com/watch?v=MV6Z8kkaR_4"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "최태성",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=XgCwzI7OSKM"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "최태성",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Oke65cWF6Rg"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "최양진",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=ahYFJKBd1BQ"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "최양진",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=4uadR0dwZko"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=xi4z-5g9CgE"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=nz5fDnmC-e0"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=xrzzVAdQ7vs"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=0LuwN4UVveM"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "민병권",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=LNq28lC2MXI"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Y7P3puth8Do"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=SuidC3jpvec"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=BvbMPxRybRI"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "류성완",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=By1o-kYgKLs"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=BgB8aFYx3QE"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=YC1HgnTUdIY"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "최적",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=rMxQdRnSWN0"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "최적",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=zMa7hWgCBxc"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Ziu8On33gDU"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=bP8vlcpR1CU"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "차영",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=2zy-oHNpo1o"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "차영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=V0-zauD6nqI"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=TXeEWu8V2aQ"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=BFjGErL8TMc"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "박소현",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=vYPd2Vmy5us"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "박소현",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=HZdJUgY2JeQ"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=c4F-l8xo1Uc"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=x7xJoF_tOZ0"
+     }
+    ]
+   },
+   {
     "source": "EBSi",
     "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D300",
     "lectures": [
@@ -1303,6 +6817,452 @@
    }
   ],
   "2021-04-g3": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "남궁민, 김철회",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=zfrE0l2tE70"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "문학, 1~4번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=_tR47PjBDUE"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "문학, 21~29번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=IkZWhUzr3eE"
+     },
+     {
+      "subject": "국어",
+      "teacher": "남궁민",
+      "items": [
+       "화법과 작문, 35~45번, 5부"
+      ],
+      "url": "https://www.youtube.com/watch?v=xAYMhdhgPYs"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "독서, 5~16번, 3부, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=LlvGhXFHv78"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "독서, 11~16번, 4부, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=9i7ZmvZAevk"
+     },
+     {
+      "subject": "국어",
+      "teacher": "김철회",
+      "items": [
+       "언어와 매체, 35~45번, 6부"
+      ],
+      "url": "https://www.youtube.com/watch?v=_OIYw0PHo3o"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이하영",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=9XEhGOtgb5w"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이하영",
+      "items": [
+       "수학Ⅰ, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=jXkerqWC4Ws"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이하영",
+      "items": [
+       "수학Ⅱ, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=QPEbbij_Mk8"
+     },
+     {
+      "subject": "수학",
+      "teacher": "최은진",
+      "items": [
+       "확률과 통계, 23~30번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=3OQmQVpXFC0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김민재",
+      "items": [
+       "미적분, 23~30번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=cyF1o8j8S44"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김소연",
+      "items": [
+       "기하, 30번, 5부"
+      ],
+      "url": "https://www.youtube.com/watch?v=G9QHp6kAAJ8"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익, 레이나",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=KmZ6zFdjvsk"
+     },
+     {
+      "subject": "영어",
+      "teacher": "레이나",
+      "items": [
+       "1~17번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=8MtdCeJRJ3Y"
+     },
+     {
+      "subject": "영어",
+      "teacher": "주혜연",
+      "items": [
+       "18~23번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=4dHbM9bVlQI"
+     },
+     {
+      "subject": "영어",
+      "teacher": "주혜연",
+      "items": [
+       "32~37번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=MlzjPFxgIzo"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익",
+      "items": [
+       "24~31번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=jQ-R0VsSm4g"
+     },
+     {
+      "subject": "영어",
+      "teacher": "정승익",
+      "items": [
+       "38~45번, 5부"
+      ],
+      "url": "https://www.youtube.com/watch?v=CKoXMTzSRA0"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "박세훈",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=ati0ec2y5RA"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "박세훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=aH6oOUGu0_I"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=wOOcQuSkf34"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "강승희",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=JGyL9L5x57Q"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=wSYUZCPPgFQ"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=gSQrpXNn8Ps"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=fs6jEFfydAY"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "이진웅",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZXxZWK0mDes"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "민병권",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=U5vEmrkZFq8"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "민병권",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=70Aktl13ZaI"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=N1_QBastCtk"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "정선아",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=pxVJRSP2oSc"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "김준우",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=SWDcZuo1ltc"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "EBSi",
+      "items": [
+       "공통"
+      ],
+      "url": "https://www.youtube.com/watch?v=_bSrTZehHM8"
+     },
+     {
+      "subject": "경제",
+      "teacher": "EBSi",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=LSGmMmq5B9s"
+     },
+     {
+      "subject": "경제",
+      "teacher": "문병일",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=xAawBg-rIoI"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "최적",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=zKtDAXzrLTw"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "최적",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=tYFHUw-uxoE"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=b6y4EqyR9O4"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "박봄",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Y324Z1ICr-I"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "차영",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=F9-Erh3PJX8"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "차영",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=AWfGjT0Ey90"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=7qfsUkh_RFE"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "박주원",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=UkoKbau_zsE"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강예람",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=MXIjCfI3zCg"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "강예람",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Fki_G8FdbBg"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=J1uRdsUjz6Y"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "정영일",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=-WFIOv7GmGg"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Mo4G0-CJNXs"
+     },
+     {
+      "subject": "물리학Ⅱ",
+      "teacher": "장인수",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Cxjv6I24Ols"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "손은정",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZQTIzp5w19Q"
+     },
+     {
+      "subject": "화학Ⅱ",
+      "teacher": "손은정",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=cMXDNIxpR3o"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "이주연",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=QYxbFWmtXg4"
+     },
+     {
+      "subject": "생명과학Ⅱ",
+      "teacher": "이주연",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=OCX4HZTtotk"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "한성헌",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZcHH-nvtrgQ"
+     },
+     {
+      "subject": "지구과학Ⅱ",
+      "teacher": "한성헌",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=-6w_O73qY0Y"
+     }
+    ]
+   },
    {
     "source": "EBSi",
     "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D300",
@@ -2177,7 +8137,7 @@
       "subject": "수학",
       "teacher": "박승동",
       "items": [
-       "해설강의"
+       "수학Ⅰ, 수학Ⅱ"
       ],
       "url": "https://www.youtube.com/watch?v=y8Cy4Hm5vbU"
      },
@@ -2632,6 +8592,180 @@
   ],
   "2021-09-g1": [
    {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "장재혁, 최서희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=tYPei72oSBA"
+     },
+     {
+      "subject": "국어",
+      "teacher": "최서희",
+      "items": [
+       "1~13번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=_GiDNc_JBBc"
+     },
+     {
+      "subject": "국어",
+      "teacher": "최서희",
+      "items": [
+       "14~23번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=HLGdrilUTwA"
+     },
+     {
+      "subject": "국어",
+      "teacher": "장재혁",
+      "items": [
+       "24~33번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=EPwFXAcrwPo"
+     },
+     {
+      "subject": "국어",
+      "teacher": "장재혁",
+      "items": [
+       "34~45번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=lFv_u_2f4K0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=x-SNs6ZUoEo"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란",
+      "items": [
+       "15~21번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=fYnvWezcdsg"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김현준",
+      "items": [
+       "1~14번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=QaJHgMWFM0s"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김현준",
+      "items": [
+       "22~30번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=NgI1RfjEgeI"
+     },
+     {
+      "subject": "영어",
+      "teacher": "박재혁",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=GHfTUz10KhI"
+     },
+     {
+      "subject": "영어",
+      "teacher": "박재혁",
+      "items": [
+       "18~23번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=3gyNk-EzWP8"
+     },
+     {
+      "subject": "영어",
+      "teacher": "박재혁",
+      "items": [
+       "32~37번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=7BVWTlw87Yc"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김보라",
+      "items": [
+       "듣기, 1~17번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=9_k3Qoxcd7U"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김수연",
+      "items": [
+       "24~31번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=XGsYJSOiLyI"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김수연",
+      "items": [
+       "38~45번, 5부"
+      ],
+      "url": "https://www.youtube.com/watch?v=7Eby6ycc0RY"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김정현",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Yt8Mbmx6dF8"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김정현",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=auCS_4Iyyxw"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김민선",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=h4gk7rZUd_I"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김민선",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=YxnOSKnBPFA"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김청해",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=n8kdXnMyLMw"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김청해",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=gDrHgHgEAP8"
+     }
+    ]
+   },
+   {
     "source": "EBSi",
     "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D100",
     "lectures": [
@@ -2687,6 +8821,348 @@
    }
   ],
   "2021-09-g2": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "명지희",
+      "items": [
+       "1~13번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=RlsYu2oEJ3g"
+     },
+     {
+      "subject": "국어",
+      "teacher": "명지희",
+      "items": [
+       "14~25번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=90hoVum7LAU"
+     },
+     {
+      "subject": "국어",
+      "teacher": "곽동훈",
+      "items": [
+       "26~34번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=x3Qjf6bmbHU"
+     },
+     {
+      "subject": "국어",
+      "teacher": "곽동훈",
+      "items": [
+       "35~45번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=cXOdmSz-Llo"
+     },
+     {
+      "subject": "수학",
+      "teacher": "안국선, 이국희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=gk2SonB4iQQ"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이국희",
+      "items": [
+       "1~14번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=sU3kfkoxNfs"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이국희",
+      "items": [
+       "15~21번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=izAom1NA4gs"
+     },
+     {
+      "subject": "수학",
+      "teacher": "안국선",
+      "items": [
+       "22~30번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=UpWP9QB6eII"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤연주",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=rT4fdRZhoLk"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤연주",
+      "items": [
+       "18~23번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=uc8yErsGpKc"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤연주",
+      "items": [
+       "32~37번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=EKfb-foFBG8"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김용지",
+      "items": [
+       "듣기, 1~17번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=xzb11fHygeY"
+     },
+     {
+      "subject": "영어",
+      "teacher": "조명훈",
+      "items": [
+       "24~31번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=oTNtHDYWFls"
+     },
+     {
+      "subject": "영어",
+      "teacher": "조명훈",
+      "items": [
+       "38~45번, 5부"
+      ],
+      "url": "https://www.youtube.com/watch?v=nYf9b9tLhHg"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "박세훈",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=oxPA_tr8Rlc"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "박세훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=kZinRn6Hb0g"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "최양진",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=segWOc_GPfE"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "최양진",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=b1UOFfUrAgQ"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "김성묵",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=B1SgegCz7rM"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "김성묵",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=kDUMhHwfKkM"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "민병권",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=vFDLQllSBxQ"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "민병권",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=DjA5wQG2ZRU"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "민병권",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=eWoUR3OKfJI"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "민병권",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=JTRjUzjssbw"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "길진봉",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZuHVSFcSE9M"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "길진봉",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=hsqMqHX-SMo"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "김준우",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Sw24dLJ7AWY"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "김준우",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=rghK_9ZFjpA"
+     },
+     {
+      "subject": "경제",
+      "teacher": "박봄",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Pw2CdcxKDYs"
+     },
+     {
+      "subject": "경제",
+      "teacher": "박봄",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=oPExAmKk9HM"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Su-A413Xcao"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "박민아",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=OAiz3QWUXTQ"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "김지선",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=LdZzBr7JByc"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "김지선",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=_min7h8YceI"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김유경",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=ye1vQ__qT1A"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김유경",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=8UaikA_XFFk"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "김진희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=YIn22kuHx3k"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "김진희",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=IQSk8auORtc"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "나빛나",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=uXa5OZGAFnY"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "나빛나",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=_aabpD7Ztm8"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "양은혜",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=i421jG2fvOg"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "양은혜",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Bma-021UhC4"
+     }
+    ]
+   },
    {
     "source": "EBSi",
     "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D200",
@@ -4334,6 +10810,172 @@
   ],
   "2022-03-g1": [
    {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "장재혁",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=dtUWag6KQ0Y"
+     },
+     {
+      "subject": "국어",
+      "teacher": "장재혁",
+      "items": [
+       "1~12번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=fgW1k2Kk49w"
+     },
+     {
+      "subject": "국어",
+      "teacher": "장재혁",
+      "items": [
+       "13~25번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=_g_W_1d3XaY"
+     },
+     {
+      "subject": "국어",
+      "teacher": "최서희",
+      "items": [
+       "26~33번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=GZ8IdHLCxXE"
+     },
+     {
+      "subject": "국어",
+      "teacher": "최서희",
+      "items": [
+       "34~45번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=yq2OJ-VW7GM"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김현준",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=vGldUSURgsw"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김현준",
+      "items": [
+       "22~30번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=M1m5h9jRaAk"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이민지",
+      "items": [
+       "1~14번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=18OomaxSAFo"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이민지",
+      "items": [
+       "15~21번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=ee6_xdezntU"
+     },
+     {
+      "subject": "영어",
+      "teacher": "박재혁",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=VeBevrxxCIA"
+     },
+     {
+      "subject": "영어",
+      "teacher": "박재혁",
+      "items": [
+       "18~23번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=VsA0iBUcl5A"
+     },
+     {
+      "subject": "영어",
+      "teacher": "박재혁",
+      "items": [
+       "32~37번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=Kg1sO14WvkI"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김보라",
+      "items": [
+       "1~17번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=q8Iwl9xN9k0"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김수연",
+      "items": [
+       "24~31번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=mbTyMSFAmYQ"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김수연",
+      "items": [
+       "38~45번, 5부"
+      ],
+      "url": "https://www.youtube.com/watch?v=k3RalPuMS5o"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김정현",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=FErC00SXsJ8"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김정현",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=vIju54HbmlY"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김민선",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=EjmmoA1N-tM"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "김민선",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=afrqCPPTrPA"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김윤영",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=JzUY23ZodbE"
+     }
+    ]
+   },
+   {
     "source": "EBSi",
     "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D100",
     "lectures": [
@@ -4389,6 +11031,356 @@
    }
   ],
   "2022-03-g2": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "곽동훈, 명지희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=dUxoWsb1Fvs"
+     },
+     {
+      "subject": "국어",
+      "teacher": "명지희",
+      "items": [
+       "1~13번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=iROalDCoZzE"
+     },
+     {
+      "subject": "국어",
+      "teacher": "명지희",
+      "items": [
+       "14~25번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=GOMmnsxa-So"
+     },
+     {
+      "subject": "국어",
+      "teacher": "곽동훈",
+      "items": [
+       "26~34번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=BOzn08WqWEA"
+     },
+     {
+      "subject": "국어",
+      "teacher": "곽동훈",
+      "items": [
+       "35~45번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZpUBjwoFaaw"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=p1QOc1-T7lA"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란",
+      "items": [
+       "1~14번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=wNFmGHvrNPc"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란",
+      "items": [
+       "15~21번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=w_pOcWQgoJ4"
+     },
+     {
+      "subject": "수학",
+      "teacher": "안국선",
+      "items": [
+       "22~30번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=KWsjbVsM9X0"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤연주",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZS_rac9B-eg"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤연주",
+      "items": [
+       "18~23번, 2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=lqPtROvb8o0"
+     },
+     {
+      "subject": "영어",
+      "teacher": "윤연주",
+      "items": [
+       "32~37번, 4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=IghyK6Xqp6w"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지우",
+      "items": [
+       "1~17번, 1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=qxSu8iWcIEA"
+     },
+     {
+      "subject": "영어",
+      "teacher": "조명훈",
+      "items": [
+       "24~31번, 3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=MVPWbE62_L0"
+     },
+     {
+      "subject": "영어",
+      "teacher": "조명훈",
+      "items": [
+       "38~45번, 5부"
+      ],
+      "url": "https://www.youtube.com/watch?v=m9jp51FUp-g"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김준우",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=KwjRn1H_4XM"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김준우",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=kC_yD2LvRPY"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김성묵",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=4P870uHd_XY"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김성묵",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=pbUM-8zKoFo"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=COHJonBmP0A"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "한보라",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=yc0cOsd28nI"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "민병권",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Ocaf9bkXa_Q"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "민병권",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=CnlslaPyt00"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "신희수",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=0JlKTBj30Mk"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "신희수",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=P9SA38aVHbg"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이충모",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=ta-qVKEbrL0"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이충모",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=o0I3qhc68b0"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "박세훈",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=dmUs0-uqwbQ"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "박세훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=SqSlLWDvNGg"
+     },
+     {
+      "subject": "경제",
+      "teacher": "박봄",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=jJUq5mtuLqU"
+     },
+     {
+      "subject": "경제",
+      "teacher": "박봄",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=DuG_ZV9sprA"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "김민정",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=oyhtH63E8hs"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "김민정",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=FApT_A5kX4Y"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "김지선",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=8HmauqgVOwk"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "김지선",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=ctqQLkDxJsc"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김유경",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=5trodo_B0AU"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김유경",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=tLF5zp4wYI0"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "김청해",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=v9wUsN42DXk"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "김청해",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=5oL5UD-URR0"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "나빛나",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=L_1f4Uuzb_0"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "나빛나",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=aZnT16j9W6g"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "양은혜",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=E7BPHGbL_Ec"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "양은혜",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=5r2CyOvttFU"
+     }
+    ]
+   },
    {
     "source": "EBSi",
     "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D200",
@@ -7314,6 +14306,180 @@
   ],
   "2022-11-g1": [
    {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "최서희, 곽동훈",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=p28WcMASVH0"
+     },
+     {
+      "subject": "국어",
+      "teacher": "최서희",
+      "items": [
+       "1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=_3pPWBT3thY"
+     },
+     {
+      "subject": "국어",
+      "teacher": "최서희",
+      "items": [
+       "2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=AfKkPZK9_WY"
+     },
+     {
+      "subject": "국어",
+      "teacher": "곽동훈",
+      "items": [
+       "3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=x1W0ujTJxTU"
+     },
+     {
+      "subject": "국어",
+      "teacher": "곽동훈",
+      "items": [
+       "4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=ExhPJr2V9rg"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이민지",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Bf9t0k5_UqE"
+     },
+     {
+      "subject": "수학",
+      "teacher": "이민지",
+      "items": [
+       "3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=Ti5dVVCbcvM"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김현준",
+      "items": [
+       "1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=CofMKd5Jy_A"
+     },
+     {
+      "subject": "수학",
+      "teacher": "김현준",
+      "items": [
+       "2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=dTrwZUmo2Y4"
+     },
+     {
+      "subject": "영어",
+      "teacher": "박재혁",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=qmv5GUWf0Ko"
+     },
+     {
+      "subject": "영어",
+      "teacher": "박재혁",
+      "items": [
+       "2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=T1jKUqiUuVs"
+     },
+     {
+      "subject": "영어",
+      "teacher": "박재혁",
+      "items": [
+       "4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=HI6k-EQBthU"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김지우",
+      "items": [
+       "1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=RY6hsLIw3PU"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김용지",
+      "items": [
+       "3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=PUF5R8xMjFk"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김용지",
+      "items": [
+       "5부"
+      ],
+      "url": "https://www.youtube.com/watch?v=6JHbe6_kTcE"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김정현",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=lr3mq0njw3U"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김정현",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=00tYntzi75U"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "권윤복",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=bF4vQxwx2zA"
+     },
+     {
+      "subject": "통합사회",
+      "teacher": "권윤복",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=vjILwjxJjQ0"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김청해",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=lZqR7rTbAp8"
+     },
+     {
+      "subject": "통합과학",
+      "teacher": "김청해",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=k2OGC0Ua5vg"
+     }
+    ]
+   },
+   {
     "source": "EBSi",
     "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D100",
     "lectures": [
@@ -7369,6 +14535,356 @@
    }
   ],
   "2022-11-g2": [
+   {
+    "source": "EBSi 유튜브",
+    "url": "https://www.youtube.com/@EBSi_study",
+    "lectures": [
+     {
+      "subject": "국어",
+      "teacher": "명지희, 장재혁",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=o7bJYA8x56U"
+     },
+     {
+      "subject": "국어",
+      "teacher": "장재혁",
+      "items": [
+       "1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=1BEDYKJboN4"
+     },
+     {
+      "subject": "국어",
+      "teacher": "장재혁",
+      "items": [
+       "2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=BK9H6zZF928"
+     },
+     {
+      "subject": "국어",
+      "teacher": "명지희",
+      "items": [
+       "3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=7To4f1F-y_o"
+     },
+     {
+      "subject": "국어",
+      "teacher": "명지희",
+      "items": [
+       "4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=j08z7v0Xegg"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=GnjUsHNqdE0"
+     },
+     {
+      "subject": "수학",
+      "teacher": "서영란",
+      "items": [
+       "3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=stuQRkhmkFw"
+     },
+     {
+      "subject": "수학",
+      "teacher": "최은진",
+      "items": [
+       "1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=vzgdW4WBR5I"
+     },
+     {
+      "subject": "수학",
+      "teacher": "최은진",
+      "items": [
+       "2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=Rvqbh8ASmUw"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김수연",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=q5aCNZbJpUc"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김수연",
+      "items": [
+       "2부"
+      ],
+      "url": "https://www.youtube.com/watch?v=jche9E9kJfs"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김수연",
+      "items": [
+       "4부"
+      ],
+      "url": "https://www.youtube.com/watch?v=o7nbN3XdePs"
+     },
+     {
+      "subject": "영어",
+      "teacher": "김보라",
+      "items": [
+       "1부"
+      ],
+      "url": "https://www.youtube.com/watch?v=em3su6VZJ6E"
+     },
+     {
+      "subject": "영어",
+      "teacher": "고연승",
+      "items": [
+       "3부"
+      ],
+      "url": "https://www.youtube.com/watch?v=xmhNK3lIjfc"
+     },
+     {
+      "subject": "영어",
+      "teacher": "고연승",
+      "items": [
+       "5부"
+      ],
+      "url": "https://www.youtube.com/watch?v=fG3vjvs0mGY"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김준우",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=0QQTp0eX02Q"
+     },
+     {
+      "subject": "한국사",
+      "teacher": "김준우",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=6PKl8AUZHuo"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김상권",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=fUVsqFamZSg"
+     },
+     {
+      "subject": "생활과윤리",
+      "teacher": "김상권",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=hNPQZcsgPr8"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "최양진",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=mPo9lIvyP2Y"
+     },
+     {
+      "subject": "윤리와사상",
+      "teacher": "최양진",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Y55Uiv8UguI"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "민병권",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=K3KIgsxuPCo"
+     },
+     {
+      "subject": "한국지리",
+      "teacher": "민병권",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Cw9ygJPOZjA"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=-zvCn7LDaPo"
+     },
+     {
+      "subject": "세계지리",
+      "teacher": "이다은",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=ITDF2SuMcrY"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이충모",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=genJbH_d9xI"
+     },
+     {
+      "subject": "동아시아사",
+      "teacher": "이충모",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=P1-lx2hgjBs"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "박세훈",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=idYYjzsctCs"
+     },
+     {
+      "subject": "세계사",
+      "teacher": "박세훈",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=elDWev192XI"
+     },
+     {
+      "subject": "경제",
+      "teacher": "최영희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=Z2Ylp1XL1-Y"
+     },
+     {
+      "subject": "경제",
+      "teacher": "최영희",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=ZpqLW5urtZE"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "김민정",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=1ts6RTcBBv4"
+     },
+     {
+      "subject": "정치와법",
+      "teacher": "김민정",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=_5CEHsamyLc"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "김지선",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=5oqQbUzchB8"
+     },
+     {
+      "subject": "사회·문화",
+      "teacher": "김지선",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=UiPeIEx4nTg"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김유경",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=xINpS34p5Po"
+     },
+     {
+      "subject": "물리학Ⅰ",
+      "teacher": "김유경",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=Zixg2qGr6lA"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "김진희",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=N_bNk-Kv8aY"
+     },
+     {
+      "subject": "화학Ⅰ",
+      "teacher": "김진희",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=e9TM8UsMRPQ"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "나빛나",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=e5k-CE_-y_g"
+     },
+     {
+      "subject": "생명과학Ⅰ",
+      "teacher": "나빛나",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=JdoXV26MQuo"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "양은혜",
+      "items": [
+       "총평"
+      ],
+      "url": "https://www.youtube.com/watch?v=dLa8-jI_s8c"
+     },
+     {
+      "subject": "지구과학Ⅰ",
+      "teacher": "양은혜",
+      "items": [
+       "해설강의"
+      ],
+      "url": "https://www.youtube.com/watch?v=8JtHXj4CYyI"
+     }
+    ]
+   },
    {
     "source": "EBSi",
     "url": "https://www.ebsi.co.kr/ebs/xip/xipc/previousPaperList.ebs?targetCd=D200",
@@ -25707,7 +33223,7 @@
       "subject": "수학",
       "teacher": "강영찬",
       "items": [
-       "해설강의"
+       "수학Ⅰ"
       ],
       "url": "https://www.youtube.com/watch?v=YT1xx4RIGnI"
      },
@@ -40208,7 +47724,7 @@
       "subject": "수학",
       "teacher": "이승효",
       "items": [
-       "해설강의"
+       "수학Ⅰ"
       ],
       "url": "https://www.youtube.com/watch?v=JcUgY5Bu9qA"
      },
