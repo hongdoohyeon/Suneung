@@ -221,7 +221,7 @@ def load_youtube() -> dict:
         g = int(v.get('grade') or 3)
         title = yt_parts(v.get('title') or '')
         teacher = (v.get('teacher') or '').strip()
-        if not teacher or teacher == v.get('channel'):
+        if not teacher or (teacher == v.get('channel') and v.get('official') != 'teacher'):
             teacher = src.replace(' 유튜브', '')
         if not title:
             continue
