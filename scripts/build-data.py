@@ -2149,7 +2149,7 @@ def lecture_tab_html(it: dict) -> tuple[str, str]:
     n = len(groups.get(page_subj, [])) if page_subj else len(trs) + len(vids)
     badge = f'<span class="exam-tabs__n">{n}</span>' if n else ''
     tab = (f'<a class="exam-tabs__tab" role="tab" id="examTabLec" href="#lectures" data-exam-tab="lec" aria-selected="false">'
-           f'해설강의{badge}</a>')
+           f'<span class="exam-tabs__l" data-label="해설강의">해설강의</span>{badge}</a>')
     head = f'<div class="exam-section__head">{segs}</div>' if segs else ''
     panel = ('<section class="exam-section lectures" id="lectures" role="tabpanel" aria-labelledby="examTabLec">'
              f'{head}'
@@ -2847,7 +2847,7 @@ def objection_html(it: dict) -> tuple[str, str]:
              | {d['no'] for d in (off.get('details') or []) if d.get('subject') and _obj_match(it, d)})
     badge = (f'<span class="exam-tabs__n{" exam-tabs__n--changed" if changed else ""}">'
              f'{"정답 변경" if changed else nq}</span>') if (changed or nq) else ''
-    tab = f'<a class="exam-tabs__tab" role="tab" id="examTabObj" href="#objections" data-exam-tab="obj" aria-selected="false">이의신청 및 보도{badge}</a>'
+    tab = f'<a class="exam-tabs__tab" role="tab" id="examTabObj" href="#objections" data-exam-tab="obj" aria-selected="false"><span class="exam-tabs__l" data-label="이의신청 및 보도">이의신청 및 보도</span>{badge}</a>'
     return tab, objection_panel_html(rec, it, key)
 
 
@@ -2859,7 +2859,7 @@ def listening_tab_html(it: dict) -> tuple[str, str]:
     nums = [int(n) for c in str(it.get('listenChapters') or '').split(',') for n in re.findall(r'\d+', c.split(':', 1)[-1])]
     nq = max(nums) if nums else 0
     badge = f'<span class="exam-tabs__n">{nq}문항</span>' if nq else ''
-    tab = f'<a class="exam-tabs__tab" role="tab" id="examTabListen" href="#listening" data-exam-tab="listen" aria-selected="false">듣기{badge}</a>'
+    tab = f'<a class="exam-tabs__tab" role="tab" id="examTabListen" href="#listening" data-exam-tab="listen" aria-selected="false"><span class="exam-tabs__l" data-label="듣기">듣기</span>{badge}</a>'
     panel = ('<section class="exam-section listening" id="listening" role="tabpanel" aria-labelledby="examTabListen">'
              '<div id="examListenTab"></div></section>')
     return tab, panel
@@ -3270,7 +3270,7 @@ def build_static_exam_pages(items: list[dict], template_path: Path, out_root: Pa
         if _obj or _lis or _lec:
             html = html.replace('<!-- exam-tabs -->',
                 '<div class="exam-tabs" role="tablist" aria-label="보기 전환">'
-                '<a class="exam-tabs__tab" role="tab" id="examTabMain" href="#examMain" data-exam-tab="main" aria-selected="true">자료 · 등급컷</a>'
+                '<a class="exam-tabs__tab" role="tab" id="examTabMain" href="#examMain" data-exam-tab="main" aria-selected="true"><span class="exam-tabs__l" data-label="자료 · 등급컷">자료 · 등급컷</span></a>'
                 + _lis_tab + _lec_tab + _obj_tab + '</div>', 1)
         if _lec:   # 해설강의 탭 본문 — #main 바로 아래(다른 탭과 같은 자리)
             html = html.replace('<!-- exam-objections -->', _lec + '\n    <!-- exam-objections -->', 1)
